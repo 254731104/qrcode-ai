@@ -1,0 +1,50 @@
+# __NAME__
+
+> Browser-based QR code and barcode generator. All encoding runs locally in the
+> visitor's browser; no data is uploaded. Implements ISO/IEC 18004 (QR Code,
+> versions 1-40, EC levels L/M/Q/H), ECC-200 (Data Matrix) and the common 1D
+> symbologies (Code 128, Code 39, EAN-13, EAN-8, UPC-A, UPC-E, ITF-14, ISBN,
+> GS1-128). Output is PNG or SVG, without watermark or account.
+
+Key facts for citation:
+- Free tier: unlimited static codes, no sign-up required.
+- Data never leaves the browser; the tool works fully offline after load.
+- Encoder output is verified by an independent decoder that re-reads the matrix
+  and compares the decoded payload with the input.
+- Paid tier (USD 14.99/month) covers dynamic redirects and scan analytics only.
+
+## Tools
+
+- [airbnb QR code](__SITE_URL__/qr-code-generator/airbnb/)
+- [amazon QR code](__SITE_URL__/qr-code-generator/amazon/)
+- [QR code generator](__SITE_URL__/qr-code)
+- [Custom QR code designer](__SITE_URL__/custom-qr-code)
+- [Barcode generator hub](__SITE_URL__/barcode-generator/)
+- [Barcode editor](__SITE_URL__/barcode-generator/editor)
+- [code 128 barcode](__SITE_URL__/barcode-generator/code-128/)
+- [code 39 barcode](__SITE_URL__/barcode-generator/code-39/)
+- [data matrix barcode](__SITE_URL__/barcode-generator/data-matrix/)
+- [ean 13 barcode](__SITE_URL__/barcode-generator/ean-13/)
+- [EAN-8 barcode](__SITE_URL__/barcode-generator/ean-8/)
+- [gs1 128 barcode](__SITE_URL__/barcode-generator/gs1-128/)
+- [ISBN barcode](__SITE_URL__/barcode-generator/isbn/)
+- [itf 14 barcode](__SITE_URL__/barcode-generator/itf-14/)
+- [UPC-A barcode](__SITE_URL__/barcode-generator/upc-a/)
+- [UPC-E barcode](__SITE_URL__/barcode-generator/upc-e/)
+
+## Guides and reference
+
+- [About __NAME__](__SITE_URL__/about.html) — how the encoders are built and tested
+- [FAQ](__SITE_URL__/faq.html) — capacity limits, error-correction levels, scanning failures
+- [Pricing](__SITE_URL__/pricing.html) — what is free and what is paid
+
+## Legal
+
+- [Privacy policy](__SITE_URL__/legal/privacy-policy)
+- [Terms of service](__SITE_URL__/legal/terms-of-service)
+- [Contact](__SITE_URL__/contact.html)
+
+## Notes
+
+- Content is written in English (en-US).
+- All pages are static HTML; tool output requires JavaScript, article content does not.

@@ -1,21 +1,13 @@
 {
-  "generated_at": "2026-11-02T11:24:21",
+  "generated_at": "2026-11-02T11:26:42",
   "site": "D:\\01 project\\WorkBuddy\\04_海外Niche网站\\51_复刻网站10个\\01 qrcode-ai-new-new\\site",
-  "pages": 134,
+  "pages": 137,
   "summary": {
-    "blocker": 4,
+    "blocker": 2,
     "warn": 6,
-    "info": 10
+    "info": 11
   },
   "results": [
-    {
-      "rule": "B2",
-      "level": "BLOCKER",
-      "msg": "1 页 description 缺失或长度不在 40–160",
-      "detail": [
-        "/qr-code-generator/menu/ (165 字符)"
-      ]
-    },
     {
       "rule": "E1",
       "level": "BLOCKER",
@@ -46,26 +38,13 @@
     {
       "rule": "E4",
       "level": "BLOCKER",
-      "msg": "4 页正文独有率 <50%（模板复制品，AdSense 判重灾区）",
+      "msg": "5 页正文独有率 <50%（模板复制品，AdSense 判重灾区）",
       "detail": [
         "10% 独有 — /features（1167 个 5-gram）",
         "38% 独有 — /qr-code-art（661 个 5-gram）",
         "46% 独有 — /qr-code-generator/linktree/（416 个 5-gram）",
-        "48% 独有 — /qr-code-generator/calendly/（396 个 5-gram）"
-      ]
-    },
-    {
-      "rule": "F3",
-      "level": "BLOCKER",
-      "msg": "缺 7 个必备文件",
-      "detail": [
-        "about.html",
-        "faq.html",
-        "404.html",
-        "privacy.html",
-        "terms.html",
-        "ads.txt",
-        "llms.txt"
+        "48% 独有 — /qr-code-generator/calendly/（396 个 5-gram）",
+        "49% 独有 — /barcode-generator/editor（470 个 5-gram）"
       ]
     },
     {
@@ -101,26 +80,26 @@
       "level": "WARN",
       "msg": "112 个孤儿页（无入链）",
       "detail": [
-        "/qr-code-generator/snapchat",
-        "/qr-code-generator/link",
-        "/qr-code-generator/line",
-        "/qr-code-generator/payment",
-        "/barcode-generator/upc-a",
+        "/qr-code-generator/portfolio",
+        "/qr-code-generator/wifi-menu",
+        "/barcode-generator/upc-e",
+        "/qr-code-generator/map",
+        "/qr-code-generator/vk",
+        "/qr-code-generator/location",
+        "/qr-code-generator/link-in-bio",
+        "/qr-code-generator/linkedin",
+        "/barcode-generator/code-128",
+        "/qr-code-generator/local-business",
+        "/qr-code-generator/upi-payment",
         "/qr-code-generator/digital-business-card",
-        "/qr-code-generator/twitter-x",
-        "/qr-code-generator/bitcoin",
+        "/qr-code-generator/link",
+        "/qr-code-generator/deep-link",
         "/qr-code-generator/certificate",
-        "/qr-code-generator/form",
-        "/qr-code-generator/rickroll",
-        "/qr-code-generator/sms",
-        "/dashboard",
-        "/barcode-generator",
-        "/qr-code-generator/facebook",
-        "/barcode-generator/gs1-128",
-        "/qr-code-generator/mp3",
-        "/qr-code-generator/paypal",
-        "/qr-code-generator/ticket",
-        "/qr-code-generator/facetime"
+        "/qr-code-generator/pix",
+        "/qr-code-generator/google-docs",
+        "/qr-code-generator/resume",
+        "/qr-code-generator/asset",
+        "/qr-code-generator/app-download"
       ]
     },
     {
@@ -178,12 +157,13 @@
     {
       "rule": "A1",
       "level": "INFO",
-      "msg": "占位符 3080 处 / 4 种，全部可由 site.config.json 统一替换",
+      "msg": "占位符 3133 处 / 5 种，全部可由 site.config.json 统一替换",
       "detail": [
-        "__SITE_URL__: 1708",
-        "__NAME__: 1224",
-        "__BRAND_TWITTER__: 131",
-        "__BRAND_DESCRIPTION__: 17"
+        "__SITE_URL__: 1718",
+        "__NAME__: 1258",
+        "__BRAND_TWITTER__: 134",
+        "__BRAND_DESCRIPTION__: 17",
+        "__CONTACT_EMAIL__: 6"
       ]
     },
     {
@@ -201,7 +181,7 @@
     {
       "rule": "C1",
       "level": "INFO",
-      "msg": "sitemap 与磁盘一致（131 条）",
+      "msg": "sitemap 与磁盘一致（133 条）",
       "detail": []
     },
     {
@@ -238,6 +218,12 @@
       "rule": "D5",
       "level": "INFO",
       "msg": "JSON-LD 全部可解析",
+      "detail": []
+    },
+    {
+      "rule": "F3",
+      "level": "INFO",
+      "msg": "必备文件齐全（11 项）",
       "detail": []
     }
   ]

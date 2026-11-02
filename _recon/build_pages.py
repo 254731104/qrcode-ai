@@ -101,7 +101,7 @@ def _locale_path(page_path, locale):
 
 # --------------------------------------------------------------------------- shell
 def head(title, desc, path, extra="", locale=None, jsonld_blocks=None,
-         page_path=None):
+         page_path=None, noindex=False):
     """Render the <head> block for one page.
 
     locale      current locale code (default: DEFAULT_LOC)
@@ -144,7 +144,7 @@ def head(title, desc, path, extra="", locale=None, jsonld_blocks=None,
 <meta name="description" content="{esc(desc)}">
 <meta name="publisher" content="{BRAND_NAME}">
 <meta name="copyright" content="©2026 {BRAND_NAME}. All rights reserved.">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="robots" content="{'noindex, follow' if noindex else 'index, follow, max-image-preview:large, max-snippet:-1'}">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0a0b">
 <link rel="canonical" href="{canonical}">
@@ -564,7 +564,7 @@ def editor_block(page_type="url", title="", subtitle=""):
 
 
 def page(filename, title, desc, path, body, current="", scripts="",
-         locale=None, jsonld_blocks=None, page_path=None):
+         locale=None, jsonld_blocks=None, page_path=None, noindex=False):
     """Write one page to disk.
 
     locale        locale code for the <html lang> tag and hreflang set
@@ -576,7 +576,7 @@ def page(filename, title, desc, path, body, current="", scripts="",
     # Absolute nav links (/foo.html) resolve from the site root and stay as-is.
     prefix = "../" * filename.count("/")
     full = (head(title, desc, path, scripts, locale=locale,
-                 jsonld_blocks=jsonld_blocks, page_path=page_path)
+                 jsonld_blocks=jsonld_blocks, page_path=page_path, noindex=noindex)
             + nav(current) + body + "\n" + footer())
     if prefix:
         full = full.replace('src="assets/', 'src="%sassets/' % prefix)

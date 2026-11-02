@@ -536,19 +536,13 @@ def rule_F(pages):
 
     # F3 必备文件
     need = ["index.html", "about.html", "faq.html", "404.html", "contact.html",
-            "privacy", "terms", "ads.txt", "llms.txt", "robots.txt", "sitemap.xml"]
-    missing = []
-    for n in need:
-        if n in ("privacy", "terms"):
-            if not (os.path.exists(os.path.join(SITE, "legal", n + ".html")) or
-                    os.path.exists(os.path.join(SITE, n + ".html"))):
-                missing.append(n + ".html")
-        elif not os.path.exists(os.path.join(SITE, n)):
-            missing.append(n)
+            "legal/privacy-policy.html", "legal/terms-of-service.html",
+            "ads.txt", "llms.txt", "robots.txt", "sitemap.xml"]
+    missing = [n for n in need if not os.path.exists(os.path.join(SITE, n))]
     if missing:
         add("F3", BLOCKER, f"缺 {len(missing)} 个必备文件", missing)
     else:
-        add("F3", INFO, "必备文件齐全")
+        add("F3", INFO, "必备文件齐全（11 项）")
 
 
 # ---------------------------------------------------------------- 主流程

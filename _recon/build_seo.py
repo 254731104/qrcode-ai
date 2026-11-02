@@ -39,6 +39,8 @@ PAGES = [
     ("/tracking", "0.8", "monthly"),
     ("/affiliate-program", "0.6", "monthly"),
     ("/contact", "0.5", "yearly"),
+    ("/about", "0.6", "monthly"),
+    ("/faq", "0.7", "monthly"),
     # sign-in / sign-up 是 noindex 页面，绝不能进 sitemap（qa 规则 C1b）
     # 枢纽页必须进 sitemap，否则 93 个类型页没有父节点（qa 规则 C1）
     ("/qr-code-generator", "0.9", "weekly"),
@@ -159,10 +161,17 @@ else:
 # ---------------------------------------------------------------------------
 ads_path = os.path.join(SITE, "ads.txt")
 if ADSENSE_ENABLED:
-    with open(ads_path, "w", encoding="utf-8") as f:
+    with open(ads_path, "w", encoding="utf-8", newline="\n") as f:
         f.write(f"google.com, {ADSENSE_ID}, DIRECT, f08c47fec0942fa0\n")
     print(f"  wrote ads.txt (publisher {ADSENSE_ID})")
 else:
-    if os.path.exists(ads_path):
-        os.remove(ads_path)
-        print("  removed ads.txt (adsense disabled in site.config.json)")
+    # 未开通广告时保留一个只含注释的占位文件：AdSense 审核会把「没有 ads.txt」
+    # 视为缺少授权声明，而空文件不产生任何错误的授权记录。
+    with open(ads_path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(
+            "# ads.txt — __NAME__\n"
+            "# 尚未接入广告。开通 Google AdSense 后在 site.config.json 中填入\n"
+            "# publisherId 并把 adsense.enabled 改为 true，重新运行 build_seo.py\n"
+            "# 即写入真实授权行。此占位文件不含任何第三方发布商 ID。\n"
+        )
+    print("  wrote ads.txt (placeholder, adsense disabled)")

@@ -53,7 +53,7 @@ QR_TYPES = [
     dict(
         slug="menu", label="Menu", icon="🍽️", color="#e8590c",
         title="Free Menu QR Code Generator for Restaurants",
-        desc="Create a restaurant menu QR code that opens your menu on any phone. Print it for table tents and counters, and swap the menu without reprinting when specials change.",
+        desc="Create a restaurant menu QR code that opens your menu on any phone. Print it once for table tents and counters, then swap dishes without reprinting.",
         what="A menu QR code points guests at a digital menu instead of a printed sheet. The scan opens a mobile page listing dishes, prices and photos, which means the menu can change without a new print run.",
         use="Table tents, counter cards, the window, takeaway bags and receipts all work. Because the destination is editable, you can publish the lunch menu on Monday, swap it for the dinner menu on Friday and update the allergen notes after a recipe change, all from the same printed code.",
         steps=[("Point the code at your menu",

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QR Code and Barcode FAQ — capacity, scanning, formats</title>
+<meta name="description" content="Direct answers on QR code capacity, error-correction levels, why a code fails to scan, which barcode format to use, and what this tool stores.">
+<meta name="publisher" content="__NAME__">
+<meta name="copyright" content="©2026 __NAME__. All rights reserved.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0a0b">
+<link rel="canonical" href="__SITE_URL__/faq">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="__NAME__">
+<meta property="og:title" content="QR Code and Barcode FAQ — capacity, scanning, formats">
+<meta property="og:description" content="Direct answers on QR code capacity, error-correction levels, why a code fails to scan, which barcode format to use, and what this tool stores.">
+<meta property="og:url" content="__SITE_URL__/faq">
+<meta property="og:image" content="__SITE_URL__/assets/img/brand-og-image.jpg">
+<meta property="og:locale" content="en-US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="__BRAND_TWITTER__">
+<link rel="icon" type="image/png" href="assets/img/logo.svg">
+<link rel="apple-touch-icon" href="assets/img/brand-og-image.jpg">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/types.css">
+<script src="assets/js/site-config.js"></script>
+<script src="assets/js/brand-fill.js"></script>
+<script>(function(){var t=null;try{t=localStorage.getItem("qrcode-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a QR code?","acceptedAnswer":{"@type":"Answer","text":"A QR code is a two-dimensional barcode that stores data in a square grid of black and white modules. A scanner reads the grid and returns the original text, which is usually a URL but can be a phone number, a Wi-Fi password or a contact card."}},{"@type":"Question","name":"How much data fits in one QR code?","acceptedAnswer":{"@type":"Answer","text":"A version 40 QR code at error-correction level L holds up to 2,953 bytes, 4,296 alphanumeric characters or 7,089 digits. At level H — the level that still decodes when a quarter of the code is damaged — the same symbol holds about 1,273 bytes."}},{"@type":"Question","name":"Which error-correction level should I choose?","acceptedAnswer":{"@type":"Answer","text":"Use level M for screen display and level Q or H for print that will be handled, folded or placed outdoors. Higher levels make the code denser, so it needs more physical space to stay scannable."}},{"@type":"Question","name":"Why does my QR code fail to scan?","acceptedAnswer":{"@type":"Answer","text":"The four usual causes are: too little contrast, a missing quiet zone, a code printed smaller than about 2 cm on each side, or a logo covering more than a third of the symbol. Any one of them will defeat a phone camera even when the encoding itself is correct."}},{"@type":"Question","name":"Is there a difference between a static and a dynamic QR code?","acceptedAnswer":{"@type":"Answer","text":"A static code contains the destination data itself, so it can never be edited and never expires. A dynamic code contains a short redirect URL that you can repoint later, which is what makes scan tracking possible."}},{"@type":"Question","name":"Can I change the destination of a code after printing it?","acceptedAnswer":{"@type":"Answer","text":"Only if it is a dynamic code. With a static code the destination is part of the image, so changing it means printing a new code."}},{"@type":"Question","name":"Do I need an account to download a code?","acceptedAnswer":{"@type":"Answer","text":"No. Open the generator, enter your data, pick a size and download. Accounts exist for saving a library and for dynamic codes, not for basic use."}},{"@type":"Question","name":"What file format should I export?","acceptedAnswer":{"@type":"Answer","text":"SVG for print, because it scales without pixelation. PNG at 1024 pixels for web and social use. Avoid JPEG: its compression creates artefacts around module edges that scanners dislike."}},{"@type":"Question","name":"Which barcode format do I need?","acceptedAnswer":{"@type":"Answer","text":"Retail products sold in North America use UPC-A; most of the rest of the world uses EAN-13. Internal logistics labels usually use Code 128 because it encodes full ASCII. Library and book codes use ISBN-13, which is EAN-13 with a 978 or 979 prefix."}},{"@type":"Question","name":"Why do EAN and UPC codes need a check digit?","acceptedAnswer":{"@type":"Answer","text":"The final digit is computed from the preceding ones with a weighted sum. A scanner uses it to reject a misread instead of returning the wrong product. Our encoder calculates it automatically — you only provide the base digits."}},{"@type":"Question","name":"What is a Data Matrix code and when should I use one?","acceptedAnswer":{"@type":"Answer","text":"Data Matrix is a square two-dimensional symbol that stays readable at very small print sizes and tolerates low contrast. It is common on electronics, pharmaceutical packaging and industrial parts where a QR code would be too large or too fragile."}},{"@type":"Question","name":"Can I put my logo in the middle of a QR code?","acceptedAnswer":{"@type":"Answer","text":"Yes, provided the logo stays under roughly 30 percent of the symbol area and you raise the error-correction level to Q or H to compensate. Always test the finished code with two different phones before you print a thousand copies."}},{"@type":"Question","name":"Are the codes generated here safe to use commercially?","acceptedAnswer":{"@type":"Answer","text":"Yes. The output is a plain image file that you own. There is no watermark, no attribution requirement and no license fee, whether you print one label or fifty thousand."}},{"@type":"Question","name":"How small can I print a QR code?","acceptedAnswer":{"@type":"Answer","text":"The practical rule is that the code should be at least one tenth of the scanning distance. For a poster read from two metres that means at least 20 cm; for a business card read at 20 cm, about 2 cm is enough."}},{"@type":"Question","name":"Why is the tool free, and what is the catch?","acceptedAnswer":{"@type":"Answer","text":"There is no catch in the encoder — it is a self-contained script that runs in the browser. The site is funded by advertising on the article pages and by an optional subscription for features that need a server, such as dynamic redirects and scan statistics."}}]}</script>
+
+</head>
+<body>
+<a href="#main" class="sr-only">Skip to content</a>
+<div class="nav-scrim" data-nav-scrim></div>
+<header class="nav-wrapper">
+  <div class="header-content">
+    <a href="/index.html" class="header-logo" aria-label="__NAME__ - Go to homepage">
+      <span class="logo-mark"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm8-2h3v3h-3v-3zm5 0h3v3h-3v-3zm-5 5h3v3h-3v-3zm5 0h3v3h-3v-3z"/></svg></span>
+      <span>__NAME__</span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <div class="nav-item"><button type="button" class="nav-link" data-dropdown-trigger aria-expanded="false" aria-haspopup="true" data-i18n="nav.qrCode">QR Code Generator<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></button><div class="nav-dropdown"><a class="dropdown-link" href="/index.html"><span class="dd-icon" style="background:#2563eb">🔗</span><span style="min-width:0"><span class="dd-title">QR Code Generator</span><span class="dd-desc">Create a QR code for any of 60 content types</span></span></a><a class="dropdown-link" href="/qr-code.html"><span class="dd-icon" style="background:#7c3aed">🎨</span><span style="min-width:0"><span class="dd-title">QR Code Art</span><span class="dd-desc">AI-powered artistic QR designs from a text prompt</span></span></a><a class="dropdown-link" href="/barcode-generator/editor.html"><span class="dd-icon" style="background:#364fc7">📊</span><span style="min-width:0"><span class="dd-title">Barcode Generator</span><span class="dd-desc">Code 128, EAN-13, UPC-A, Data Matrix and more</span></span></a><a class="dropdown-link" href="/url-shortener.html"><span class="dd-icon" style="background:#1864ab">🔗</span><span style="min-width:0"><span class="dd-title">URL Shortener</span><span class="dd-desc">Short links with editable targets and scan tracking</span></span></a><a class="dropdown-link" href="/tracking.html"><span class="dd-icon" style="background:#0ca678">📈</span><span style="min-width:0"><span class="dd-title">QR Code Tracking</span><span class="dd-desc">Live scan analytics for every code you create</span></span></a><a class="dropdown-link" href="/qr-code-art.html"><span class="dd-icon" style="background:#e8590c">🖼️</span><span style="min-width:0"><span class="dd-title">Image QR Code</span><span class="dd-desc">Turn any photo or logo into a scannable artwork</span></span></a></div></div>
+      <div class="nav-item"><button type="button" class="nav-link" data-dropdown-trigger aria-expanded="false" aria-haspopup="true" data-i18n="footer.links.allTools">Tools<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></button><div class="nav-dropdown"><a class="dropdown-link" href="/deep-link-generator.html"><span class="dd-icon" style="background:#7048e8">🔗</span><span style="min-width:0"><span class="dd-title">Deep Link Generator</span><span class="dd-desc">Route app users to the app, others to the web</span></span></a><a class="dropdown-link" href="/contextual-routing.html"><span class="dd-icon" style="background:#f76707">🎯</span><span style="min-width:0"><span class="dd-title">Contextual Routing</span><span class="dd-desc">Different destinations per device and context</span></span></a><a class="dropdown-link" href="/utm-builder.html"><span class="dd-icon" style="background:#0ca678">🏷️</span><span style="min-width:0"><span class="dd-title">UTM Builder</span><span class="dd-desc">Add campaign parameters to any destination</span></span></a><a class="dropdown-link" href="/app-download-link.html"><span class="dd-icon" style="background:#0a66c2">📲</span><span style="min-width:0"><span class="dd-title">App Download Link</span><span class="dd-desc">One link that detects iOS, Android and web</span></span></a><a class="dropdown-link" href="/custom-domain-name.html"><span class="dd-icon" style="background:#5f3dc4">🌐</span><span style="min-width:0"><span class="dd-title">Custom Domain</span><span class="dd-desc">Brand your short links with your own domain</span></span></a><a class="dropdown-link" href="/team-workspaces.html"><span class="dd-icon" style="background:#c2255c">👥</span><span style="min-width:0"><span class="dd-title">Team Workspaces</span><span class="dd-desc">Shared libraries, roles and brand presets</span></span></a></div></div>
+      <a class="nav-link" href="/templates.html" data-i18n="footer.links.templates">Templates</a>
+      <a class="nav-link" href="/features.html" data-i18n="footer.links.features">Features</a>
+      <a class="nav-link" href="/pricing.html" data-i18n="footer.links.pricing">Pricing</a>
+      <a class="nav-link" href="/affiliate-program.html" data-i18n="footer.links.affiliateProgram">Affiliate</a>
+    </nav>
+    <div class="header-actions"><div class="lang-switcher" data-i18n-switcher></div>
+      <button type="button" class="icon-btn" data-theme-toggle aria-label="Dark mode">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+      </button>
+      <a class="btn btn-ghost btn-sm header-login" href="/sign-in.html">Log in</a>
+      <a class="btn btn-primary btn-sm" href="/sign-up.html">Get Started</a>
+      <button type="button" class="icon-btn mobile-only" data-mobile-nav-toggle aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<aside class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+  <div class="mobile-nav-head">
+    <span class="header-logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm8-2h3v3h-3v-3zm5 0h3v3h-3v-3zm-5 5h3v3h-3v-3zm5 0h3v3h-3v-3z"/></svg></span><span>__NAME__</span></span>
+    <button type="button" class="icon-btn" data-mobile-nav-close aria-label="Close menu" onclick="document.getElementById('mobile-nav').classList.remove('is-open');document.querySelector('[data-nav-scrim]').classList.remove('is-open')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div class="mobile-nav-content">
+    <button type="button" class="mobile-nav-link" data-submenu-toggle aria-expanded="false">QR Code Generator <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></button>
+    <div class="mobile-sub"><a href="/index.html">QR Code Generator</a><a href="/qr-code.html">QR Code Art</a><a href="/barcode-generator/editor.html">Barcode Generator</a><a href="/url-shortener.html">URL Shortener</a><a href="/tracking.html">QR Code Tracking</a><a href="/qr-code-art.html">Image QR Code</a></div>
+    <button type="button" class="mobile-nav-link" data-submenu-toggle aria-expanded="false">Tools <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></button>
+    <div class="mobile-sub"><a href="/deep-link-generator.html">Deep Link Generator</a><a href="/contextual-routing.html">Contextual Routing</a><a href="/utm-builder.html">UTM Builder</a><a href="/app-download-link.html">App Download Link</a><a href="/custom-domain-name.html">Custom Domain</a><a href="/team-workspaces.html">Team Workspaces</a></div>
+    <a class="mobile-nav-link" href="/templates.html">Templates</a>
+    <a class="mobile-nav-link" href="/features.html">Features</a>
+    <a class="mobile-nav-link" href="/pricing.html">Pricing</a>
+    <a class="mobile-nav-link" href="/affiliate-program.html">Affiliate Program</a>
+    <p class="mobile-category-label">Account</p>
+    <a class="mobile-nav-link" href="/sign-in.html">Log in</a>
+    <a class="mobile-nav-link" href="/sign-up.html">Create account</a>
+    <a class="btn btn-primary btn-block" href="/sign-up.html" style="margin-top:16px">Get Started Free</a>
+  </div>
+</aside>
+
+<section class="page-hero">
+  <div class="wrap">
+    <span class="eyebrow">FAQ</span>
+    <h1>Frequently asked questions</h1>
+    <p class="lede">Short, direct answers about QR codes, barcodes, scanning
+    problems and what this tool does with your data.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>What is a QR code?</summary>
+        <div class="faq-a"><p>A QR code is a two-dimensional barcode that stores data in a square grid of black and white modules. A scanner reads the grid and returns the original text, which is usually a URL but can be a phone number, a Wi-Fi password or a contact card.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>How much data fits in one QR code?</summary>
+        <div class="faq-a"><p>A version 40 QR code at error-correction level L holds up to 2,953 bytes, 4,296 alphanumeric characters or 7,089 digits. At level H — the level that still decodes when a quarter of the code is damaged — the same symbol holds about 1,273 bytes.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Which error-correction level should I choose?</summary>
+        <div class="faq-a"><p>Use level M for screen display and level Q or H for print that will be handled, folded or placed outdoors. Higher levels make the code denser, so it needs more physical space to stay scannable.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Why does my QR code fail to scan?</summary>
+        <div class="faq-a"><p>The four usual causes are: too little contrast, a missing quiet zone, a code printed smaller than about 2 cm on each side, or a logo covering more than a third of the symbol. Any one of them will defeat a phone camera even when the encoding itself is correct.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Is there a difference between a static and a dynamic QR code?</summary>
+        <div class="faq-a"><p>A static code contains the destination data itself, so it can never be edited and never expires. A dynamic code contains a short redirect URL that you can repoint later, which is what makes scan tracking possible.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Can I change the destination of a code after printing it?</summary>
+        <div class="faq-a"><p>Only if it is a dynamic code. With a static code the destination is part of the image, so changing it means printing a new code.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Do I need an account to download a code?</summary>
+        <div class="faq-a"><p>No. Open the generator, enter your data, pick a size and download. Accounts exist for saving a library and for dynamic codes, not for basic use.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>What file format should I export?</summary>
+        <div class="faq-a"><p>SVG for print, because it scales without pixelation. PNG at 1024 pixels for web and social use. Avoid JPEG: its compression creates artefacts around module edges that scanners dislike.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Which barcode format do I need?</summary>
+        <div class="faq-a"><p>Retail products sold in North America use UPC-A; most of the rest of the world uses EAN-13. Internal logistics labels usually use Code 128 because it encodes full ASCII. Library and book codes use ISBN-13, which is EAN-13 with a 978 or 979 prefix.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Why do EAN and UPC codes need a check digit?</summary>
+        <div class="faq-a"><p>The final digit is computed from the preceding ones with a weighted sum. A scanner uses it to reject a misread instead of returning the wrong product. Our encoder calculates it automatically — you only provide the base digits.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>What is a Data Matrix code and when should I use one?</summary>
+        <div class="faq-a"><p>Data Matrix is a square two-dimensional symbol that stays readable at very small print sizes and tolerates low contrast. It is common on electronics, pharmaceutical packaging and industrial parts where a QR code would be too large or too fragile.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Can I put my logo in the middle of a QR code?</summary>
+        <div class="faq-a"><p>Yes, provided the logo stays under roughly 30 percent of the symbol area and you raise the error-correction level to Q or H to compensate. Always test the finished code with two different phones before you print a thousand copies.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Are the codes generated here safe to use commercially?</summary>
+        <div class="faq-a"><p>Yes. The output is a plain image file that you own. There is no watermark, no attribution requirement and no license fee, whether you print one label or fifty thousand.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>How small can I print a QR code?</summary>
+        <div class="faq-a"><p>The practical rule is that the code should be at least one tenth of the scanning distance. For a poster read from two metres that means at least 20 cm; for a business card read at 20 cm, about 2 cm is enough.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Why is the tool free, and what is the catch?</summary>
+        <div class="faq-a"><p>There is no catch in the encoder — it is a self-contained script that runs in the browser. The site is funded by advertising on the article pages and by an optional subscription for features that need a server, such as dynamic redirects and scan statistics.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap prose">
+    <h2>Still stuck?</h2>
+    <p>If a code you generated here will not scan, the fastest route to a fix is an
+    email with the exact payload you entered and the phone model you tested with.
+    Send it to <a href="mailto:__CONTACT_EMAIL__">__CONTACT_EMAIL__</a>.</p>
+  </div>
+</section>
+
+<footer class="section-footer" aria-label="Site footer">
+  <hr class="divider">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <a href="/index.html" class="footer-logo">
+          <span class="logo-mark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm8-2h3v3h-3v-3zm5 0h3v3h-3v-3zm-5 5h3v3h-3v-3zm5 0h3v3h-3v-3z"/></svg></span>
+          <span>__NAME__</span>
+        </a>
+        <p data-i18n="footer.tagline">The QR Code generator platform.<br>Built for every business.</p>
+        <div class="footer-social"><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a><a href="#" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-6.8 7.8L22.8 22h-6.3l-4.9-6.4L5.9 22H2.7l7.2-8.3L1.6 2h6.4l4.4 5.9zm-1 18h1.7L7.9 3.7H6z"/></svg></a><a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.3-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21H9z"/></svg></a><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9s.68.82.9 1.38c.16.42.36 1.06.41 2.23.06 1.25.07 1.65.07 4.85s0 3.6-.07 4.85c-.05 1.17-.25 1.8-.41 2.23a3.7 3.7 0 01-.9 1.38 3.7 3.7 0 01-1.38.9c-.42.16-1.06.36-2.23.41-1.25.06-1.65.07-4.85.07s-3.6 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 01-1.38-.9 3.7 3.7 0 01-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38s.82-.68 1.38-.9c.42-.16 1.06-.36 2.23-.41C8.4 2.2 8.8 2.2 12 2.2zm0 3.08A6.72 6.72 0 1018.72 12 6.72 6.72 0 0012 5.28zm0 11.06A4.34 4.34 0 1116.34 12 4.34 4.34 0 0112 16.34zm6.9-11.3a1.57 1.57 0 11-1.57-1.57 1.57 1.57 0 011.57 1.57z"/></svg></a><a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-3.85-.5-5.7a3 3 0 00-2.1-2.1C18.55 3.7 12 3.7 12 3.7s-6.55 0-8.4.5A3 3 0 001.5 6.3C1 8.15 1 12 1 12s0 3.85.5 5.7a3 3 0 002.1 2.1c1.85.5 8.4.5 8.4.5s6.55 0 8.4-.5a3 3 0 002.1-2.1C23 15.85 23 12 23 12zM9.8 15.3V8.7l5.7 3.3z"/></svg></a></div>
+      </div>
+      <div class="footer-col"><h3 data-i18n="footer.product">Product</h3><ul><li><a href="/qr-code.html" data-i18n="nav.qrCode">QR Code Generator</a></li><li><a href="/qr-code-art.html" data-i18n="nav.qrArt">QR Code Art</a></li><li><a href="/custom-qr-code.html" data-i18n="nav.customQr">Custom QR Code</a></li><li><a href="/templates.html" data-i18n="footer.links.templates">Templates</a></li><li><a href="/barcode-generator/editor.html" data-i18n="nav.barcode">Barcode Generator</a></li><li><a href="/url-shortener.html" data-i18n="nav.linkShortener">URL Shortener</a></li></ul></div>
+      <div class="footer-col"><h3 data-i18n="footer.resources">Tools</h3><ul><li><a href="/utm-builder.html" data-i18n="footer.links.utmBuilder">UTM Builder</a></li><li><a href="/deep-link-generator.html" data-i18n="footer.links.deepLink">Deep Link Generator</a></li><li><a href="/contextual-routing.html" data-i18n="footer.links.contextualRouting">Contextual Routing</a></li><li><a href="/app-download-link.html" data-i18n="footer.links.appDownloadLink">App Download Link</a></li><li><a href="/tracking.html" data-i18n="footer.links.tracking">Scan Analytics</a></li><li><a href="/team-workspaces.html" data-i18n="footer.links.teamWorkspaces">Team Workspaces</a></li></ul></div>
+      <div class="footer-col"><h3 data-i18n="footer.company">Company</h3><ul><li><a href="/sign-in.html" data-i18n="nav.signIn">Log in</a></li><li><a href="/sign-up.html" data-i18n="nav.signUp">Create account</a></li><li><a href="/features.html" data-i18n="footer.links.features">Features</a></li><li><a href="/pricing.html" data-i18n="footer.links.pricing">Pricing</a></li><li><a href="/affiliate-program.html" data-i18n="footer.links.affiliateProgram">Affiliate Program</a></li><li><a href="/contact.html" data-i18n="footer.links.contact">Contact</a></li></ul></div>
+      <div class="footer-col"><h3 data-i18n="footer.legal">Legal</h3><ul><li><a href="/legal/privacy-policy.html" data-i18n="footer.links.privacy">Privacy Policy</a></li><li><a href="/legal/terms-of-service.html" data-i18n="footer.links.terms">Terms of Service</a></li><li><a href="/legal/dpa.html" data-i18n="footer.links.dpa">Data Processing Agreement</a></li><li><a href="/legal/subprocessors.html" data-i18n="footer.links.subProcessors">Subprocessors</a></li><li><a href="/legal/license.html" data-i18n="footer.links.license">License</a></li><li><a href="/legal/sla.html" data-i18n="footer.links.sla">SLA</a></li><li><a href="/legal/report-abuse.html" data-i18n="footer.links.reportAbuse">Report Abuse</a></li><li><a href="/legal/affiliate-program-terms.html" data-i18n="footer.links.affiliateTerms">Affiliate Terms</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> __NAME__. All rights reserved.</span>
+      <span>Built for creators, marketing teams and small businesses worldwide.</span>
+    </div>
+  </div>
+</footer>
+
+<button type="button" class="support-bubble" data-support-toggle aria-label="Support" aria-expanded="false">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.5 8.5 0 01-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 013.5 11a8.5 8.5 0 018.5-8.5 8.4 8.4 0 018.9 8z"/></svg>
+</button>
+<div class="support-panel" data-support-panel role="dialog" aria-label="Support">
+  <h3 style="font-size:17px;margin-bottom:6px">Need a hand?</h3>
+  <p style="font-size:14px;margin-bottom:14px">Tell us what you are building and we will reply within one business day.</p>
+  <form data-demo-form="Thanks! This is a local demo — no message was actually sent.">
+    <div class="field"><input class="input" type="email" placeholder="you@example.com" required><p class="field-error">Enter a valid email address.</p></div>
+    <div class="field"><textarea class="textarea" placeholder="How can we help?" required></textarea><p class="field-error">Please enter a message.</p></div>
+    <button class="btn btn-primary btn-block" type="submit">Send message</button>
+  </form>
+</div>
+
+<script src="assets/js/app.js"></script>
