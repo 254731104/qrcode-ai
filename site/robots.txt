@@ -66,4 +66,4 @@ Disallow: /
 User-agent: Bytespider
 Disallow: /
 
-Sitemap: /sitemap.xml
+Sitemap: __SITE_URL__/sitemap.xml

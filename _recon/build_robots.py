@@ -29,7 +29,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_pages import SITE
-from config import DEFAULT_LOC, LOCALE_PATH, LOCALES
+from config import DEFAULT_LOC, LOCALE_PATH, LOCALES, SITE_URL
 
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -154,7 +154,8 @@ def build():
         w("Disallow: /")
         w("")
 
-    w("Sitemap: /sitemap.xml")
+    # Sitemap 指令必须是绝对 URL —— 相对路径会被爬虫直接忽略（qa 规则 C4）
+    w(f"Sitemap: {SITE_URL}/sitemap.xml")
     w("")
 
     return "\n".join(out)

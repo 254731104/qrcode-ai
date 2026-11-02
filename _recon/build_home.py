@@ -178,7 +178,7 @@ HTML = f"""<!DOCTYPE html>
 <meta property="og:title" content="Free QR Code Generator with AI-Powered Art · {BRAND_NAME}">
 <meta property="og:description" content="Free QR code generator online with logo, brand colors and scan analytics. Create codes for links, WiFi, PDFs and contact cards, then export PNG, SVG or EPS.">
 <meta property="og:url" content="{SITE_URL}/">
-<meta property="og:image" content="assets/img/brand-og-image.jpg">
+<meta property="og:image" content="{SITE_URL}/assets/img/brand-og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="{BRAND_TWITTER}">
 <link rel="icon" type="image/png" href="assets/img/logo.svg">
@@ -204,7 +204,7 @@ HTML = f"""<!DOCTYPE html>
           <a class="dropdown-link" href="/qr-code.html"><span class="dd-icon" style="background:#005eff">{icon(IC['qr'],16)}</span><span><span class="dd-title">QR Code Generator</span><span class="dd-desc">60 content types</span></span></a>
           <a class="dropdown-link" href="/custom-qr-code.html"><span class="dd-icon" style="background:#7c3aed">{icon(IC['palette'],16)}</span><span><span class="dd-title">Custom QR Code</span><span class="dd-desc">Colours, shapes, logo</span></span></a>
           <a class="dropdown-link" href="/qr-code-art.html"><span class="dd-icon" style="background:#ec4899">{icon(IC['zap'],16)}</span><span><span class="dd-title">QR Code Art</span><span class="dd-desc">AI generated designs</span></span></a>
-          <a class="dropdown-link" href="/barcode-generator.html"><span class="dd-icon" style="background:#364fc7">{icon(IC['barcode'],16)}</span><span><span class="dd-title">Barcode Generator</span><span class="dd-desc">Code 128, EAN, Data Matrix</span></span></a>
+          <a class="dropdown-link" href="/barcode-generator/editor.html"><span class="dd-icon" style="background:#364fc7">{icon(IC['barcode'],16)}</span><span><span class="dd-title">Barcode Generator</span><span class="dd-desc">Code 128, EAN, Data Matrix</span></span></a>
         </div>
       </div>
       <div class="nav-item">
@@ -609,7 +609,7 @@ HTML = f"""<!DOCTYPE html>
         <li><a href="/qr-code.html">QR Code Generator</a></li>
         <li><a href="/custom-qr-code.html">Custom QR Code</a></li>
         <li><a href="/qr-code-art.html">QR Code Art</a></li>
-        <li><a href="/barcode-generator.html">Barcode Generator</a></li>
+        <li><a href="/barcode-generator/editor.html">Barcode Generator</a></li>
         <li><a href="/templates.html">Templates</a></li>
         <li><a href="/url-shortener.html">URL Shortener</a></li>
       </ul></div>

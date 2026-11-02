@@ -1,0 +1,103 @@
+扫描 D:\01 project\WorkBuddy\04_海外Niche网站\51_复刻网站10个\01 qrcode-ai-new-new\site
+页面 134 个
+
+[X] B2  1 页 description 缺失或长度不在 40–160
+      - /qr-code-generator/menu/ (165 字符)
+
+[X] E1  119 页无 JS 词数不达标
+      - /affiliate-program — 564 词（需 ≥900）
+      - /app-download-link — 568 词（需 ≥900）
+      - /barcode-generator/code-128/ — 702 词（需 ≥900）
+      - /barcode-generator/code-39/ — 673 词（需 ≥900）
+      - /barcode-generator/data-matrix/ — 712 词（需 ≥900）
+      - /barcode-generator/ean-13/ — 711 词（需 ≥900）
+      - /barcode-generator/ean-8/ — 653 词（需 ≥900）
+      - /barcode-generator/editor — 693 词（需 ≥900）
+      - /barcode-generator/gs1-128/ — 674 词（需 ≥900）
+      - /barcode-generator/ — 525 词（需 ≥900）
+      - /barcode-generator/isbn/ — 632 词（需 ≥900）
+      - /barcode-generator/itf-14/ — 681 词（需 ≥900）
+      … 另有 8 项
+
+[X] E4  4 页正文独有率 <50%（模板复制品，AdSense 判重灾区）
+      - 10% 独有 — /features（1167 个 5-gram）
+      - 38% 独有 — /qr-code-art（661 个 5-gram）
+      - 46% 独有 — /qr-code-generator/linktree/（416 个 5-gram）
+      - 48% 独有 — /qr-code-generator/calendly/（396 个 5-gram）
+
+[X] F3  缺 7 个必备文件
+      - about.html
+      - faq.html
+      - 404.html
+      - privacy.html
+      - terms.html
+      - ads.txt
+      - llms.txt
+
+[!] B1b  12 页 title 超 60 字符
+      - /qr-code-generator/app-download/ (61) Free App Download QR Code Generator for One Link, 
+      - /qr-code-generator/canva/ (61) Free Design QR Code Generator for Templates and Ca
+      - /qr-code-generator/certificate/ (62) Free Certificate QR Code Generator for Verificatio
+      - /qr-code-generator/directory/ (64) Free Directory QR Code Generator for Listings and 
+      - /qr-code-generator/line/ (62) Free LINE QR Code Generator for Profiles and Offic
+      - /qr-code-generator/local-business/ (64) Free Local Business QR Code Generator for Directio
+      - /qr-code-generator/music/ (61) Free Music QR Code Generator for Tracks, Albums an
+      - /qr-code-generator/pdf-menu/ (61) Free Digital Menu QR Code Generator for Restaurant
+      - /qr-code-generator/schedule/ (64) Free Schedule QR Code Generator for Timetables and
+      - /qr-code-generator/survey-qr/ (61) Free Live Poll QR Code Generator for Events and Pr
+      - /qr-code-generator/text/ (63) Free Text QR Code Generator for Short Messages and
+      - /qr-code-generator/wechat/ (64) Free WeChat QR Code Generator for Profiles and Off
+
+[!] D2  2 页正文内链少于 3 条
+      - /dashboard — 0 条正文内链
+      - / — 2 条正文内链
+
+[!] D3  112 个孤儿页（无入链）
+      - /qr-code-generator/snapchat
+      - /qr-code-generator/link
+      - /qr-code-generator/line
+      - /qr-code-generator/payment
+      - /barcode-generator/upc-a
+      - /qr-code-generator/digital-business-card
+      - /qr-code-generator/twitter-x
+      - /qr-code-generator/bitcoin
+      - /qr-code-generator/certificate
+      - /qr-code-generator/form
+      - /qr-code-generator/rickroll
+      - /qr-code-generator/sms
+      … 另有 8 项
+
+[!] E2  123 页缺静态可读块（table/ol/6×details）
+      - /app-download-link
+      - /barcode-generator/code-128/
+      - /barcode-generator/code-39/
+      - /barcode-generator/data-matrix/
+      - /barcode-generator/ean-13/
+      - /barcode-generator/ean-8/
+      - /barcode-generator/editor
+      - /barcode-generator/gs1-128/
+      - /barcode-generator/
+      - /barcode-generator/isbn/
+      - /barcode-generator/itf-14/
+      - /barcode-generator/upc-a/
+      … 另有 8 项
+
+[!] F1  7 个 JS 未被任何页面引用（死代码）
+      - site/assets/i18n/ar.js
+      - site/assets/i18n/en-US.js
+      - site/assets/i18n/es.js
+      - site/assets/i18n/fr.js
+      - site/assets/i18n/hi.js
+      - site/assets/i18n/zh-CN.js
+      - site/assets/js/i18n.js
+
+[!] F2  4 处疑似假功能标记（需人工确认）
+      - [模拟] …ns by location, device, time and campaign. This panel shows simulated data so you can see the reporting layout…
+      - [模拟] …</div>       <p class="field-hint" style="margin-top:12px">Simulated feed for demonstration. Connect a dynamic…
+      - [模拟] …-hint" style="margin-top:12px">All figures on this page are simulated for demonstration. The CSV button export…
+      - [演示数据] …ass="section-head center">       <span class="eyebrow">Live demo data</span>       <h2>Scan Analytics at a Gla…
+
+============================================================
+BLOCKER 4   WARN 6   INFO 10
+============================================================
+报告已写入 D:\01 project\WorkBuddy\04_海外Niche网站\51_复刻网站10个\01 qrcode-ai-new-new\_kit\reports\qa-report.json

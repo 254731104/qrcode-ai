@@ -377,7 +377,7 @@ TYPES2 = [
     ),
     dict(
         slug="linktree", label="Link in Bio Tool", icon="🔗", color="#10b981",
-        title="Free Link in Bio QR Code Generator for Creator Pages",
+        title="Free Linktree-Style QR Code Generator for Social Profiles",
         desc="Create a QR code that opens a link-in-bio page with all your links in one place. Print it on merch, posters and packaging.",
         what="A link-in-bio QR code opens a single page holding your links in order. One printed code then carries a whole set of destinations instead of one.",
         use="Merchandise and packaging inserts, posters at pop-ups and events, creator cards at signings, and studio signage. It is the format for anyone who needs several destinations from one printed piece.",

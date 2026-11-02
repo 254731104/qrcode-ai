@@ -789,10 +789,10 @@ barcode_body = f"""
 {cta_band("Need a QR code instead?", "The same editor handles 60 QR content types with logos, brand colors and custom shapes.")}
 """
 
-page("barcode-generator.html",
+page("barcode-generator/editor.html",
      "Barcode Generator: Code 128, EAN-13, Data Matrix · QR Code AI",
      "Generate Code 128, Code 39, EAN-13, EAN-8, UPC-A, UPC-E, ITF-14, ISBN, GS1-128 and Data Matrix barcodes online for free.",
-     "/barcode-generator.html", barcode_body, "/qr-code.html", ORG_LD)
+     "/barcode-generator/editor.html", barcode_body, "/barcode-generator/editor.html", ORG_LD)
 
 # ============================================================ 9. TOOL PAGES (shared shell)
 def tool_page(filename, title, desc, path, current, hero_title, hero_text, ctas, blocks, faqs):
@@ -1119,7 +1119,7 @@ def custom_domain_body():
   <div class="panel">
     <div class="field">
       <label class="field-label" for="cdDomain">Your domain</label>
-      <input class="input" id="cdDomain" placeholder="go.yourbrand.com" value="go.yourbrand.com">
+      <input class="input" id="cdDomain" placeholder="go.yoursite.com" value="go.yoursite.com">
       <p class="field-hint">Add a CNAME record pointing to qr.example.com at your DNS provider.</p>
     </div>
     <div class="field">

@@ -128,7 +128,7 @@ def build_barcode_index():
       for you.</p>
     </div>
     <div class="type-editor-cta">
-      <a class="btn btn-primary btn-lg" href="{SITE_URL}/barcode-generator.html">Open the generator</a>
+      <a class="btn btn-primary btn-lg" href="{SITE_URL}/barcode-generator/editor.html">Open the generator</a>
       <p class="field-hint">Free, no account required, PNG / SVG / EPS / PDF export.</p>
     </div>
   </div>

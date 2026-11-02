@@ -24,7 +24,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 NAV_PRODUCT = [
     ("/index.html", "QR Code Generator", "🔗", "#2563eb", "Create a QR code for any of 60 content types"),
     ("/qr-code.html", "QR Code Art", "🎨", "#7c3aed", "AI-powered artistic QR designs from a text prompt"),
-    ("/barcode-generator.html", "Barcode Generator", "📊", "#364fc7", "Code 128, EAN-13, UPC-A, Data Matrix and more"),
+    ("/barcode-generator/editor.html", "Barcode Generator", "📊", "#364fc7", "Code 128, EAN-13, UPC-A, Data Matrix and more"),
     ("/url-shortener.html", "URL Shortener", "🔗", "#1864ab", "Short links with editable targets and scan tracking"),
     ("/tracking.html", "QR Code Tracking", "📈", "#0ca678", "Live scan analytics for every code you create"),
     ("/qr-code-art.html", "Image QR Code", "🖼️", "#e8590c", "Turn any photo or logo into a scannable artwork"),
@@ -44,7 +44,7 @@ FOOTER_PRODUCT = [
     ("/qr-code-art.html", "QR Code Art"),
     ("/custom-qr-code.html", "Custom QR Code"),
     ("/templates.html", "Templates"),
-    ("/barcode-generator.html", "Barcode Generator"),
+    ("/barcode-generator/editor.html", "Barcode Generator"),
     ("/url-shortener.html", "URL Shortener"),
 ]
 
@@ -112,6 +112,10 @@ def head(title, desc, path, extra="", locale=None, jsonld_blocks=None,
     locale = locale or DEFAULT_LOC
     if page_path is None:
         page_path = path.replace("index.html", "")
+        # 干净 URL：Cloudflare Pages 会把 /foo.html 301 到 /foo。
+        # canonical 必须写最终地址，否则每次抓取都多一跳（qa 规则 C2）。
+        if page_path.endswith(".html"):
+            page_path = page_path[:-5]
     canonical = SITE_URL + page_path
 
     # Static hreflang: one alternate per active locale, pointing at the
@@ -150,7 +154,7 @@ def head(title, desc, path, extra="", locale=None, jsonld_blocks=None,
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{canonical}">
-<meta property="og:image" content="assets/img/brand-og-image.jpg">
+<meta property="og:image" content="{SITE_URL}/assets/img/brand-og-image.jpg">
 <meta property="og:locale" content="{locale}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="{BRAND_TWITTER}">
@@ -186,7 +190,7 @@ def dropdown(items):
 I18N_LINK_KEYS = {
     "/affiliate-program.html": "footer.links.affiliateProgram",
     "/app-download-link.html": "footer.links.appDownloadLink",
-    "/barcode-generator.html": "nav.barcode",
+    "/barcode-generator/editor.html": "nav.barcode",
     "/contact.html": "footer.links.contact",
     "/contextual-routing.html": "footer.links.contextualRouting",
     "/custom-domain-name.html": "footer.links.customDomain",

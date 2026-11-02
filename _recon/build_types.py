@@ -648,7 +648,7 @@ QR_TYPES = [
         slug="domain", label="Custom Domain", icon="🌐", color="#5f3dc4",
         title="Free Custom Domain QR Code Generator for Branded Short Links",
         desc="Put your short links on your own domain. Branded links build trust and keep visitors in your own namespace.",
-        what="A custom domain means your short links read as yourbrand.link/xyz rather than a shared shortener address. The code still points to the same destination, but the link itself carries your brand.",
+        what="A custom domain means your short links read as yoursite.link/xyz rather than a shared shortener address. The code still points to the same destination, but the link itself carries your brand.",
         use="Campaigns that people may type or read aloud, printed material where the URL is visible in a caption, and agencies running client campaigns who need each client on a separate namespace.",
         steps=[("Point a subdomain at the service",
                 "Create a DNS record for the subdomain you want to use."),

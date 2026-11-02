@@ -28,6 +28,7 @@ PAGES = [
     ("/features", "0.7", "monthly"),
     ("/pricing", "0.8", "monthly"),
     ("/barcode-generator", "0.8", "monthly"),
+    ("/barcode-generator/editor", "0.8", "monthly"),
     ("/utm-builder", "0.8", "monthly"),
     ("/deep-link-generator", "0.8", "monthly"),
     ("/contextual-routing", "0.8", "monthly"),
@@ -38,8 +39,9 @@ PAGES = [
     ("/tracking", "0.8", "monthly"),
     ("/affiliate-program", "0.6", "monthly"),
     ("/contact", "0.5", "yearly"),
-    ("/sign-in", "0.3", "yearly"),
-    ("/sign-up", "0.6", "yearly"),
+    # sign-in / sign-up 是 noindex 页面，绝不能进 sitemap（qa 规则 C1b）
+    # 枢纽页必须进 sitemap，否则 93 个类型页没有父节点（qa 规则 C1）
+    ("/qr-code-generator", "0.9", "weekly"),
     ("/legal/privacy-policy", "0.3", "yearly"),
     ("/legal/terms-of-service", "0.3", "yearly"),
     ("/legal/dpa", "0.3", "yearly"),
@@ -67,7 +69,8 @@ for _d in TYPE_DIRS:
 
 ALL_PAGES = PAGES + TYPE_PAGES
 
-LASTMOD = "2026-10-29"
+import datetime
+LASTMOD = datetime.date.today().isoformat()   # 构建日期，不写死（写死会让 Google 认为站点停更）
 
 
 def locale_path(path, locale):
