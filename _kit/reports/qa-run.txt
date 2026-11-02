@@ -42,18 +42,18 @@
       - / — 2 条正文内链
 
 [!] D3  112 个孤儿页（无入链）
-      - /qr-code-generator/portfolio
-      - /qr-code-generator/wifi-menu
-      - /barcode-generator/upc-e
-      - /qr-code-generator/map
-      - /qr-code-generator/vk
-      - /qr-code-generator/location
-      - /qr-code-generator/link-in-bio
-      - /qr-code-generator/linkedin
-      - /barcode-generator/code-128
-      - /qr-code-generator/local-business
-      - /qr-code-generator/upi-payment
-      - /qr-code-generator/digital-business-card
+      - /qr-code-generator/asset
+      - /qr-code-generator/loyalty
+      - /qr-code-generator/deep-link
+      - /qr-code-generator/coupon
+      - /qr-code-generator/sms
+      - /qr-code-generator/tripadvisor
+      - /qr-code-generator/wechat
+      - /qr-code-generator/mecard
+      - /qr-code-generator/schedule
+      - /qr-code-generator/appointment
+      - /qr-code-generator/facebook
+      - /qr-code-generator/rickroll
       … 另有 8 项
 
 [!] E2  123 页缺静态可读块（table/ol/6×details）
@@ -87,6 +87,6 @@
       - [演示数据] …ass="section-head center">       <span class="eyebrow">Live demo data</span>       <h2>Scan Analytics at a Gla…
 
 ============================================================
-BLOCKER 2   WARN 6   INFO 11
+BLOCKER 2   WARN 6   INFO 12
 ============================================================
 报告已写入 D:\01 project\WorkBuddy\04_海外Niche网站\51_复刻网站10个\01 qrcode-ai-new-new\_kit\reports\qa-report.json

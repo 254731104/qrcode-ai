@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-02T11:26:42",
+  "generated_at": "2026-11-02T11:35:38",
   "site": "D:\\01 project\\WorkBuddy\\04_海外Niche网站\\51_复刻网站10个\\01 qrcode-ai-new-new\\site",
   "pages": 137,
   "summary": {
     "blocker": 2,
     "warn": 6,
-    "info": 11
+    "info": 12
   },
   "results": [
     {
@@ -80,26 +80,26 @@
       "level": "WARN",
       "msg": "112 个孤儿页（无入链）",
       "detail": [
-        "/qr-code-generator/portfolio",
-        "/qr-code-generator/wifi-menu",
-        "/barcode-generator/upc-e",
-        "/qr-code-generator/map",
-        "/qr-code-generator/vk",
-        "/qr-code-generator/location",
-        "/qr-code-generator/link-in-bio",
-        "/qr-code-generator/linkedin",
-        "/barcode-generator/code-128",
-        "/qr-code-generator/local-business",
-        "/qr-code-generator/upi-payment",
-        "/qr-code-generator/digital-business-card",
-        "/qr-code-generator/link",
-        "/qr-code-generator/deep-link",
-        "/qr-code-generator/certificate",
-        "/qr-code-generator/pix",
-        "/qr-code-generator/google-docs",
-        "/qr-code-generator/resume",
         "/qr-code-generator/asset",
-        "/qr-code-generator/app-download"
+        "/qr-code-generator/loyalty",
+        "/qr-code-generator/deep-link",
+        "/qr-code-generator/coupon",
+        "/qr-code-generator/sms",
+        "/qr-code-generator/tripadvisor",
+        "/qr-code-generator/wechat",
+        "/qr-code-generator/mecard",
+        "/qr-code-generator/schedule",
+        "/qr-code-generator/appointment",
+        "/qr-code-generator/facebook",
+        "/qr-code-generator/rickroll",
+        "/qr-code-generator/google-slides",
+        "/qr-code-generator/pix",
+        "/qr-code-generator/telegram",
+        "/qr-code-generator/youtube",
+        "/barcode-generator/ean-8",
+        "/qr-code-generator/amazon",
+        "/barcode-generator/ean-13",
+        "/qr-code-generator/menu-pdf"
       ]
     },
     {
@@ -224,6 +224,12 @@
       "rule": "F3",
       "level": "INFO",
       "msg": "必备文件齐全（11 项）",
+      "detail": []
+    },
+    {
+      "rule": "G1",
+      "level": "INFO",
+      "msg": "全局 [hidden]{display:none!important} 已兜底",
       "detail": []
     }
   ]

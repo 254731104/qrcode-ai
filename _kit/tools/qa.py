@@ -545,6 +545,55 @@ def rule_F(pages):
         add("F3", INFO, "必备文件齐全（11 项）")
 
 
+# ---------------------------------------------------------------- G 渲染层
+
+def rule_G(pages):
+    """G1: HTML hidden 属性被组件 CSS 的 display 覆盖 —— 看不见的图层其实画在页面上。
+
+    典型事故：.sheet-overlay { display: grid } 让 <div hidden> 照样铺满整块卡片，
+    两层半透明遮罩叠加把首屏控制台糊成一片灰。
+    """
+    css_dir = os.path.join(SITE, "assets", "css")
+    css = ""
+    if os.path.isdir(css_dir):
+        for fn in sorted(os.listdir(css_dir)):
+            if fn.endswith(".css"):
+                css += read(os.path.join(css_dir, fn)) + "\n"
+
+    has_global = re.search(r"\[hidden\]\s*\{[^}]*display\s*:\s*none\s*!important", css)
+    if has_global:
+        add("G1", INFO, "全局 [hidden]{display:none!important} 已兜底")
+        return
+
+    # 收集「设了非 none display」的类名
+    display_classes = set()
+    for sel, decls in re.findall(r"([^{}]+)\{([^{}]*)\}", css):
+        m = re.search(r"display\s*:\s*([a-z-]+)", decls)
+        if not m or m.group(1) == "none":
+            continue
+        for cls in re.findall(r"\.([A-Za-z0-9_-]+)", sel):
+            display_classes.add(cls)
+
+    hits = []
+    tag_re = re.compile(r"<([a-zA-Z][\w-]*)\b([^>]*?)\shidden(?=[\s/>])", re.S)
+    for p, html in pages:
+        for m in tag_re.finditer(html):
+            tag = m.group(2)
+            cm = re.search(r'class="([^"]*)"', tag)
+            if not cm:
+                continue
+            bad = [c for c in cm.group(1).split() if c in display_classes]
+            if bad:
+                hits.append(f"{rel(p)}  <{m.group(1)} class=\"{' '.join(bad)}\" hidden>")
+
+    if hits:
+        add("G1", BLOCKER,
+            f"{len(hits)} 个元素 hidden 被 CSS display 覆盖（会以遮罩/错位形式画出来）",
+            hits[:20])
+    else:
+        add("G1", INFO, "无 hidden 覆盖问题")
+
+
 # ---------------------------------------------------------------- 主流程
 def main():
     ap = argparse.ArgumentParser()
@@ -566,7 +615,7 @@ def main():
                   and not os.path.basename(p).startswith("google")]  # GSC 验证文件不是页面
     pages = [(p, read(p)) for p in sorted(html_files)]
 
-    groups = set((args.only or "A,B,C,D,E,F").upper().split(","))
+    groups = set((args.only or "A,B,C,D,E,F,G").upper().split(","))
 
     print(f"扫描 {SITE}")
     print(f"页面 {len(pages)} 个\n")
@@ -582,6 +631,8 @@ def main():
         rule_E(pages, locs)
     if "F" in groups:
         rule_F(pages)
+    if "G" in groups:
+        rule_G(pages)
 
     # ---- 输出
     order = {BLOCKER: 0, WARN: 1, INFO: 2}
