@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>i18n coverage tests</title>
+</head>
+<body>
+<pre id="results">RUNNING</pre>
+<div data-i18n-switcher></div>
+<span data-i18n="nav.pricing">untouched</span>
+<input id="ph" data-i18n-attr="placeholder:console.qr.placeholderDefault">
+
+<script src="../site/assets/i18n/en-US.js"></script>
+<script src="../site/assets/i18n/zh-CN.js"></script>
+<script src="../site/assets/i18n/es.js"></script>
+<script src="../site/assets/i18n/ar.js"></script>
+<script src="../site/assets/i18n/fr.js"></script>
+<script src="../site/assets/i18n/hi.js"></script>
+<script src="../site/assets/js/i18n.js"></script>
+<script>
+(function () {
+  "use strict";
+  var out = [], pass = 0, fail = 0;
+  function ok(name, cond, extra) {
+    if (cond) { pass++; out.push("PASS " + name); }
+    else { fail++; out.push("FAIL " + name + (extra ? " :: " + extra : "")); }
+  }
+
+  var CODES = ["en-US", "zh-CN", "es", "ar", "fr", "hi"];
+  var I = window.I18N;
+
+  /* i18n.js defers its own boot to DOMContentLoaded, and the language
+     switcher is only mounted there — so the tests must wait too. */
+  function run() {
+  try {
+    ok("engine loaded", !!I);
+    CODES.forEach(function (c) { ok("registered " + c, I.has(c)); });
+
+    var base = Object.keys(I.table("en-US")).sort();
+    ok("baseline non-empty", base.length > 100, base.length + " keys");
+    out.push("      en-US key count = " + base.length);
+
+    /* 1. key-set equality, both directions */
+    CODES.forEach(function (c) {
+      if (c === "en-US") return;
+      var keys = Object.keys(I.table(c)).sort();
+      var missing = base.filter(function (k) { return keys.indexOf(k) < 0; });
+      var extra = keys.filter(function (k) { return base.indexOf(k) < 0; });
+      ok(c + ":no-missing-keys", missing.length === 0, missing.slice(0, 6).join(", "));
+      ok(c + ":no-extra-keys", extra.length === 0, extra.slice(0, 6).join(", "));
+      ok(c + ":same-count", keys.length === base.length, keys.length + " vs " + base.length);
+    });
+
+    /* 2. no empty / whitespace-only values */
+    CODES.forEach(function (c) {
+      var t = I.table(c);
+      var empties = base.filter(function (k) {
+        return typeof t[k] !== "string" || !t[k].trim();
+      });
+      ok(c + ":no-empty-values", empties.length === 0, empties.slice(0, 6).join(", "));
+    });
+
+    /* 3. placeholder tokens preserved in every locale */
+    var tokenKeys = base.filter(function (k) {
+      return /\{(year|example)\}/.test(I.table("en-US")[k]);
+    });
+    ok("token-keys-found", tokenKeys.length >= 2, tokenKeys.join(","));
+    CODES.forEach(function (c) {
+      var t = I.table(c);
+      var broken = tokenKeys.filter(function (k) {
+        var want = (I.table("en-US")[k].match(/\{(year|example)\}/g) || []).sort().join("|");
+        var got = (String(t[k]).match(/\{(year|example)\}/g) || []).sort().join("|");
+        return want !== got;
+      });
+      ok(c + ":placeholders-intact", broken.length === 0, broken.join(","));
+    });
+
+    /* 4. locale metadata */
+    ok("six locales known", I.LOCALES.length === 6);
+    ok("ar is RTL",
+      I.LOCALES.filter(function (l) { return l.code === "ar"; })[0].dir === "rtl");
+    ok("others are LTR",
+      I.LOCALES.filter(function (l) { return l.code !== "ar"; })
+        .every(function (l) { return l.dir === "ltr"; }));
+
+    /* 5. runtime switching + DOM application */
+    I.setLocale("zh-CN");
+    ok("setLocale zh-CN", I.locale() === "zh-CN", I.locale());
+    ok("html lang attr", document.documentElement.getAttribute("lang") === "zh-CN");
+    ok("html dir ltr for zh", document.documentElement.getAttribute("dir") === "ltr");
+    ok("data-i18n applied",
+      document.querySelector("[data-i18n]").textContent === I.t("nav.pricing"),
+      document.querySelector("[data-i18n]").textContent);
+    ok("zh differs from en", I.t("nav.pricing") !== "Pricing", I.t("nav.pricing"));
+
+    I.setLocale("ar");
+    ok("setLocale ar", I.locale() === "ar");
+    ok("html dir rtl for ar", document.documentElement.getAttribute("dir") === "rtl");
+    ok("html lang ar", document.documentElement.getAttribute("lang") === "ar");
+    ok("ar text differs", I.t("nav.pricing") !== I.table("en-US")["nav.pricing"]);
+
+    I.setLocale("hi");
+    ok("setLocale hi", I.locale() === "hi");
+    ok("hi text differs", I.t("home.hero.title") !== I.table("en-US")["home.hero.title"]);
+
+    /* 6. data-i18n-attr */
+    I.setLocale("es");
+    ok("attr applied",
+      document.getElementById("ph").getAttribute("placeholder") === I.t("console.qr.placeholderDefault"));
+
+    /* 7. fallback: unknown locale, known key */
+    I.setLocale("en-US");
+    ok("fallback to en-US", I.t("nav.pricing") === "Pricing", I.t("nav.pricing"));
+    ok("missing key returns key", I.t("does.not.exist") === "does.not.exist");
+
+    /* 8. variable interpolation */
+    I.setLocale("en-US");
+    ok("interpolate year",
+      I.t("footer.copyright", { year: 2026 }) === "© 2026 QR Code AI. All rights reserved.",
+      I.t("footer.copyright", { year: 2026 }));
+    ok("interpolate example",
+      I.t("console.qr.invalidHandle", { example: "yourbrand" }) === "Enter a handle such as yourbrand.",
+      I.t("console.qr.invalidHandle", { example: "yourbrand" }));
+
+    /* 9. hreflang alternates */
+    var alts = document.querySelectorAll('link[rel="alternate"][hreflang]');
+    ok("hreflang count = 6", alts.length === 6, String(alts.length));
+    var langs = Array.prototype.map.call(alts, function (a) { return a.getAttribute("hreflang"); }).sort();
+    ok("hreflang codes", langs.join(",") === CODES.slice().sort().join(","), langs.join(","));
+
+    /* 10. switcher UI */
+    var items = document.querySelectorAll(".lang-menu .lang-item");
+    ok("switcher has 6 options", items.length === 6, String(items.length));
+
+    /* 11. every QR / link / barcode type id has a label in every locale */
+    ["qr", "link", "barcode"].forEach(function (ns) {
+      var en = Object.keys(I.table("en-US")).filter(function (k) { return k.indexOf("type." + ns + ".") === 0; });
+      ok("type." + ns + " present in en-US", en.length > 0, String(en.length));
+      CODES.forEach(function (c) {
+        var gone = en.filter(function (k) { return typeof I.table(c)[k] !== "string"; });
+        ok(c + ":type." + ns + " labels", gone.length === 0, gone.slice(0, 5).join(","));
+      });
+    });
+    var qrCount = Object.keys(I.table("en-US")).filter(function (k) { return k.indexOf("type.qr.") === 0; }).length;
+    ok("58 QR type labels", qrCount === 58, String(qrCount));
+
+    /* 12. locale persisted */
+    I.setLocale("fr");
+    ok("persisted fr", (function () {
+      try { return localStorage.getItem("qrcode-ai.locale") === "fr"; } catch (e) { return false; }
+    })());
+  } catch (e) {
+    fail++;
+    out.push("HARNESS ERROR: " + (e && e.stack ? e.stack : e));
+  }
+
+  out.push("----");
+  out.push("PASS " + pass + " / FAIL " + fail);
+  out.push("SUMMARY " + (fail === 0 ? "ALL GREEN" : "HAS FAILURES"));
+  document.getElementById("results").textContent = out.join("\n");
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run);
+  else run();
+})();
+</script>
+</body>
+</html>

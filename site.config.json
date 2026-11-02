@@ -1,0 +1,60 @@
+{
+  "_README": "上线前必改清单见 site/_LAUNCH_CHECKLIST.md。所有含 __ 占位符的值都要替换成真实值。",
+  "brand": {
+    "name": "__NAME__",
+    "shortName": "__NAME__",
+    "tagline": "__BRAND_TAGLINE__",
+    "description": "__BRAND_DESCRIPTION__",
+    "twitterHandle": "__BRAND_TWITTER__",
+    "ogImage": "assets/img/brand-og-image.jpg",
+    "logoSvg": "assets/img/logo.svg"
+  },
+  "site": {
+    "url": "__SITE_URL__",
+    "localePrefix": true,
+    "defaultLocale": "en-US",
+    "activeLocales": [
+      "en-US"
+    ],
+    "gscFile": "google5aa71d56b18699db.html"
+  },
+  "adsense": {
+    "publisherId": "__ADSENSE_PUBLISHER_ID__",
+    "enabled": false,
+    "_note": "enabled=false 时 build_seo.py 不写 ads.txt。开通后填入自己的 pub- 开头 ID 并置 true。"
+  },
+  "affiliate": {
+    "commissionPercent": "__AFFILIATE_COMMISSION__"
+  },
+  "legal": {
+    "companyName": "__LEGAL_COMPANY__",
+    "registeredAddress": "__LEGAL_ADDRESS__",
+    "contactEmail": "__CONTACT_EMAIL__"
+  },
+  "pricing": {
+    "_note": "真实定价见原站 odin.qrcode-ai.com/premium/pricing 实测值，已按真实档位建模。",
+    "currency": "USD",
+    "monthly": 14.99,
+    "yearly": 89.99,
+    "lifetime": 89.99,
+    "freeTier": {
+      "qrCodes": 3,
+      "smartLinks": 3,
+      "barcodes": 3,
+      "aiCredits": 5,
+      "freeWorkspaces": 2,
+      "trialDays": 7
+    },
+    "apiCreditPrice": 0.01,
+    "apiCreditCost": {
+      "art": 12,
+      "image": 7,
+      "custom": 2
+    }
+  },
+  "seo": {
+    "jsonLd": true,
+    "hreflang": true,
+    "superellipse": true
+  }
+}

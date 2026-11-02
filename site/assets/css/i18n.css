@@ -1,0 +1,126 @@
+/* ==========================================================================
+   i18n.css — language switcher + RTL support
+   Loaded after the theme so it can override direction-sensitive rules.
+   All direction-aware spacing uses CSS logical properties, so the same
+   declaration serves LTR and RTL.
+   ========================================================================== */
+
+/* ------------------------------------------------------- switcher chrome -- */
+.lang-switcher {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.lang-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 11px;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  transition: border-color .16s ease, background .16s ease;
+}
+
+.lang-btn:hover,
+.lang-btn[aria-expanded="true"] {
+  border-color: rgba(148, 163, 184, 0.6);
+  background: rgba(148, 163, 184, 0.1);
+}
+
+.lang-btn:focus-visible {
+  outline: 2px solid #005eff;
+  outline-offset: 2px;
+}
+
+.lang-globe { font-size: 14px; line-height: 1; }
+
+.lang-menu {
+  position: absolute;
+  inset-block-start: calc(100% + 8px);
+  inset-inline-end: 0;
+  z-index: 60;
+  min-width: 168px;
+  padding: 6px;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-radius: 12px;
+  background: #0b1220;
+  color: #e6edf7;
+  box-shadow: 0 18px 40px rgba(2, 6, 23, .45);
+  list-style: none;
+}
+
+.lang-menu[hidden] { display: none; }
+
+.lang-item {
+  display: block;
+  width: 100%;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 13px;
+  text-align: start;
+  cursor: pointer;
+}
+
+.lang-item:hover { background: rgba(148, 163, 184, 0.14); }
+
+.lang-item.is-active {
+  background: rgba(0, 94, 255, 0.16);
+  color: #7fb0ff;
+  font-weight: 700;
+}
+
+/* ---------------------------------------------------------------- RTL ---- */
+/* Logical properties first: they flip automatically. */
+:where([dir="rtl"]) .nav-wrapper,
+:where([dir="rtl"]) .footer-content,
+:where([dir="rtl"]) .console-grid,
+:where([dir="rtl"]) .feature-grid,
+:where([dir="rtl"]) .steps-grid {
+  direction: rtl;
+}
+
+[dir="rtl"] .lang-menu { inset-inline-end: auto; inset-inline-start: 0; }
+
+/* Mirror directional glyphs: chevrons, arrows, "back"/"next" icons. */
+[dir="rtl"] .nav-link svg,
+[dir="rtl"] .dropdown-link svg,
+[dir="rtl"] .breadcrumb svg,
+[dir="rtl"] .chevron,
+[dir="rtl"] [data-dir-icon] {
+  transform: scaleX(-1);
+}
+
+/* Keep left-to-right runs readable inside RTL paragraphs. */
+[dir="rtl"] input[type="url"],
+[dir="rtl"] input[type="email"],
+[dir="rtl"] input[type="tel"],
+[dir="rtl"] .console-input,
+[dir="rtl"] code,
+[dir="rtl"] .mono {
+  direction: ltr;
+  text-align: start;
+}
+
+[dir="rtl"] .type-badge,
+[dir="rtl"] .badge {
+  margin-inline-start: auto;
+}
+
+/* Latin brand names must not be reordered inside RTL text. */
+[dir="rtl"] .logo-mark,
+[dir="rtl"] .brand-name {
+  direction: ltr;
+  unicode-bidi: isolate;
+}

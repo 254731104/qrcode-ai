@@ -1,0 +1,304 @@
+/* ==========================================================================
+   Type landing pages + original-signature shape corrections.
+
+   1. superellipse corners
+      The most recognisable visual signature: buttons and
+      inputs use squircle corners, not a plain circular border-radius.
+      Measured from the live stylesheet:
+        --corner-shape-compact   superellipse(1.4)   buttons, inputs
+        --corner-shape-standard  superellipse(1.25)  standard containers
+
+      superellipse() is supported in Chrome 111+, Safari 16.4+ and
+      Firefox 128+. Older engines fall back to the plain radius in the
+      same declaration, so nothing breaks.
+
+   2. Type landing page blocks
+      Layout for the 93 generated type/barcode landing pages: breadcrumbs,
+      three-step blocks, feature cards, related-type links and FAQ.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Signature shape
+   -------------------------------------------------------------------------- */
+.btn,
+.btn-sm,
+.btn-lg,
+.btn-icon {
+  border-radius: var(--corner-shape-compact);
+}
+
+/* Fallback for engines without superellipse(): the browser discards the
+   whole declaration if it cannot parse the value, so a second plain
+   declaration keeps the shape reasonable there. */
+@supports not (border-radius: superellipse(1.4)) {
+  .btn,
+  .btn-sm,
+  .btn-lg,
+  .btn-icon {
+    border-radius: 14px;
+  }
+}
+
+input[type="text"],
+input[type="email"],
+input[type="url"],
+input[type="tel"],
+input[type="number"],
+input[type="search"],
+input[type="password"],
+input[type="email"],
+textarea,
+select {
+  border-radius: var(--corner-shape-compact);
+}
+
+@supports not (border-radius: superellipse(1.4)) {
+  input[type="text"],
+  input[type="email"],
+  input[type="url"],
+  input[type="tel"],
+  input[type="number"],
+  input[type="search"],
+  input[type="password"],
+  textarea,
+  select {
+    border-radius: 12px;
+  }
+}
+
+/* The editor panel and other raised surfaces use the standard shape. */
+.card,
+.panel,
+.sheet,
+.modal,
+.dropdown,
+.nav-dropdown {
+  border-radius: var(--corner-shape-standard);
+}
+
+@supports not (border-radius: superellipse(1.25)) {
+  .card,
+  .panel,
+  .sheet,
+  .modal,
+  .dropdown,
+  .nav-dropdown {
+    border-radius: 18px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   2. Type landing page blocks
+   -------------------------------------------------------------------------- */
+.crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+.crumbs a {
+  color: var(--muted);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color 0.15s var(--ease-out), border-color 0.15s var(--ease-out);
+}
+.crumbs a:hover { color: var(--foreground); border-bottom-color: var(--border); }
+.crumbs span { opacity: 0.55; }
+.crumbs span:last-child { opacity: 1; color: var(--foreground); }
+
+.type-editor-cta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 26px;
+}
+.type-editor-cta .btn-lg { height: 46px; padding: 0 24px; font-size: 16px; }
+
+/* Three-step block */
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  margin-top: 8px;
+}
+.step {
+  padding: 22px 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--corner-shape-standard);
+  background: var(--surface);
+}
+@supports not (border-radius: superellipse(1.25)) {
+  .step { border-radius: 18px; }
+}
+.step-num {
+  display: inline-block;
+  font-family: var(--f-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+.step h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+  font-family: var(--f-display);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.step p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.62;
+  color: var(--subtitle);
+}
+
+/* Feature cards */
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+  margin-top: 8px;
+}
+.feature {
+  padding: 20px;
+  border-radius: var(--corner-shape-standard);
+  background: var(--card);
+}
+@supports not (border-radius: superellipse(1.25)) {
+  .feature { border-radius: 18px; }
+}
+.feature h3 {
+  margin: 0 0 7px;
+  font-size: 16px;
+  font-family: var(--f-display);
+  font-weight: 600;
+}
+.feature p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--subtitle);
+}
+
+/* Related type links */
+.related-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 6px;
+}
+.related-link {
+  display: inline-flex;
+  align-items: center;
+  height: 34px;
+  padding: 0 15px;
+  border: 1px solid var(--border);
+  border-radius: var(--corner-shape-compact);
+  font-size: 13.5px;
+  text-decoration: none;
+  color: var(--foreground);
+  background: var(--surface);
+  transition: border-color 0.15s var(--ease-out), transform 0.15s var(--ease-spring-80);
+}
+.related-link:hover {
+  border-color: var(--primary);
+  transform: translateY(-1px);
+}
+@supports not (border-radius: superellipse(1.4)) {
+  .related-link { border-radius: 12px; }
+}
+
+/* FAQ list — native <details> so it works with no JS */
+.tfaq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.tfaq-item {
+  border: 1px solid var(--border);
+  border-radius: var(--corner-shape-standard);
+  background: var(--surface);
+  overflow: hidden;
+}
+@supports not (border-radius: superellipse(1.25)) {
+  .tfaq-item { border-radius: 18px; }
+}
+.tfaq-item summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 16px 20px;
+  font-size: 15.5px;
+  font-family: var(--f-display);
+  font-weight: 600;
+  position: relative;
+  padding-right: 44px;
+}
+.tfaq-item summary::-webkit-details-marker { display: none; }
+.tfaq-item summary::after {
+  content: "";
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  margin-top: -5px;
+  border-right: 1.6px solid var(--muted);
+  border-bottom: 1.6px solid var(--muted);
+  transform: rotate(45deg);
+  transition: transform 0.2s var(--ease-out);
+}
+.tfaq-item[open] summary::after { transform: rotate(-135deg); margin-top: -2px; }
+.tfaq-a {
+  padding: 0 20px 18px;
+}
+.tfaq-a p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--subtitle);
+}
+
+/* CTA band reused by the type pages */
+.tcta-band {
+  text-align: center;
+  padding: 40px 28px;
+  border-radius: var(--corner-shape-standard);
+  background: var(--card);
+}
+@supports not (border-radius: superellipse(1.25)) {
+  .tcta-band { border-radius: 18px; }
+}
+.tcta-band h2 {
+  margin: 0 0 10px;
+  font-size: clamp(22px, 2.6vw, 30px);
+  font-family: var(--f-display);
+  letter-spacing: -0.015em;
+}
+.tcta-band p {
+  margin: 0 0 20px;
+  color: var(--subtitle);
+}
+
+/* --------------------------------------------------------------------------
+   3. Editorial serif for long-form passages
+   -------------------------------------------------------------------------- */
+.tprose {
+  max-width: 74ch;
+}
+.tprose h2 {
+  margin: 0 0 16px;
+  font-size: clamp(22px, 2.6vw, 30px);
+  font-family: var(--f-display);
+  letter-spacing: -0.015em;
+}
+.tprose p {
+  margin: 0 0 16px;
+  font-size: 16.5px;
+  line-height: 1.72;
+  color: var(--subtitle);
+}
