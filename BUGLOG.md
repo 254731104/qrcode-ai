@@ -43,6 +43,9 @@
 
 > 说明：这是「单条 CSS 覆盖全局属性」引发的连锁缺陷，一处修复同时解决遮罩、面板堆叠、字段误显三类现象。此类问题肉眼看着像"样式没做完"，实际是 DOM 语义被样式打断，只靠翻页面永远找不全，故固化为 G1 自动规则。
 
+| 14 | P0 | 下拉菜单标题与描述挤成一行（"QR Code Generator60 content types"） | `.dd-title` / `.dd-desc` 是行内 span，在 3 列 grid 里并排 | 两者改 `display:block`，文本容器加 `min-width:0` | 目视 |
+| 15 | P1 | 双击 `site/index.html` 打开，点任意导航/下拉项都报 `ERR_FILE_NOT_FOUND` | 全站内链是根绝对路径 `/features.html`，在 `file://` 下解析成 D 盘根目录。这是云端部署（Cloudflare Pages）的正确写法，本地必须走 HTTP | 新增 `_kit/preview.py` + `preview.bat`，在 `127.0.0.1:8765` 提供本地 HTTP 预览，含 404 页与 clean URL 兜底 | 关键路径 200，缺页 404 |
+
 ---
 
 ## 未修复（2 项阻断 + 6 项警告）
