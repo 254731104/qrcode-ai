@@ -1,2 +1,6 @@
 # 测试运行产物（由 tests/dump_qr.js 生成，可随时重建）
 tests/qr-dump.json
+
+# Python 构建脚本缓存
+__pycache__/
+*.pyc
