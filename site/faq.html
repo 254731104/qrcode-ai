@@ -27,6 +27,13 @@
 <link rel="stylesheet" href="assets/css/site.css">
 <link rel="stylesheet" href="assets/css/types.css">
 <script src="assets/js/site-config.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script defer src="assets/i18n/en-US.js"></script>
+<script defer src="assets/i18n/zh-CN.js"></script>
+<script defer src="assets/i18n/es.js"></script>
+<script defer src="assets/i18n/fr.js"></script>
+<script defer src="assets/i18n/ar.js"></script>
+<script defer src="assets/i18n/hi.js"></script>
 <script src="assets/js/brand-fill.js"></script>
 <script>(function(){var t=null;try{t=localStorage.getItem("qrcode-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a QR code?","acceptedAnswer":{"@type":"Answer","text":"A QR code is a two-dimensional barcode that stores data in a square grid of black and white modules. A scanner reads the grid and returns the original text, which is usually a URL but can be a phone number, a Wi-Fi password or a contact card."}},{"@type":"Question","name":"How much data fits in one QR code?","acceptedAnswer":{"@type":"Answer","text":"A version 40 QR code at error-correction level L holds up to 2,953 bytes, 4,296 alphanumeric characters or 7,089 digits. At level H — the level that still decodes when a quarter of the code is damaged — the same symbol holds about 1,273 bytes."}},{"@type":"Question","name":"Which error-correction level should I choose?","acceptedAnswer":{"@type":"Answer","text":"Use level M for screen display and level Q or H for print that will be handled, folded or placed outdoors. Higher levels make the code denser, so it needs more physical space to stay scannable."}},{"@type":"Question","name":"Why does my QR code fail to scan?","acceptedAnswer":{"@type":"Answer","text":"The four usual causes are: too little contrast, a missing quiet zone, a code printed smaller than about 2 cm on each side, or a logo covering more than a third of the symbol. Any one of them will defeat a phone camera even when the encoding itself is correct."}},{"@type":"Question","name":"Is there a difference between a static and a dynamic QR code?","acceptedAnswer":{"@type":"Answer","text":"A static code contains the destination data itself, so it can never be edited and never expires. A dynamic code contains a short redirect URL that you can repoint later, which is what makes scan tracking possible."}},{"@type":"Question","name":"Can I change the destination of a code after printing it?","acceptedAnswer":{"@type":"Answer","text":"Only if it is a dynamic code. With a static code the destination is part of the image, so changing it means printing a new code."}},{"@type":"Question","name":"Do I need an account to download a code?","acceptedAnswer":{"@type":"Answer","text":"No. Open the generator, enter your data, pick a size and download. Accounts exist for saving a library and for dynamic codes, not for basic use."}},{"@type":"Question","name":"What file format should I export?","acceptedAnswer":{"@type":"Answer","text":"SVG for print, because it scales without pixelation. PNG at 1024 pixels for web and social use. Avoid JPEG: its compression creates artefacts around module edges that scanners dislike."}},{"@type":"Question","name":"Which barcode format do I need?","acceptedAnswer":{"@type":"Answer","text":"Retail products sold in North America use UPC-A; most of the rest of the world uses EAN-13. Internal logistics labels usually use Code 128 because it encodes full ASCII. Library and book codes use ISBN-13, which is EAN-13 with a 978 or 979 prefix."}},{"@type":"Question","name":"Why do EAN and UPC codes need a check digit?","acceptedAnswer":{"@type":"Answer","text":"The final digit is computed from the preceding ones with a weighted sum. A scanner uses it to reject a misread instead of returning the wrong product. Our encoder calculates it automatically — you only provide the base digits."}},{"@type":"Question","name":"What is a Data Matrix code and when should I use one?","acceptedAnswer":{"@type":"Answer","text":"Data Matrix is a square two-dimensional symbol that stays readable at very small print sizes and tolerates low contrast. It is common on electronics, pharmaceutical packaging and industrial parts where a QR code would be too large or too fragile."}},{"@type":"Question","name":"Can I put my logo in the middle of a QR code?","acceptedAnswer":{"@type":"Answer","text":"Yes, provided the logo stays under roughly 30 percent of the symbol area and you raise the error-correction level to Q or H to compensate. Always test the finished code with two different phones before you print a thousand copies."}},{"@type":"Question","name":"Are the codes generated here safe to use commercially?","acceptedAnswer":{"@type":"Answer","text":"Yes. The output is a plain image file that you own. There is no watermark, no attribution requirement and no license fee, whether you print one label or fifty thousand."}},{"@type":"Question","name":"How small can I print a QR code?","acceptedAnswer":{"@type":"Answer","text":"The practical rule is that the code should be at least one tenth of the scanning distance. For a poster read from two metres that means at least 20 cm; for a business card read at 20 cm, about 2 cm is enough."}},{"@type":"Question","name":"Why is the tool free, and what is the catch?","acceptedAnswer":{"@type":"Answer","text":"There is no catch in the encoder — it is a self-contained script that runs in the browser. The site is funded by advertising on the article pages and by an optional subscription for features that need a server, such as dynamic redirects and scan statistics."}}]}</script>
@@ -62,7 +69,7 @@
   </div>
 </header>
 
-<aside class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
   <div class="mobile-nav-head">
     <span class="header-logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm8-2h3v3h-3v-3zm5 0h3v3h-3v-3zm-5 5h3v3h-3v-3zm5 0h3v3h-3v-3z"/></svg></span><span>__NAME__</span></span>
     <button type="button" class="icon-btn" data-mobile-nav-close aria-label="Close menu" onclick="document.getElementById('mobile-nav').classList.remove('is-open');document.querySelector('[data-nav-scrim]').classList.remove('is-open')">
@@ -83,7 +90,7 @@
     <a class="mobile-nav-link" href="/sign-up.html">Create account</a>
     <a class="btn btn-primary btn-block" href="/sign-up.html" style="margin-top:16px">Get Started Free</a>
   </div>
-</aside>
+</nav>
 
 <section class="page-hero">
   <div class="wrap">
@@ -170,6 +177,25 @@
   </div>
 </section>
 
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Page summary</span>
+      <h2>What this page covers: QR Code and Barcode FAQ — capacity, scanning, formats</h2>
+    </div>
+    <div class="tprose">
+      <p>Direct answers on QR code capacity, error-correction levels, why a code fails to scan, which barcode format to use, and what this tool stores. The guidance here is arranged around Still stuck?, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use.</p>
+      <p>The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform.</p>
+    </div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Section</th><th>What it says here</th><th>When to use it</th></tr></thead>
+      <tbody><tr><th scope="row">Still stuck?</th><td>If a code you generated here will not scan, the fastest route to a fix is an email with the exact payload you entered</td><td>Read this part of QR Code and Barcode FAQ — capacity, before choosing a format for faq.html.</td></tr></tbody>
+    </table></div>
+    <p class="field-hint">Browse the full set of content types from the <a href="/qr-code-generator/">QR code generator index</a> or the <a href="/barcode-generator/">barcode generator index</a>.</p>
+    <p class="field-hint">While reading QR Code and Barcode FAQ — capacity, scanning,, you may also want <a href="/pricing.html">Pricing</a> · <a href="/legal/sla.html">Service levels</a> · <a href="/about.html">About the project</a> · <a href="/legal/privacy-policy.html">Privacy policy</a>.</p>
+  </div>
+</section>
+
 <footer class="section-footer" aria-label="Site footer">
   <hr class="divider">
   <div class="container">
@@ -192,7 +218,6 @@
       <span>Built for creators, marketing teams and small businesses worldwide.</span>
     </div>
   </div>
-</footer>
 
 <button type="button" class="support-bubble" data-support-toggle aria-label="Support" aria-expanded="false">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.5 8.5 0 01-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 013.5 11a8.5 8.5 0 018.5-8.5 8.4 8.4 0 018.9 8z"/></svg>
@@ -206,5 +231,6 @@
     <button class="btn btn-primary btn-block" type="submit">Send message</button>
   </form>
 </div>
+</footer>
 
 <script src="assets/js/app.js"></script>

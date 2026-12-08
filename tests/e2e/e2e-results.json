@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-08T09:04:15.898Z",
+  "base": "http://127.0.0.1:8765",
+  "summary": {
+    "total": 36,
+    "pass": 36,
+    "fail": 0
+  },
+  "exceptions": [],
+  "results": [
+    {
+      "id": "PAGE /index.html",
+      "path": "/index.html",
+      "expected": "HTTP 200 + H1 + 正文 > 200 字符",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "PAGE /qr-code.html",
+      "path": "/qr-code.html",
+      "expected": "HTTP 200 + H1 + 正文 > 200 字符",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "PAGE /custom-qr-code.html",
+      "path": "/custom-qr-code.html",
+      "expected": "HTTP 200 + H1 + 正文 > 200 字符",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "PAGE /qr-code-art.html",
+      "path": "/qr-code-art.html",
+      "expected": "HTTP 200 + H1 + 正文 > 200 字符",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "PAGE /barcode-generator/editor.html",
+      "path": "/barcode-generator/editor.html",
+      "expected": "HTTP 200 + H1 + 正文 > 200 字符",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "PAGE /utm-builder.html",
+      "path": "/utm-builder.html",
+      "expected": "HTTP 200 + H1 + 正文 > 200 字符",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "PAGE /deep-link-generator.html",
+      "path": "/deep-link-generator.html",
+      "expected": "HTTP 200 + H1 + 正文 > 200 字符",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "PAGE /pricing.html",
+      "path": "/pricing.html",
+      "expected": "HTTP 200 + H1 + 正文 > 200 字符",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "PAGE /dashboard.html",
+      "path": "/dashboard.html",
+      "expected": "HTTP 200 + H1 + 正文 > 200 字符",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "PAGE /sign-in.html",
+      "path": "/sign-in.html",
+      "expected": "HTTP 200 + H1 + 正文 > 200 字符",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "PAGE /sign-up.html",
+      "path": "/sign-up.html",
+      "expected": "HTTP 200 + H1 + 正文 > 200 字符",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "PAGE /contact.html",
+      "path": "/contact.html",
+      "expected": "HTTP 200 + H1 + 正文 > 200 字符",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "PAGE /affiliate-program.html",
+      "path": "/affiliate-program.html",
+      "expected": "HTTP 200 + H1 + 正文 > 200 字符",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "PAGE /tracking.html",
+      "path": "/tracking.html",
+      "expected": "HTTP 200 + H1 + 正文 > 200 字符",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "PAGE /url-shortener.html",
+      "path": "/url-shortener.html",
+      "expected": "HTTP 200 + H1 + 正文 > 200 字符",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "PAGE /templates.html",
+      "path": "/templates.html",
+      "expected": "HTTP 200 + H1 + 正文 > 200 字符",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "PAGE /features.html",
+      "path": "/features.html",
+      "expected": "HTTP 200 + H1 + 正文 > 200 字符",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "QR-01",
+      "path": "首页",
+      "expected": "输入文本后二维码画布改变",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "QR-02",
+      "path": "首页",
+      "expected": "清空输入后不编码占位符 URL，应有错误提示",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "QR-03",
+      "path": "首页",
+      "expected": "超长输入给出明确错误而非静默失败",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "EXP-01",
+      "path": "二维码编辑器",
+      "expected": "SVG 导出包含模块路径（非仅定位眼）",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "EXP-02",
+      "path": "二维码编辑器",
+      "expected": "PNG 画布可导出为非空 dataURL",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "ART-01",
+      "path": "二维码艺术页",
+      "expected": "点击 Generate 后画布内容变化",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "ART-02",
+      "path": "二维码艺术页",
+      "expected": "二维码编码内容不含 __SITE_URL__ 占位符",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "AUTH-01",
+      "path": "注册页",
+      "expected": "新邮箱注册成功并跳转 dashboard",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "AUTH-02",
+      "path": "登录页",
+      "expected": "已有账号可用邮箱登录（无需密码框）",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "AUTH-03",
+      "path": "登录页",
+      "expected": "演示账号填充后获得 Super admin 角色",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "AUTH-04",
+      "path": "注册页",
+      "expected": "非法邮箱被拒绝且不产生账号",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "STATE-01",
+      "path": "全站",
+      "expected": "主题切换写入 qrcode-theme",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "STATE-02",
+      "path": "营销页",
+      "expected": "营销页主题与全站主题键同步",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "STATE-03",
+      "path": "后台",
+      "expected": "语言按钮切换后写入 qra.locale",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "DATA-01",
+      "path": "后台",
+      "expected": "退出登录不丢失工作区数据（业务数据属浏览器资产）",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "DATA-02",
+      "path": "后台",
+      "expected": "创建链接后配额 used 递增且渲染更新",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "ERR-01",
+      "path": "/no-such-page-e2e",
+      "expected": "404",
+      "actual": "404",
+      "pass": true
+    },
+    {
+      "id": "ERR-02",
+      "path": "首页",
+      "expected": "页面无可见未替换占位符",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "ERR-03",
+      "path": "全站",
+      "expected": "页面运行期间无未捕获 JS 异常",
+      "actual": "true",
+      "pass": true
+    }
+  ]
+}

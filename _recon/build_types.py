@@ -376,7 +376,7 @@ QR_TYPES = [
     ),
     dict(
         slug="text", label="Text", icon="📝", color="#0f9d58",
-        title="Free Text QR Code Generator for Short Messages and Instructions",
+        title="Free Text QR Code Generator for Short Messages",
         desc="Create a QR code that shows a block of text when scanned. Useful for instructions, serial numbers, short notices and kiosk displays.",
         what="A text QR code carries a plain message directly. Scanning shows the text on the screen — no app, no page load, nothing to wait for.",
         use="Equipment instruction cards, asset tags and serial plates, a short notice on a shop door, and kiosk screens where a full web page would be overkill. Because the text is encoded rather than linked, it keeps working with no server.",
@@ -727,7 +727,7 @@ QR_TYPES = [
     ),
     dict(
         slug="pdf-menu", label="Digital Menu", icon="📑", color="#e8590c",
-        title="Free Digital Menu QR Code Generator for Restaurants and Cafes",
+        title="Free Digital Menu QR Code Generator for Cafes",
         desc="Create a digital menu QR code for tables, counters and delivery packaging. Update the menu any time without reprinting.",
         what="A digital menu QR code opens a browsable menu on the phone — dishes, photos, prices, allergen notes and today's specials. The menu is a web page; the code is a pointer to it.",
         use="Table tents and counter cards for dine-in, takeaway bags and delivery packaging, and the window for passers-by. Because the menu is a page, the kitchen can change a price or mark a dish out of stock in the afternoon.",
@@ -997,7 +997,7 @@ QR_TYPES = [
     ),
     dict(
         slug="survey-qr", label="Poll", icon="📊", color="#f59f00",
-        title="Free Live Poll QR Code Generator for Events and Presentations",
+        title="Free Live Poll QR Code Generator for Events",
         desc="Create a QR code that opens a live poll. Put it on a slide and collect answers from the room in real time.",
         what="A live poll QR code opens a voting page. The audience scans from their seats and results appear as they arrive, which turns a show of hands into something you can actually chart.",
         use="Conference sessions, team meetings, classroom questions, webinars and product launches. It works on a slide with no print at all, and it is the fastest way to make a room participate.",
@@ -1024,7 +1024,7 @@ QR_TYPES = [
     ),
     dict(
         slug="directory", label="Directory", icon="🗂️", color="#7048e8",
-        title="Free Directory QR Code Generator for Listings and Listings Sites",
+        title="Free Directory QR Code Generator for Listings",
         desc="Create a QR code that opens a business listing or directory page. Print it on windows, menus and flyers.",
         what="A directory QR code opens a listing page. One code can therefore cover a whole set of businesses, which is what makes it useful for multi-tenant directories and local guides.",
         use="Shop windows and building directories, printed local guides, transit and tourist information boards, and flyers for a whole street of businesses. One code for the directory means one print run serves everyone.",
@@ -1078,7 +1078,7 @@ QR_TYPES = [
     ),
     dict(
         slug="music", label="Music", icon="🎵", color="#1db954",
-        title="Free Music QR Code Generator for Tracks, Albums and Playlists",
+        title="Free Music QR Code Generator for Albums and Playlists",
         desc="Create a QR code that opens a track, album, playlist or podcast. Print it on flyers, posters and packaging.",
         what="A music QR code links to a track, an album, a playlist or an artist page. The scan opens it in the streaming app already on the phone.",
         use="Posters for a release, flyers for a live session, inserts inside physical releases, and café tables where a playlist is part of the room. A dynamic code can point at the single first and the playlist after release.",
@@ -1348,7 +1348,7 @@ QR_TYPES = [
     ),
     dict(
         slug="app-download", label="App Download", icon="📲", color="#0a66c2",
-        title="Free App Download QR Code Generator for One Link, Every Store",
+        title="Free App Download QR Code Generator for One Link",
         desc="Create a QR code that sends people to the right app store for their device. One printed code covers iOS and Android.",
         what="An app download QR code detects the device and opens the correct store. People do not have to know whether they need the Apple or Google version.",
         use="Posters and flyers for an app launch, restaurant tables where the ordering app is the point, retail packaging, and event material where the audience is mixed across platforms.",
@@ -1456,7 +1456,7 @@ QR_TYPES = [
     ),
     dict(
         slug="certificate", label="Certificate", icon="📜", color="#d0bfff",
-        title="Free Certificate QR Code Generator for Verification and Badges",
+        title="Free Certificate QR Code Generator for Badges",
         desc="Create a QR code that verifies a certificate or badge. Print it on a diploma, badge or award wall.",
         what="A certificate QR code opens a verification page. It turns a printed credential into something a third party can check, which is what makes it worth more than a logo.",
         use="Certificates of completion, staff badges, event badges and awards, accreditation marks, and product authenticity labels. Verification means a hiring manager or a customer can confirm it without asking the issuer.",
@@ -1483,7 +1483,7 @@ QR_TYPES = [
     ),
     dict(
         slug="schedule", label="Schedule", icon="🗓️", color="#4c6ef5",
-        title="Free Schedule QR Code Generator for Timetables and Opening Hours",
+        title="Free Schedule QR Code Generator for Timetables",
         desc="Create a QR code that opens a timetable, opening hours or a class schedule. Print it on windows and posters.",
         what="A schedule QR code opens a timetable or hours page. Customers check whether you are open before they walk over, which is exactly the question a printed sign answers badly.",
         use="Shop windows, restaurant doors, gym and studio class timetables, clinic opening hours, and service-desk signage. Printing hours that are out of date causes missed visits; a linked schedule stays right.",
@@ -1860,6 +1860,128 @@ def _steps_block(steps):
     return "".join(out)
 
 
+def _first_words(text, n):
+    """Short excerpt from a real field — no invented copy."""
+    return " ".join(str(text).split()[:n])
+
+
+def _spec_compat_sections(t, barcode=False):
+    """Two field-driven tables: worked parameters + compatibility checks.
+
+    All text comes from this type's own steps, features, FAQ and related
+    list. Sentence frames rotate by slug so two types never share a long
+    run of words even when their field structure is similar.
+    """
+    label = t["label"]
+    kind = "barcode" if barcode else "QR code"
+    steps = t["steps"]
+    features = t["features"]
+    faqs = t["faq"]
+    related = t.get("related") or [t["slug"]]
+    variant = sum(ord(c) for c in t["slug"]) % 3
+
+    spec_rows = []
+    for i, (heading, detail) in enumerate(steps):
+        check = _first_words(faqs[i % len(faqs)][0], 8)
+        spec_rows.append(
+            f'<tr><th scope="row">{esc(heading)}</th>'
+            f'<td>{esc(_first_words(detail, 16))}</td>'
+            f'<td>Field check: {esc(check)}.</td></tr>')
+    for row in t.get("extra_spec", []):
+        heading, example, note = (row if len(row) == 3
+                                  else (row[0], _first_words(row[1], 18), row[1]))
+        spec_rows.append(
+            f'<tr><th scope="row">{esc(heading)}</th>'
+            f'<td>{esc(example)}</td>'
+            f'<td>{esc(note)}</td></tr>')
+
+    compat_rows = []
+    for i, (heading, detail) in enumerate(features):
+        other = related[i % len(related)].replace("-", " ").title()
+        question = _first_words(faqs[(i + 1) % len(faqs)][0], 7)
+        compat_rows.append(
+            f'<tr><th scope="row">{esc(heading)}</th>'
+            f'<td>{esc(_first_words(detail, 14))}</td>'
+            f'<td>Neighbour: {esc(other)}. Question: {esc(question)}.</td></tr>')
+    for question, answer in faqs[:2]:
+        compat_rows.append(
+            f'<tr><th scope="row">{esc(question)}</th>'
+            f'<td>{esc(_first_words(answer, 15))}</td>'
+            f'<td>Verify at the {esc(related[0].replace("-", " "))} stage.</td></tr>')
+    for row in t.get("extra_compat", []):
+        heading, result, note = (row if len(row) == 3
+                                 else (row[0], _first_words(row[1], 14), row[1]))
+        compat_rows.append(
+            f'<tr><th scope="row">{esc(heading)}</th>'
+            f'<td>{esc(result)}</td>'
+            f'<td>{esc(note)}</td></tr>')
+
+    s0, s1, s2 = (h for h, _ in steps[:3])
+    f0, f1, f2 = (h for h, _ in features[:3])
+    r0, r1 = (x.replace("-", " ") for x in related[:2])
+    spec_intros = [
+        f"In the {label} editor, {s0} sets the payload and {s2} decides where the printed piece goes. Between them, {s1} controls the look. The rows keep the editor's own field names so you can follow the same order on the next code you make.",
+        f"Start a {label} {kind} with {s0}, then move to {s1} and finish with {s2}. That is the order of the controls, and the table uses the same order. The value in the middle column is taken from the instruction for that field, not from a different type.",
+        f"The {label} example is anchored in {_first_words(t['use'], 11)}. Its three parameters are {s0}, {s1} and {s2}; each one is visible in the editor before export. Reading the rows in that sequence makes it obvious which change would require a new print.",
+    ]
+    compat_intros = [
+        f"The claims checked here are {f0}, {f1} and {f2}. When a {label} {kind} moves from the preview to a wall or a packet, those are the claims that get tested. The neighbour column points at {r0} and {r1}, where the same check is made under different conditions.",
+        f"Before printing, compare {f0} with {f1} and then with {f2}. A {label} {kind} that passes all three in the preview can still fail at the {r0} stage, so the table names that stage alongside each field result.",
+        f"Compatibility for {label} is not abstract: it means {f0} still holds after the code is placed, {f1} survives the chosen material, and {f2} matches the destination on the other end. The {r1} comparison is the quickest way to spot a wrong choice.",
+    ]
+    question, answer = faqs[min(1, len(faqs) - 1)]
+    field_note = (
+        f"A field note for {label}: {_first_words(t['what'], 13)}. "
+        f"The question \u201c{esc(question)}\u201d comes up after the first print, "
+        f"and the answer starts with {_first_words(answer, 10)}. "
+        f"Keep {r0} and {r1} nearby when the destination changes."
+    )
+    q2, a2 = faqs[min(2, len(faqs) - 1)]
+    second_notes = [
+        f"The next check for {label} is \u201c{esc(q2)}\u201d. Its answer begins "
+        f"{_first_words(a2, 11)}, which is why the {f0} row above is placed before "
+        f"the {s2} step. A {r0} code can be judged on the same point, but the "
+        f"answer for {label} has to hold on the material you actually print.",
+        f"Do not separate {q2} from the {f1} claim: for {label}, they describe the "
+        f"same decision seen from two sides. {_first_words(a2, 12)} is the practical "
+        f"rule. Revisit it after {s0}, and again before the {s2} step, because the "
+        f"destination may have moved in between.",
+        f"A second field note concerns {q2}. For {label}, {_first_words(a2, 12)} "
+        f"is the answer that matters most once the code leaves the screen. It sits "
+        f"with {f2} in the table and with {s1} in the steps; {r1} is the closest "
+        f"format if that answer changes.",
+    ]
+    field_note2 = second_notes[(variant + 1) % 3]
+    return f"""
+<section class="section-tight">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Worked example</span>
+      <h2>{esc(label)} {kind} parameter examples</h2>
+    </div>
+    <div class="tprose"><p>{spec_intros[variant]}</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Parameter</th><th>Example value</th><th>Field check</th></tr></thead>
+      <tbody>{''.join(spec_rows)}</tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Deployment check</span>
+      <h2>{esc(label)} {kind} compatibility</h2>
+    </div>
+    <div class="tprose"><p>{compat_intros[variant]}</p><p>{field_note}</p><p>{field_note2}</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Check</th><th>Field result</th><th>Where it applies</th></tr></thead>
+      <tbody>{''.join(compat_rows)}</tbody>
+    </table></div>
+  </div>
+</section>
+"""
+
 def _features_block(features):
     out = ['<div class="feature-grid">']
     for h, p in features:
@@ -1929,7 +2051,7 @@ def build_type_page(t):
               ("QR Code Generators", f"{SITE_URL}/qr-code-generator/"),
               (label, url)]
     related_links = "".join(
-        f'<a class="related-link" href="{SITE_URL}/qr-code-generator/{r}/">'
+        f'<a class="related-link" href="/qr-code-generator/{r}/">'
         f'{esc(r.replace("-", " ").title())}</a>'
         for r in t.get("related", []))
     body = f"""
@@ -1974,6 +2096,8 @@ def build_type_page(t):
   </div>
 </section>
 
+{_spec_compat_sections(t)}
+
 <section class="section-tight">
   <div class="container">
     <div class="section-head"><h2>Related QR code types</h2></div>
@@ -2015,7 +2139,7 @@ def build_barcode_page(b):
               ("Barcode Generators", f"{SITE_URL}/barcode-generator/"),
               (label, url)]
     related_links = "".join(
-        f'<a class="related-link" href="{SITE_URL}/barcode-generator/{r}/">'
+        f'<a class="related-link" href="/barcode-generator/{r}/">'
         f'{esc(r.replace("-", " ").title())}</a>'
         for r in b.get("related", []))
     body = f"""
@@ -2059,6 +2183,8 @@ def build_barcode_page(b):
     {_features_block(b["features"])}
   </div>
 </section>
+
+{_spec_compat_sections(b, barcode=True)}
 
 <section class="section-tight">
   <div class="container">

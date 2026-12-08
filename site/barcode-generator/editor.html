@@ -27,6 +27,13 @@
 <link rel="stylesheet" href="../assets/css/site.css">
 <link rel="stylesheet" href="../assets/css/types.css">
 <script src="../assets/js/site-config.js"></script>
+<script src="../assets/js/i18n.js"></script>
+<script defer src="../assets/i18n/en-US.js"></script>
+<script defer src="../assets/i18n/zh-CN.js"></script>
+<script defer src="../assets/i18n/es.js"></script>
+<script defer src="../assets/i18n/fr.js"></script>
+<script defer src="../assets/i18n/ar.js"></script>
+<script defer src="../assets/i18n/hi.js"></script>
 <script src="../assets/js/brand-fill.js"></script>
 <script>(function(){var t=null;try{t=localStorage.getItem("qrcode-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
 
@@ -62,7 +69,7 @@
   </div>
 </header>
 
-<aside class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
   <div class="mobile-nav-head">
     <span class="header-logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm8-2h3v3h-3v-3zm5 0h3v3h-3v-3zm-5 5h3v3h-3v-3zm5 0h3v3h-3v-3z"/></svg></span><span>__NAME__</span></span>
     <button type="button" class="icon-btn" data-mobile-nav-close aria-label="Close menu" onclick="document.getElementById('mobile-nav').classList.remove('is-open');document.querySelector('[data-nav-scrim]').classList.remove('is-open')">
@@ -83,7 +90,7 @@
     <a class="mobile-nav-link" href="/sign-up.html">Create account</a>
     <a class="btn btn-primary btn-block" href="/sign-up.html" style="margin-top:16px">Get Started Free</a>
   </div>
-</aside>
+</nav>
 
 <section class="section-tight">
   <div class="container">
@@ -289,14 +296,43 @@
 
 <section class="section">
   <div class="container">
-    <div class="cta-band">
-      <h2>Need a QR code instead?</h2>
-      <p>The same editor handles 60 QR content types with logos, brand colors and custom shapes.</p>
-      <div class="hero-cta" style="justify-content:center">
-        <a class="btn btn-primary btn-lg" href="/sign-up.html">Create a QR Code Free</a>
-        <a class="btn btn-outline btn-lg" href="/pricing.html">See Pricing</a>
-      </div>
+    <div class="section-head">
+      <span class="eyebrow">Format reference</span>
+      <h2>Which barcode should be printed on the label?</h2>
+      <p>The choice is decided by the scanner and by how many characters the value has, not by the design of the label. This table collects the rules the editor applies to each format.</p>
     </div>
+    <div class="compare-wrap"><table class="compare">
+  <thead><tr><th>Symbology</th><th>Character rules</th><th>Typical placement</th><th>Getting it right</th></tr></thead>
+  <tbody><tr><th scope="row">Code 128</th><td>Full ASCII</td><td>Logistics labels and internal cartons</td><td>Count the characters before choosing a label size; dense values need a wider symbol.</td></tr><tr><th scope="row">Code 39</th><td>Alphanumeric and self-checking</td><td>Inventory tags and library labels</td><td>Use it where a scanner must accept a long-lived, forgiving format.</td></tr><tr><th scope="row">EAN-13</th><td>Thirteen digits with a check digit</td><td>Retail products outside North America</td><td>The number must come from GS1; the generator only encodes it.</td></tr><tr><th scope="row">EAN-8</th><td>Eight digits with a check digit</td><td>Small retail packs</td><td>Pick it when a thirteen-digit symbol would not fit the pack.</td></tr><tr><th scope="row">UPC-A</th><td>Twelve digits with a check digit</td><td>North American retail</td><td>Keep the quiet zone clear or a till scanner may miss the first digit.</td></tr><tr><th scope="row">UPC-E</th><td>Eight printed digits</td><td>Compact retail packaging</td><td>It represents a zero-suppressed UPC-A value, so keep the original number on file.</td></tr><tr><th scope="row">ITF-14</th><td>Numeric only, wide and narrow bars</td><td>Cases and pallets</td><td>It is read by fixed industrial scanners rather than phone cameras.</td></tr><tr><th scope="row">ISBN</th><td>Book number with a final check character</td><td>Printed books and catalogues</td><td>An ISBN-10 ends in modulo-11; an ISBN-13 is an EAN-13 with a 978 or 979 prefix.</td></tr><tr><th scope="row">GS1-128</th><td>Application identifiers</td><td>Healthcare and shipment labels</td><td>Each AI prefixes a field, so the same bar can carry a batch, date and serial.</td></tr><tr><th scope="row">Data Matrix</th><td>Two-dimensional with Reed-Solomon correction</td><td>Small parts and laboratory samples</td><td>Use a fixed scanner; phone cameras are not the intended reader.</td></tr></tbody>
+</table></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="tprose">
+      <h2>When a QR code is the better answer</h2>
+      <p>A barcode carries a short value to a fixed reader; a QR code carries a link or a structured payload to a phone. If a customer is the person holding the scanner, use the <a href="/qr-code-generator/">QR code generator index</a> instead. If a warehouse reader is doing the work, stay with one of the ten formats above.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Page summary</span>
+      <h2>What this page covers: Barcode Generator: Code 128, EAN-13, Data Matrix · QR Code</h2>
+    </div>
+    <div class="tprose">
+      <p>Generate Code 128, Code 39, EAN-13, EAN-8, UPC-A, UPC-E, ITF-14, ISBN, GS1-128 and Data Matrix barcodes online for free. The guidance here is arranged around Generate a barcode, Supported barcode formats, Which barcode should be printed on the label?, When a QR code is the better answer, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use.</p>
+      <p>The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform.</p>
+    </div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Section</th><th>What it says here</th><th>When to use it</th></tr></thead>
+      <tbody><tr><th scope="row">Generate a barcode</th><td>Barcode payloads are encoded with the same engine as QR codes; the symbology note explains what each format expects.</td><td>Read this part of Barcode Generator: Code 128, EAN-13, Data Matrix before choosing a format for barcode generator/editor.html.</td></tr><tr><th scope="row">Supported barcode formats</th><td>Each symbology has its own character set and check-digit rule. Enter the payload exactly as the format expects.</td><td>Read this part of Barcode Generator: Code 128, EAN-13, Data Matrix before choosing a format for barcode generator/editor.html.</td></tr><tr><th scope="row">Which barcode should be printed on the label?</th><td>The choice is decided by the scanner and by how many characters the value has, not by the design of the label. This table</td><td>Read this part of Barcode Generator: Code 128, EAN-13, Data Matrix before choosing a format for barcode generator/editor.html.</td></tr><tr><th scope="row">When a QR code is the better answer</th><td>A barcode carries a short value to a fixed reader; a QR code carries a link or a structured payload to a phone. If</td><td>Read this part of Barcode Generator: Code 128, EAN-13, Data Matrix before choosing a format for barcode generator/editor.html.</td></tr></tbody>
+    </table></div>
+    <p class="field-hint">Browse the full set of content types from the <a href="/qr-code-generator/">QR code generator index</a> or the <a href="/barcode-generator/">barcode generator index</a>.</p>
+    <p class="field-hint">While reading Barcode Generator: Code 128, EAN-13, Data Matrix ·, you may also want <a href="/legal/subprocessors.html">Subprocessors</a> · <a href="/404.html">Missing page help</a> · <a href="/pricing.html">Pricing</a> · <a href="/legal/sla.html">Service levels</a>.</p>
   </div>
 </section>
 
@@ -322,7 +358,6 @@
       <span>Built for creators, marketing teams and small businesses worldwide.</span>
     </div>
   </div>
-</footer>
 
 <button type="button" class="support-bubble" data-support-toggle aria-label="Support" aria-expanded="false">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.5 8.5 0 01-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 013.5 11a8.5 8.5 0 018.5-8.5 8.4 8.4 0 018.9 8z"/></svg>
@@ -336,5 +371,6 @@
     <button class="btn btn-primary btn-block" type="submit">Send message</button>
   </form>
 </div>
+</footer>
 
 <script src="../assets/js/app.js"></script>

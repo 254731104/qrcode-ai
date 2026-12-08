@@ -1,48 +1,86 @@
 {
-  "generated_at": "2026-11-05T09:40:45",
+  "generated_at": "2026-12-08T17:04:58",
   "site": "D:\\01 project\\WorkBuddy\\04_海外Niche网站\\51_复刻网站10个\\01 qrcode-ai-new-new\\site",
   "pages": 137,
   "summary": {
     "blocker": 0,
     "warn": 2,
-    "info": 3
+    "info": 16
   },
   "results": [
     {
       "rule": "D2",
       "level": "WARN",
-      "msg": "2 页正文内链少于 3 条",
+      "msg": "1 页正文内链少于 3 条",
       "detail": [
-        "/dashboard — 0 条正文内链",
         "/ — 2 条正文内链"
       ]
     },
     {
-      "rule": "D3",
+      "rule": "F2",
       "level": "WARN",
-      "msg": "112 个孤儿页（无入链）",
+      "msg": "5 处疑似假功能标记（需人工确认）",
       "detail": [
-        "/qr-code-generator/shortener",
-        "/barcode-generator/ean-8",
-        "/qr-code-generator/redirect",
-        "/qr-code-generator/survey-qr",
-        "/qr-code-generator/app-download",
-        "/qr-code-generator/link-in-bio",
-        "/qr-code-generator/twitter-x",
-        "/qr-code-generator/upi-payment",
-        "/qr-code-generator/newsletter",
-        "/qr-code-generator/whatsapp",
-        "/qr-code-generator/form",
-        "/qr-code-generator/telegram",
-        "/qr-code-generator/feedback-form",
-        "/qr-code-generator/map",
-        "/qr-code-generator/menu-pdf",
-        "/qr-code-generator/wechat",
-        "/qr-code-generator/ticket",
-        "/qr-code-generator/resume",
-        "/qr-code-generator/google-drive",
-        "/qr-code-generator/webinar"
+        "[模拟] …ns by location, device, time and campaign. This panel shows simulated data so you can see the reporting layout…",
+        "[模拟] …</div>       <p class=\"field-hint\" style=\"margin-top:12px\">Simulated feed for demonstration. Connect a dynamic…",
+        "[模拟] …ns by location, device, time and campaign. This panel shows simulated data so you can see the reporting layout…",
+        "[模拟] …-hint\" style=\"margin-top:12px\">All figures on this page are simulated for demonstration. The CSV button export…",
+        "[演示数据] …ass=\"section-head center\">       <span class=\"eyebrow\">Live demo data</span>       <h2>Scan Analytics at a Gla…"
       ]
+    },
+    {
+      "rule": "A1",
+      "level": "INFO",
+      "msg": "占位符 2725 处 / 5 种，全部可由 site.config.json 统一替换",
+      "detail": [
+        "__NAME__: 1329",
+        "__SITE_URL__: 1239",
+        "__BRAND_TWITTER__: 134",
+        "__BRAND_DESCRIPTION__: 17",
+        "__CONTACT_EMAIL__: 6"
+      ]
+    },
+    {
+      "rule": "A2",
+      "level": "INFO",
+      "msg": "无跨站串号",
+      "detail": []
+    },
+    {
+      "rule": "A3",
+      "level": "INFO",
+      "msg": "无垃圾串（表单 placeholder 中的 example.com 不计）",
+      "detail": []
+    },
+    {
+      "rule": "B",
+      "level": "INFO",
+      "msg": "元信息全部合规",
+      "detail": []
+    },
+    {
+      "rule": "C1",
+      "level": "INFO",
+      "msg": "sitemap 与磁盘一致（133 条）",
+      "detail": []
+    },
+    {
+      "rule": "C2",
+      "level": "INFO",
+      "msg": "canonical 与 sitemap 一致",
+      "detail": []
+    },
+    {
+      "rule": "C3",
+      "level": "INFO",
+      "msg": "无重复路径",
+      "detail": []
+    },
+    {
+      "rule": "C4",
+      "level": "INFO",
+      "msg": "robots.txt Sitemap 为绝对 URL",
+      "detail": []
     },
     {
       "rule": "D1",
@@ -60,6 +98,36 @@
       "rule": "D5",
       "level": "INFO",
       "msg": "JSON-LD 全部可解析",
+      "detail": []
+    },
+    {
+      "rule": "E1",
+      "level": "INFO",
+      "msg": "全部页面无 JS 词数达标",
+      "detail": []
+    },
+    {
+      "rule": "E4",
+      "level": "INFO",
+      "msg": "全部页面正文独有率 ≥50%（样本 133 页）",
+      "detail": []
+    },
+    {
+      "rule": "F1",
+      "level": "INFO",
+      "msg": "无死 JS",
+      "detail": []
+    },
+    {
+      "rule": "F3",
+      "level": "INFO",
+      "msg": "必备文件齐全（11 项）",
+      "detail": []
+    },
+    {
+      "rule": "G1",
+      "level": "INFO",
+      "msg": "全局 [hidden]{display:none!important} 已兜底",
       "detail": []
     }
   ]

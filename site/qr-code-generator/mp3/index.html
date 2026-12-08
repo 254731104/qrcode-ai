@@ -27,6 +27,13 @@
 <link rel="stylesheet" href="../../assets/css/site.css">
 <link rel="stylesheet" href="../../assets/css/types.css">
 <script src="../../assets/js/site-config.js"></script>
+<script src="../../assets/js/i18n.js"></script>
+<script defer src="../../assets/i18n/en-US.js"></script>
+<script defer src="../../assets/i18n/zh-CN.js"></script>
+<script defer src="../../assets/i18n/es.js"></script>
+<script defer src="../../assets/i18n/fr.js"></script>
+<script defer src="../../assets/i18n/ar.js"></script>
+<script defer src="../../assets/i18n/hi.js"></script>
 <script src="../../assets/js/brand-fill.js"></script>
 <script>(function(){var t=null;try{t=localStorage.getItem("qrcode-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Free Audio QR Code Generator for Voice Guides and Playlists","description":"Create a QR code that plays an audio file or opens an audio page. Print it for guided tours, exhibits and shop displays.","url":"__SITE_URL__/qr-code-generator/mp3/","inLanguage":"en-US"}</script>
@@ -64,7 +71,7 @@
   </div>
 </header>
 
-<aside class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
   <div class="mobile-nav-head">
     <span class="header-logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm8-2h3v3h-3v-3zm5 0h3v3h-3v-3zm-5 5h3v3h-3v-3zm5 0h3v3h-3v-3z"/></svg></span><span>__NAME__</span></span>
     <button type="button" class="icon-btn" data-mobile-nav-close aria-label="Close menu" onclick="document.getElementById('mobile-nav').classList.remove('is-open');document.querySelector('[data-nav-scrim]').classList.remove('is-open')">
@@ -85,7 +92,7 @@
     <a class="mobile-nav-link" href="/sign-up.html">Create account</a>
     <a class="btn btn-primary btn-block" href="/sign-up.html" style="margin-top:16px">Get Started Free</a>
   </div>
-</aside>
+</nav>
 
 <section class="section-tight">
   <div class="container">
@@ -128,10 +135,40 @@
   </div>
 </section>
 
+
+<section class="section-tight">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Worked example</span>
+      <h2>Audio QR code parameter examples</h2>
+    </div>
+    <div class="tprose"><p>The Audio example is anchored in Museum and gallery exhibits with a spoken description, guided tours at. Its three parameters are Host the audio file, Keep it accessible and Print and test; each one is visible in the editor before export. Reading the rows in that sequence makes it obvious which change would require a new print.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Parameter</th><th>Example value</th><th>Field check</th></tr></thead>
+      <tbody><tr><th scope="row">Host the audio file</th><td>A direct link to an MP3 or a hosted player page. Keep the address stable.</td><td>Field check: Should an audio QR code have a text.</td></tr><tr><th scope="row">Keep it accessible</th><td>Provide a text alternative for people who cannot use the audio.</td><td>Field check: Why does my audio code scan slowly?.</td></tr><tr><th scope="row">Print and test</th><td>Check the file loads on a mobile connection, not just on WiFi.</td><td>Field check: Can I put an audio code on a.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Deployment check</span>
+      <h2>Audio QR code compatibility</h2>
+    </div>
+    <div class="tprose"><p>Compatibility for Audio is not abstract: it means Tap and listen still holds after the code is placed, Good for exhibits survives the chosen material, and Works with any host matches the destination on the other end. The text comparison is the quickest way to spot a wrong choice.</p><p>A field note for Audio: An audio QR code opens an audio file or an audio page. The. The question “Why does my audio code scan slowly?” comes up after the first print, and the answer starts with Long file URLs make a dense code. A short link. Keep podcast and text nearby when the destination changes.</p><p>The next check for Audio is “Can I put an audio code on a product label?”. Its answer begins For product descriptions or setup instructions where reading is impractical., which is why the Tap and listen row above is placed before the Print and test step. A podcast code can be judged on the same point, but the answer for Audio has to hold on the material you actually print.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Check</th><th>Field result</th><th>Where it applies</th></tr></thead>
+      <tbody><tr><th scope="row">Tap and listen</th><td>No app, no account.</td><td>Neighbour: Podcast. Question: Why does my audio code scan slowly?.</td></tr><tr><th scope="row">Good for exhibits</th><td>Audio description without printed walls of text.</td><td>Neighbour: Text. Question: Can I put an audio code on.</td></tr><tr><th scope="row">Works with any host</th><td>The code only needs a URL.</td><td>Neighbour: Pdf. Question: Does the audio play automatically?.</td></tr><tr><th scope="row">Should an audio QR code have a text alternative?</th><td>Printed exhibit material usually needs a caption or summary for accessibility, with the code as</td><td>Verify at the podcast stage.</td></tr><tr><th scope="row">Why does my audio code scan slowly?</th><td>Long file URLs make a dense code. A short link or a player page helps.</td><td>Verify at the podcast stage.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+
 <section class="section-tight">
   <div class="container">
     <div class="section-head"><h2>Related QR code types</h2></div>
-    <div class="related-grid"><a class="related-link" href="__SITE_URL__/qr-code-generator/podcast/">Podcast</a><a class="related-link" href="__SITE_URL__/qr-code-generator/text/">Text</a><a class="related-link" href="__SITE_URL__/qr-code-generator/pdf/">Pdf</a><a class="related-link" href="__SITE_URL__/qr-code-generator/link/">Link</a></div>
+    <div class="related-grid"><a class="related-link" href="/qr-code-generator/podcast/">Podcast</a><a class="related-link" href="/qr-code-generator/text/">Text</a><a class="related-link" href="/qr-code-generator/pdf/">Pdf</a><a class="related-link" href="/qr-code-generator/link/">Link</a></div>
   </div>
 </section>
 
@@ -149,6 +186,25 @@
       <p>Design it, download it and put it in front of people. No account, no credit card.</p>
       <a class="btn btn-primary btn-lg" href="__SITE_URL__/qr-code-generator/?type=mp3">Create your Audio QR code</a>
     </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Page summary</span>
+      <h2>What this page covers: Free Audio QR Code Generator for Voice Guides and Playlists</h2>
+    </div>
+    <div class="tprose">
+      <p>Create a QR code that plays an audio file or opens an audio page. Print it for guided tours, exhibits and shop displays. The guidance here is arranged around What a Audio QR code is and how it works, Make your Audio QR code in three steps, What you get, Audio QR code parameter examples, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use.</p>
+      <p>The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform.</p>
+    </div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Section</th><th>What it says here</th><th>When to use it</th></tr></thead>
+      <tbody><tr><th scope="row">What a Audio QR code is and how it works</th><td>An audio QR code opens an audio file or an audio page. The visitor taps play and listens without installing anything, which suits places</td><td>Read this part of Free Audio QR Code Generator for Voice before choosing a format for qr code generator/mp3.</td></tr><tr><th scope="row">Make your Audio QR code in three steps</th><td>A direct link to an MP3 or a hosted player page. Keep the address stable.</td><td>Read this part of Free Audio QR Code Generator for Voice before choosing a format for qr code generator/mp3.</td></tr><tr><th scope="row">What you get</th><td>No app, no account.</td><td>Read this part of Free Audio QR Code Generator for Voice before choosing a format for qr code generator/mp3.</td></tr><tr><th scope="row">Audio QR code parameter examples</th><td>The Audio example is anchored in Museum and gallery exhibits with a spoken description, guided tours at. Its three parameters are Host the audio</td><td>Read this part of Free Audio QR Code Generator for Voice before choosing a format for qr code generator/mp3.</td></tr><tr><th scope="row">Audio QR code compatibility</th><td>Compatibility for Audio is not abstract: it means Tap and listen still holds after the code is placed, Good for exhibits survives the chosen</td><td>Read this part of Free Audio QR Code Generator for Voice before choosing a format for qr code generator/mp3.</td></tr><tr><th scope="row">Related QR code types</th><td>Podcast Text Pdf Link</td><td>Read this part of Free Audio QR Code Generator for Voice before choosing a format for qr code generator/mp3.</td></tr></tbody>
+    </table></div>
+    <p class="field-hint">Browse the full set of content types from the <a href="/qr-code-generator/">QR code generator index</a> or the <a href="/barcode-generator/">barcode generator index</a>.</p>
+    <p class="field-hint">While reading Free Audio QR Code Generator for Voice Guides, you may also want <a href="/404.html">Missing page help</a> · <a href="/pricing.html">Pricing</a> · <a href="/legal/sla.html">Service levels</a> · <a href="/about.html">About the project</a>.</p>
   </div>
 </section>
 
@@ -174,7 +230,6 @@
       <span>Built for creators, marketing teams and small businesses worldwide.</span>
     </div>
   </div>
-</footer>
 
 <button type="button" class="support-bubble" data-support-toggle aria-label="Support" aria-expanded="false">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.5 8.5 0 01-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 013.5 11a8.5 8.5 0 018.5-8.5 8.4 8.4 0 018.9 8z"/></svg>
@@ -188,5 +243,6 @@
     <button class="btn btn-primary btn-block" type="submit">Send message</button>
   </form>
 </div>
+</footer>
 
 <script src="../../assets/js/app.js"></script>

@@ -27,6 +27,13 @@
 <link rel="stylesheet" href="../../assets/css/site.css">
 <link rel="stylesheet" href="../../assets/css/types.css">
 <script src="../../assets/js/site-config.js"></script>
+<script src="../../assets/js/i18n.js"></script>
+<script defer src="../../assets/i18n/en-US.js"></script>
+<script defer src="../../assets/i18n/zh-CN.js"></script>
+<script defer src="../../assets/i18n/es.js"></script>
+<script defer src="../../assets/i18n/fr.js"></script>
+<script defer src="../../assets/i18n/ar.js"></script>
+<script defer src="../../assets/i18n/hi.js"></script>
 <script src="../../assets/js/brand-fill.js"></script>
 <script>(function(){var t=null;try{t=localStorage.getItem("qrcode-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Free Video Call QR Code Generator for Quick Contact","description":"Create a QR code that starts a video call. Print it on a desk card, a meeting room poster or a conference badge.","url":"__SITE_URL__/qr-code-generator/facetime/","inLanguage":"en-US"}</script>
@@ -64,7 +71,7 @@
   </div>
 </header>
 
-<aside class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
   <div class="mobile-nav-head">
     <span class="header-logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm8-2h3v3h-3v-3zm5 0h3v3h-3v-3zm-5 5h3v3h-3v-3zm5 0h3v3h-3v-3z"/></svg></span><span>__NAME__</span></span>
     <button type="button" class="icon-btn" data-mobile-nav-close aria-label="Close menu" onclick="document.getElementById('mobile-nav').classList.remove('is-open');document.querySelector('[data-nav-scrim]').classList.remove('is-open')">
@@ -85,7 +92,7 @@
     <a class="mobile-nav-link" href="/sign-up.html">Create account</a>
     <a class="btn btn-primary btn-block" href="/sign-up.html" style="margin-top:16px">Get Started Free</a>
   </div>
-</aside>
+</nav>
 
 <section class="section-tight">
   <div class="container">
@@ -128,10 +135,40 @@
   </div>
 </section>
 
+
+<section class="section-tight">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Worked example</span>
+      <h2>Video Call QR code parameter examples</h2>
+    </div>
+    <div class="tprose"><p>The Video Call example is anchored in Meeting room signage, desk cards on a reception counter, conference badges. Its three parameters are Create the call link, Keep the code quiet and Test and place; each one is visible in the editor before export. Reading the rows in that sequence makes it obvious which change would require a new print.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Parameter</th><th>Example value</th><th>Field check</th></tr></thead>
+      <tbody><tr><th scope="row">Create the call link</th><td>Most video calling services give you a stable personal link you can share.</td><td>Field check: Is a video call QR code free?.</td></tr><tr><th scope="row">Keep the code quiet</th><td>A desk card is read up close, so clarity matters more than decoration.</td><td>Field check: Does scanning it start the call automatically?.</td></tr><tr><th scope="row">Test and place</th><td>Check it starts the right kind of call on both phone types.</td><td>Field check: Why does my video call code scan slowly?.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Deployment check</span>
+      <h2>Video Call QR code compatibility</h2>
+    </div>
+    <div class="tprose"><p>Compatibility for Video Call is not abstract: it means One tap to call still holds after the code is placed, Works in person survives the chosen material, and Repointable matches the destination on the other end. The vcard comparison is the quickest way to spot a wrong choice.</p><p>A field note for Video Call: A video call QR code carries a call link. Scanning opens the phone's. The question “Does scanning it start the call automatically?” comes up after the first print, and the answer starts with It opens the dialler with the call ready. The visitor. Keep phone and vcard nearby when the destination changes.</p><p>The next check for Video Call is “Why does my video call code scan slowly?”. Its answer begins Long service URLs. A short link makes the code lighter., which is why the One tap to call row above is placed before the Test and place step. A phone code can be judged on the same point, but the answer for Video Call has to hold on the material you actually print.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Check</th><th>Field result</th><th>Where it applies</th></tr></thead>
+      <tbody><tr><th scope="row">One tap to call</th><td>No contact searching.</td><td>Neighbour: Phone. Question: Does scanning it start the call automatically?.</td></tr><tr><th scope="row">Works in person</th><td>Printed cards at desks and meeting rooms.</td><td>Neighbour: Vcard. Question: Why does my video call code scan.</td></tr><tr><th scope="row">Repointable</th><td>Update the link after printing.</td><td>Neighbour: Appointment. Question: Is it appropriate for a reception desk?.</td></tr><tr><th scope="row">Is a video call QR code free?</th><td>The code is free. The calling service sets its own terms.</td><td>Verify at the phone stage.</td></tr><tr><th scope="row">Does scanning it start the call automatically?</th><td>It opens the dialler with the call ready. The visitor taps call, which stops accidental</td><td>Verify at the phone stage.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+
 <section class="section-tight">
   <div class="container">
     <div class="section-head"><h2>Related QR code types</h2></div>
-    <div class="related-grid"><a class="related-link" href="__SITE_URL__/qr-code-generator/phone/">Phone</a><a class="related-link" href="__SITE_URL__/qr-code-generator/vcard/">Vcard</a><a class="related-link" href="__SITE_URL__/qr-code-generator/appointment/">Appointment</a><a class="related-link" href="__SITE_URL__/qr-code-generator/link/">Link</a></div>
+    <div class="related-grid"><a class="related-link" href="/qr-code-generator/phone/">Phone</a><a class="related-link" href="/qr-code-generator/vcard/">Vcard</a><a class="related-link" href="/qr-code-generator/appointment/">Appointment</a><a class="related-link" href="/qr-code-generator/link/">Link</a></div>
   </div>
 </section>
 
@@ -149,6 +186,25 @@
       <p>Design it, download it and put it in front of people. No account, no credit card.</p>
       <a class="btn btn-primary btn-lg" href="__SITE_URL__/qr-code-generator/?type=facetime">Create your Video Call QR code</a>
     </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Page summary</span>
+      <h2>What this page covers: Free Video Call QR Code Generator for Quick Contact</h2>
+    </div>
+    <div class="tprose">
+      <p>Create a QR code that starts a video call. Print it on a desk card, a meeting room poster or a conference badge. The guidance here is arranged around What a Video Call QR code is and how it works, Make your Video Call QR code in three steps, What you get, Video Call QR code parameter examples, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use.</p>
+      <p>The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform.</p>
+    </div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Section</th><th>What it says here</th><th>When to use it</th></tr></thead>
+      <tbody><tr><th scope="row">What a Video Call QR code is and how it works</th><td>A video call QR code carries a call link. Scanning opens the phone's dialler with the call ready to place, so the visitor does</td><td>Read this part of Free Video Call QR Code Generator for before choosing a format for qr code generator/facetime.</td></tr><tr><th scope="row">Make your Video Call QR code in three steps</th><td>Most video calling services give you a stable personal link you can share.</td><td>Read this part of Free Video Call QR Code Generator for before choosing a format for qr code generator/facetime.</td></tr><tr><th scope="row">What you get</th><td>No contact searching.</td><td>Read this part of Free Video Call QR Code Generator for before choosing a format for qr code generator/facetime.</td></tr><tr><th scope="row">Video Call QR code parameter examples</th><td>The Video Call example is anchored in Meeting room signage, desk cards on a reception counter, conference badges. Its three parameters are Create the</td><td>Read this part of Free Video Call QR Code Generator for before choosing a format for qr code generator/facetime.</td></tr><tr><th scope="row">Video Call QR code compatibility</th><td>Compatibility for Video Call is not abstract: it means One tap to call still holds after the code is placed, Works in person survives</td><td>Read this part of Free Video Call QR Code Generator for before choosing a format for qr code generator/facetime.</td></tr><tr><th scope="row">Related QR code types</th><td>Phone Vcard Appointment Link</td><td>Read this part of Free Video Call QR Code Generator for before choosing a format for qr code generator/facetime.</td></tr></tbody>
+    </table></div>
+    <p class="field-hint">Browse the full set of content types from the <a href="/qr-code-generator/">QR code generator index</a> or the <a href="/barcode-generator/">barcode generator index</a>.</p>
+    <p class="field-hint">While reading Free Video Call QR Code Generator for Quick, you may also want <a href="/pricing.html">Pricing</a> · <a href="/legal/sla.html">Service levels</a> · <a href="/about.html">About the project</a> · <a href="/legal/privacy-policy.html">Privacy policy</a>.</p>
   </div>
 </section>
 
@@ -174,7 +230,6 @@
       <span>Built for creators, marketing teams and small businesses worldwide.</span>
     </div>
   </div>
-</footer>
 
 <button type="button" class="support-bubble" data-support-toggle aria-label="Support" aria-expanded="false">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.5 8.5 0 01-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 013.5 11a8.5 8.5 0 018.5-8.5 8.4 8.4 0 018.9 8z"/></svg>
@@ -188,5 +243,6 @@
     <button class="btn btn-primary btn-block" type="submit">Send message</button>
   </form>
 </div>
+</footer>
 
 <script src="../../assets/js/app.js"></script>

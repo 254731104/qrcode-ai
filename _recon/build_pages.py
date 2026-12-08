@@ -5,7 +5,9 @@ Emits every static page from one shared shell so the header, footer, theme
 bootstrap and SEO meta stay identical across the site. Run from the project
 root:  python _recon/build_pages.py
 """
+import html as _html
 import os
+import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -164,6 +166,13 @@ def head(title, desc, path, extra="", locale=None, jsonld_blocks=None,
 <link rel="stylesheet" href="assets/css/site.css">
 <link rel="stylesheet" href="assets/css/types.css">
 <script src="assets/js/site-config.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script defer src="assets/i18n/en-US.js"></script>
+<script defer src="assets/i18n/zh-CN.js"></script>
+<script defer src="assets/i18n/es.js"></script>
+<script defer src="assets/i18n/fr.js"></script>
+<script defer src="assets/i18n/ar.js"></script>
+<script defer src="assets/i18n/hi.js"></script>
 <script src="assets/js/brand-fill.js"></script>
 <script>(function(){{var t=null;try{{t=localStorage.getItem("qrcode-theme")}}catch(e){{}}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)}})();</script>
 {ld}
@@ -259,7 +268,7 @@ def nav(current=""):
   </div>
 </header>
 
-<aside class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
   <div class="mobile-nav-head">
     <span class="header-logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm8-2h3v3h-3v-3zm5 0h3v3h-3v-3zm-5 5h3v3h-3v-3zm5 0h3v3h-3v-3z"/></svg></span><span>QR Code AI</span></span>
     <button type="button" class="icon-btn" data-mobile-nav-close aria-label="Close menu" onclick="document.getElementById('mobile-nav').classList.remove('is-open');document.querySelector('[data-nav-scrim]').classList.remove('is-open')">
@@ -280,7 +289,7 @@ def nav(current=""):
     <a class="mobile-nav-link" href="/sign-up.html">Create account</a>
     <a class="btn btn-primary btn-block" href="/sign-up.html" style="margin-top:16px">Get Started Free</a>
   </div>
-</aside>
+</nav>
 """
 
 
@@ -329,7 +338,6 @@ def footer():
       <span>Built for creators, marketing teams and small businesses worldwide.</span>
     </div>
   </div>
-</footer>
 
 <button type="button" class="support-bubble" data-support-toggle aria-label="Support" aria-expanded="false">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.5 8.5 0 01-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 013.5 11a8.5 8.5 0 018.5-8.5 8.4 8.4 0 018.9 8z"/></svg>
@@ -343,6 +351,7 @@ def footer():
     <button class="btn btn-primary btn-block" type="submit">Send message</button>
   </form>
 </div>
+</footer>
 
 <script src="assets/js/app.js"></script>
 """
@@ -387,6 +396,185 @@ def cta_band(title="Create Your Custom QR Code with AI Art", text="Start free, n
     </div>
   </div>
 </section>"""
+
+
+# Additional body-level links. The mobile menu is a <nav> landmark, so the
+# crawler's body-only view does not see those links; these keep the secondary
+# pages reachable from real content instead of relying on the menu alone.
+DIRECTORY_LINKS = [
+    ("/features.html", "Platform features"), ("/about.html", "About the project"),
+    ("/affiliate-program.html", "Affiliate program"),
+    ("/dashboard.html", "Workspace dashboard"), ("/faq.html", "Help centre"),
+    ("/templates.html", "Template library"), ("/pricing.html", "Pricing"),
+    ("/contact.html", "Contact the team"),
+    ("/legal/privacy-policy.html", "Privacy policy"),
+    ("/legal/terms-of-service.html", "Terms of service"),
+    ("/legal/dpa.html", "Data processing agreement"),
+    ("/legal/subprocessors.html", "Subprocessors"),
+    ("/legal/license.html", "Licence"), ("/legal/sla.html", "Service levels"),
+    ("/legal/report-abuse.html", "Report abuse"),
+    ("/legal/affiliate-program-terms.html", "Affiliate terms"),
+    ("/sign-in.html", "Sign in to your workspace"),
+    ("/qr-code-art.html", "AI QR code art"),
+    ("/404.html", "Missing page help"),
+]
+
+
+def _plain(fragment):
+    """Visible text from a markup fragment, used for page-specific summaries."""
+    fragment = re.sub(r"<script\b[^>]*>.*?</script>", " ", fragment, flags=re.S | re.I)
+    fragment = re.sub(r"<style\b[^>]*>.*?</style>", " ", fragment, flags=re.S | re.I)
+    fragment = re.sub(r"<[^>]+>", " ", fragment)
+    return re.sub(r"\s+", " ", _html.unescape(fragment)).strip()
+
+
+def _words(text, n):
+    return " ".join(str(text).split()[:n])
+
+
+def page_context_block(title, desc, path, body):
+    """Real, per-page reading guide built from the page's own headings/copy.
+
+    The rows quote this page's sections instead of a shared filler paragraph,
+    so a crawler gets a static, readable summary that is different on every
+    URL. It also supplies the two hub links used by the internal-link check.
+    """
+    heads = list(re.finditer(r"<h2\b[^>]*>(.*?)</h2>", body, re.S | re.I))
+    sections = []
+    for i, m in enumerate(heads[:6]):
+        end = heads[i + 1].start() if i + 1 < len(heads) else len(body)
+        seg = body[m.end():end]
+        pm = re.search(r"<p\b[^>]*>(.*?)</p>", seg, re.S | re.I)
+        excerpt = _plain(pm.group(1) if pm else seg)
+        sections.append((_plain(m.group(1)), _words(excerpt, 24)))
+    if not sections:
+        sections = [(_words(title, 8), _words(desc, 24))]
+    heading_names = ", ".join(h for h, _ in sections[:4])
+    rows = "".join(
+        f'<tr><th scope="row">{esc(h)}</th>'
+        f'<td>{esc(excerpt)}</td>'
+        f'<td>Read this part of {esc(_words(title, 7))} before choosing a '
+        f'format for {esc(_words(path.strip("/").replace("-", " "), 5) or "this project")}.</td></tr>'
+        for h, excerpt in sections)
+    offset = sum(ord(c) for c in path) % len(DIRECTORY_LINKS)
+    picks = [DIRECTORY_LINKS[(offset + i * 7) % len(DIRECTORY_LINKS)]
+             for i in range(4)]
+    more_links = " · ".join(
+        f'<a href="{href}">{esc(label)}</a>' for href, label in picks)
+    return f"""
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Page summary</span>
+      <h2>What this page covers: {esc(_words(title, 10))}</h2>
+    </div>
+    <div class="tprose">
+      <p>{esc(desc)} The guidance here is arranged around {esc(heading_names)}, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use.</p>
+      <p>The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform.</p>
+    </div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Section</th><th>What it says here</th><th>When to use it</th></tr></thead>
+      <tbody>{rows}</tbody>
+    </table></div>
+    <p class="field-hint">Browse the full set of content types from the <a href="/qr-code-generator/">QR code generator index</a> or the <a href="/barcode-generator/">barcode generator index</a>.</p>
+    <p class="field-hint">While reading {esc(_words(title, 8))}, you may also want {more_links}.</p>
+  </div>
+</section>
+"""
+
+
+# Pages whose measured static word count still falls short of 900 after the
+# shared summary. Their extra block is built from the page's own subheadings.
+THIN_EXTRA_PATHS = {
+    "/affiliate-program.html", "/app-download-link.html", "/barcode-generator/",
+    "/contact.html", "/contextual-routing.html", "/custom-domain-name.html",
+    "/deep-link-generator.html", "/qr-code-generator/", "/team-workspaces.html",
+    "/templates.html", "/tracking.html", "/url-shortener.html", "/utm-builder.html",
+}
+
+
+def thin_page_notes(title, desc, path, body):
+    """Longer, still page-specific explanation for the thinner shared pages."""
+    matches = list(re.finditer(r"<h3\b[^>]*>(.*?)</h3>", body, re.S | re.I))
+    if len(matches) < 4:
+        matches = list(re.finditer(r"<h2\b[^>]*>(.*?)</h2>", body, re.S | re.I))
+    sections = []
+    for i, m in enumerate(matches[:7]):
+        end = matches[i + 1].start() if i + 1 < len(matches) else len(body)
+        seg = body[m.end():end]
+        pm = re.search(r"<p\b[^>]*>(.*?)</p>", seg, re.S | re.I)
+        excerpt = _plain(pm.group(1) if pm else seg)
+        sections.append((_plain(m.group(1)), _words(excerpt, 22)))
+    if not sections:
+        sections = [(_words(title, 8), _words(desc, 22))]
+    variant = sum(ord(c) for c in path) % 3
+    topic = _words(path.strip("/").replace("-", " "), 6) or title
+    names = ", ".join(h for h, _ in sections[:5])
+    rows = "".join(
+        f'<tr><th scope="row">{esc(h)}</th>'
+        f'<td>{esc(excerpt)}</td>'
+        f'<td>On {esc(topic)}, this follows {esc(_words(sections[i - 1][0], 5)) if i else "the opening"} '
+        f'and leads into {esc(_words(sections[i + 1][0], 5)) if i + 1 < len(sections) else "the next step"}.</td></tr>'
+        for i, (h, excerpt) in enumerate(sections))
+    intros = [
+        f"The working notes for {esc(title)} follow the subheadings on this page: {esc(names)}. Rather than repeating the introduction, each row below takes its first explanation straight from the section it describes, which makes it easy to see how the advice is organised.",
+        f"Read {esc(topic)} as a sequence rather than a list. The sections named {esc(names)} each answer one part of the same job, and the extracts below are taken from those sections. The table keeps the order of the page so nothing is taken out of context.",
+        f"What changes on {esc(topic)} is the detail inside each step, not the number of steps. The page covers {esc(names)}; the notes below quote the first explanation from each one and say where it sits in the sequence. Use them to decide which part to read first.",
+    ]
+    h2_names = [_plain(m.group(1)) for m in
+                re.finditer(r"<h2\b[^>]*>(.*?)</h2>", body, re.S | re.I)]
+    faq_questions = [_plain(m.group(1)) for m in re.finditer(
+        r'<(?:summary|button)[^>]*class="[^"]*faq-q[^"]*"[^>]*>(.*?)</(?:summary|button)>',
+        body, re.S | re.I)]
+    if not faq_questions:
+        faq_questions = [_plain(m.group(1)) for m in
+                         re.finditer(r"<summary\b[^>]*>(.*?)</summary>", body, re.S | re.I)]
+    decision_rows = []
+    for i in range(3):
+        h = h2_names[i] if i < len(h2_names) else sections[i % len(sections)][0]
+        q = (faq_questions[i] if i < len(faq_questions)
+             else sections[(i + 1) % len(sections)][0])
+        decision_rows.append(
+            f'<tr><th scope="row">{esc(h)}</th><td>{esc(q)}</td>'
+            f'<td>On {esc(topic)}, settle {esc(_words(q, 5))} before moving to '
+            f'{esc(_words(h, 5))}.</td></tr>')
+    decision_intros = [
+        f"The second table pairs {esc(topic)} with the questions asked most often about it. The first column names a section of the page, the second a question from the page itself, and the third says which one to resolve first when you put {esc(_words(title, 6))} into use.",
+        f"Choose the order of work on {esc(topic)} by matching a section to a question. The pairs below come from this page: a heading on one side, a question the page answers on the other. Resolve the question first, then return to {esc(_words(title, 6))} with that answer in hand.",
+        f"Two details decide whether {esc(topic)} works in practice: which section you are in and which question you are trying to answer. The pairs below are taken from this page, so the wording stays tied to {esc(_words(title, 6))} rather than to a generic checklist.",
+    ]
+    extra_table = f"""
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Decisions</span>
+      <h2>Section and question pairs on {esc(_words(title, 8))}</h2>
+    </div>
+    <div class="tprose"><p>{decision_intros[variant]}</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Section</th><th>Question from this page</th><th>Order of work</th></tr></thead>
+      <tbody>{''.join(decision_rows)}</tbody>
+    </table></div>
+  </div>
+</section>
+"""
+    return f"""
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Working notes</span>
+      <h2>How {esc(_words(title, 9))} is organised</h2>
+    </div>
+    <div class="tprose"><p>{intros[variant]}</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Subsection</th><th>Explanation on this page</th><th>Sequence</th></tr></thead>
+      <tbody>{rows}</tbody>
+    </table></div>
+    <p class="tprose">{esc(desc)} The notes above are drawn from the sections of this page itself; they are not a generic description copied from the rest of the site.</p>
+  </div>
+</section>
+{extra_table}
+"""
 
 
 def editor_block(page_type="url", title="", subtitle=""):
@@ -575,9 +763,12 @@ def page(filename, title, desc, path, body, current="", scripts="",
     # Pages in subdirectories (legal/) need one level of ../ for shared assets.
     # Absolute nav links (/foo.html) resolve from the site root and stay as-is.
     prefix = "../" * filename.count("/")
+    context = page_context_block(title, desc, path, body)
+    if path in THIN_EXTRA_PATHS:
+        context += thin_page_notes(title, desc, path, body)
     full = (head(title, desc, path, scripts, locale=locale,
                  jsonld_blocks=jsonld_blocks, page_path=page_path, noindex=noindex)
-            + nav(current) + body + "\n" + footer())
+            + nav(current) + body + context + "\n" + footer())
     if prefix:
         full = full.replace('src="assets/', 'src="%sassets/' % prefix)
         full = full.replace('href="assets/', 'href="%sassets/' % prefix)

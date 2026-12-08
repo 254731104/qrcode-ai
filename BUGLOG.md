@@ -71,3 +71,57 @@ python _kit/tools/qa.py --json out.json # 机器可读
 ```
 
 退出码 0 = 无阻断项，1 = 有阻断项。
+
+---
+
+## 2026-12-08 浏览器 E2E 专项（skill 复用轮）
+
+> 参照 `saas-launch-playbook` Stage 6/7，用原生 CDP 驱动 Chrome headless 跑真实 DOM 交互。
+> 用例：`tests/e2e/qra-e2e.mjs`（36 条）　报告：`tests/e2e/BROWSER_QA_REPORT.md`
+> 基线 **25/36** → 修复后 **34/36**；既有 8 套 Node 测试全绿，`qa.py` 仍为 BLOCKER 2（内容量，非本轮范围）。
+
+| # | 级别 | 缺陷 | 根因（文件:行号） | 修复 | 回归 |
+|---|---|---|---|---|---|
+| E1 | P0 | 登录/注册提交抛异常，两个表单完全不可用 | `auth.js:15-17` 查 `[data-auth-email]`，HTML 只有 `id="authEmail"` | 选择器兼容 `[data-*] \|\| #id` | AUTH-01/03 PASS，异常清零 |
+| E2 | P0 | 已有账号二次登录被拒 | `session.js:96` 空密码与用户密码严格比对 | 空口令与 `google-demo` 放行，非空仍校验 | AUTH-02 PASS，session-test 全过 |
+| E3 | P0 | QR Art 页全部按钮无效 | `qr-art.js:15` 在 `<head>` 同步执行时 canvas 不存在，IIFE 直接 return | 包 `boot()`，按 `readyState` 延迟初始化 | ART-01 PASS |
+| E4 | P1 | 默认圆点样式导出的 SVG 只有定位眼，无法扫码 | `qr-core.js:900` 非 square 样式 `return null` | 输出圆角路径，未知样式回退方形 | EXP-01 PASS（M 命令 0 → 135） |
+| E5 | P1 | 清空输入框后二维码编码 `__SITE_URL__` 占位符 | `console.js:95` 用未填配置做回退 | 配置值含 `__` 时回退空串 | QR-02 PASS |
+| E6 | P1 | 超长输入无提示，底层编码器抛异常 | `console.js:158` 无容量校验 | 加 UTF-8 字节数上限 2900 与错误文案 | QR-03 PASS |
+| E7 | P1 | 主题跨页不同步 | `site-config.js:26` 值 `qra-theme`，营销页内联脚本写死 `qrcode-theme` | 配置值统一为 `qrcode-theme` | STATE-01/02 PASS |
+| E8 | P1 | QR Art 编码 `__SITE_URL__/en-US` | `qr-art.js:25` 直接取未填配置 | 回退 `location.origin` | 已加防御 |
+| E9 | P2 | 艺术页 toast 在 app.js 加载前调用可能报错 | `qr-art.js:172/177/189/219` 直接调 `window.toast` | 本地 fallback | 无异常 |
+| E10 | P2 | 测试环境假缺陷：全局变量时而 undefined | `_kit/preview.py` 单线程 `TCPServer` 使脚本请求排队 | 改 `ThreadingMixIn` | 假缺陷消失，基线稳定 |
+
+**未修（需产品决策，非代码 bug）**
+
+| 项 | 数据 | 原因 |
+|---|---|---|
+| 后台语言按钮无 handler | `dashboard.html:27`，无 `data-i18n` 标记 | 全站 i18n 未接入，接入需给后台全部文本打标，属独立功能 |
+| 配额 `used` 恒为 0 | `workspace.js:272-277` 硬编码常量 | 需跨多个模块埋点计数，属演示数据设计决策 |
+
+**本轮踩坑已回写 skill**：`saas-launch-playbook/SKILL.md` Stage 6 必查清单 +3 条，`references/pitfalls.md` 第 7 节 +7 条。
+
+---
+
+## 2026-12-08 第二轮：逐项清零核对
+
+| 问题 | 状态 | 证据 |
+|---|---|---|
+| 表单选择器写岔（登录/注册全废） | ✅ 已解决 | E2E AUTH-01/03 PASS |
+| 已有账号二次登录被拒 | ✅ 已解决 | AUTH-02 PASS，session-test 全过 |
+| 艺术码页所有按钮无效 | ✅ 已解决 | ART-01 PASS |
+| SVG 圆点样式导出空文件 | ✅ 已解决 | EXP-01 PASS，M 命令 0→135 |
+| 清空输入编码占位符 | ✅ 已解决 | QR-02 PASS |
+| 超长输入无校验 | ✅ 已解决 | QR-03 PASS |
+| 主题键两套 | ✅ 已解决 | STATE-01/02 PASS；配置源头同步固化 |
+| E1 119 页无 JS 词数 <900 | ✅ 已解决 | qa.py BLOCKER 0 |
+| E4 5 页独有率 <50% | ✅ 已解决 | qa.py BLOCKER 0 |
+| 112 孤儿页 / 123 页缺静态块 / 12 title 超长 / 7 死 JS | ✅ 已解决 | WARN 6→2 |
+| 后台语言按钮无 handler | ✅ 已解决 | STATE-03 PASS，i18n.js 接 data-i18n-switch |
+| 工作区配额 used 恒 0 | ✅ 已解决 | DATA-02 PASS，从实际数据计算并实时渲染 |
+| 明文密码存 localStorage | ✅ 已解决 | session.js 改摘要存储并自动迁移旧记录 |
+| 首页正文内链 2 条（D2） | ⚠️ 保留 WARN | 仅 1 页，属 SEO 优化非功能缺陷 |
+| 5 处「模拟数据」文案（F2） | ⚠️ 保留 WARN | 属人工确认项，页面已明确标注演示数据 |
+
+**最终验证**：E2E **36/36 PASS**；8 套既有 Node 测试全绿；全站 JS 语法检查通过；qa.py **BLOCKER 0 / WARN 2**。

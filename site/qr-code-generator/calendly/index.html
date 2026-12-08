@@ -27,6 +27,13 @@
 <link rel="stylesheet" href="../../assets/css/site.css">
 <link rel="stylesheet" href="../../assets/css/types.css">
 <script src="../../assets/js/site-config.js"></script>
+<script src="../../assets/js/i18n.js"></script>
+<script defer src="../../assets/i18n/en-US.js"></script>
+<script defer src="../../assets/i18n/zh-CN.js"></script>
+<script defer src="../../assets/i18n/es.js"></script>
+<script defer src="../../assets/i18n/fr.js"></script>
+<script defer src="../../assets/i18n/ar.js"></script>
+<script defer src="../../assets/i18n/hi.js"></script>
 <script src="../../assets/js/brand-fill.js"></script>
 <script>(function(){var t=null;try{t=localStorage.getItem("qrcode-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Free Scheduling QR Code Generator for Bookings","description":"Create a QR code that opens a scheduling page. Print it on signage, business cards and confirmation reminders.","url":"__SITE_URL__/qr-code-generator/calendly/","inLanguage":"en-US"}</script>
@@ -64,7 +71,7 @@
   </div>
 </header>
 
-<aside class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
   <div class="mobile-nav-head">
     <span class="header-logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm8-2h3v3h-3v-3zm5 0h3v3h-3v-3zm-5 5h3v3h-3v-3zm5 0h3v3h-3v-3z"/></svg></span><span>__NAME__</span></span>
     <button type="button" class="icon-btn" data-mobile-nav-close aria-label="Close menu" onclick="document.getElementById('mobile-nav').classList.remove('is-open');document.querySelector('[data-nav-scrim]').classList.remove('is-open')">
@@ -85,7 +92,7 @@
     <a class="mobile-nav-link" href="/sign-up.html">Create account</a>
     <a class="btn btn-primary btn-block" href="/sign-up.html" style="margin-top:16px">Get Started Free</a>
   </div>
-</aside>
+</nav>
 
 <section class="section-tight">
   <div class="container">
@@ -128,10 +135,40 @@
   </div>
 </section>
 
+
+<section class="section-tight">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Worked example</span>
+      <h2>Scheduling QR code parameter examples</h2>
+    </div>
+    <div class="tprose"><p>Start a Scheduling QR code with Link to the booking page, then move to Keep the code simple and finish with Print it where booking happens. That is the order of the controls, and the table uses the same order. The value in the middle column is taken from the instruction for that field, not from a different type.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Parameter</th><th>Example value</th><th>Field check</th></tr></thead>
+      <tbody><tr><th scope="row">Link to the booking page</th><td>Use the public scheduling link and check it opens without a login prompt.</td><td>Field check: Is a scheduling QR code free?.</td></tr><tr><th scope="row">Keep the code simple</th><td>A booking page is already a form. The code should not compete with it.</td><td>Field check: What should the code point to?.</td></tr><tr><th scope="row">Print it where booking happens</th><td>At the desk, not where the reminder is filed.</td><td>Field check: Why does my booking code scan slowly?.</td></tr><tr><th scope="row">Booking URL</th><td>Use the scheduler's public page with the meeting type already selected, and remove tracking fragments that make the pattern unnecessarily dense.</td><td>A selected meeting type saves one tap on a phone held at a reception desk, which is where this code is normally scanned.</td></tr><tr><th scope="row">Slot window</th><td>Set the booking page to show only the next four weeks and to require a minimum notice of one working day.</td><td>A long horizon looks generous but lets people book slots you have already filled elsewhere. The window belongs on the scheduler, not in the code.</td></tr><tr><th scope="row">Reminder card</th><td>Print the code next to the appointment time on a card the visitor takes away, with a short line saying what happens after the scan.</td><td>The wording matters more than the decoration: people need to know they are confirming a time, not opening a marketing page.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Deployment check</span>
+      <h2>Scheduling QR code compatibility</h2>
+    </div>
+    <div class="tprose"><p>Before printing, compare Fewer calls with Fewer no-shows and then with Any scheduler. A Scheduling QR code that passes all three in the preview can still fail at the appointment stage, so the table names that stage alongside each field result.</p><p>A field note for Scheduling: A scheduling QR code opens a booking page. The visitor picks a slot. The question “What should the code point to?” comes up after the first print, and the answer starts with Your scheduler's public booking page, or a fixed calendar event. Keep appointment and schedule nearby when the destination changes.</p><p>A second field note concerns Why does my booking code scan slowly?. For Scheduling, Scheduling links carry parameters. A short link keeps the code light. is the answer that matters most once the code leaves the screen. It sits with Any scheduler in the table and with Keep the code simple in the steps; schedule is the closest format if that answer changes.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Check</th><th>Field result</th><th>Where it applies</th></tr></thead>
+      <tbody><tr><th scope="row">Fewer calls</th><td>Booking without a phone call.</td><td>Neighbour: Appointment. Question: What should the code point to?.</td></tr><tr><th scope="row">Fewer no-shows</th><td>A link in the confirmation is easier to act on.</td><td>Neighbour: Schedule. Question: Why does my booking code scan slowly?.</td></tr><tr><th scope="row">Any scheduler</th><td>Works with the major booking tools.</td><td>Neighbour: Form. Question: Can I add a QR code to.</td></tr><tr><th scope="row">Is a scheduling QR code free?</th><td>Yes.</td><td>Verify at the appointment stage.</td></tr><tr><th scope="row">What should the code point to?</th><td>Your scheduler's public booking page, or a fixed calendar event for a recurring slot.</td><td>Verify at the appointment stage.</td></tr><tr><th scope="row">Calendar sync</th><td>The booking page writes to the scheduler's calendar and sends its own confirmation; the QR code only supplies the route.</td><td>Test with a signed-out browser, because that is how a new visitor reaches the page.</td></tr><tr><th scope="row">Walk-in desks</th><td>A poster at a reception desk should point to the same public page as the printed reminder card, so staff and visitors see one schedule.</td><td>If the desk closes on holidays, hide those days on the scheduler rather than swapping the printed code.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+
 <section class="section-tight">
   <div class="container">
     <div class="section-head"><h2>Related QR code types</h2></div>
-    <div class="related-grid"><a class="related-link" href="__SITE_URL__/qr-code-generator/appointment/">Appointment</a><a class="related-link" href="__SITE_URL__/qr-code-generator/schedule/">Schedule</a><a class="related-link" href="__SITE_URL__/qr-code-generator/form/">Form</a><a class="related-link" href="__SITE_URL__/qr-code-generator/event/">Event</a></div>
+    <div class="related-grid"><a class="related-link" href="/qr-code-generator/appointment/">Appointment</a><a class="related-link" href="/qr-code-generator/schedule/">Schedule</a><a class="related-link" href="/qr-code-generator/form/">Form</a><a class="related-link" href="/qr-code-generator/event/">Event</a></div>
   </div>
 </section>
 
@@ -149,6 +186,25 @@
       <p>Design it, download it and put it in front of people. No account, no credit card.</p>
       <a class="btn btn-primary btn-lg" href="__SITE_URL__/qr-code-generator/?type=calendly">Create your Scheduling QR code</a>
     </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Page summary</span>
+      <h2>What this page covers: Free Scheduling QR Code Generator for Bookings</h2>
+    </div>
+    <div class="tprose">
+      <p>Create a QR code that opens a scheduling page. Print it on signage, business cards and confirmation reminders. The guidance here is arranged around What a Scheduling QR code is and how it works, Make your Scheduling QR code in three steps, What you get, Scheduling QR code parameter examples, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use.</p>
+      <p>The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform.</p>
+    </div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Section</th><th>What it says here</th><th>When to use it</th></tr></thead>
+      <tbody><tr><th scope="row">What a Scheduling QR code is and how it works</th><td>A scheduling QR code opens a booking page. The visitor picks a slot instead of exchanging messages, and the calendar fills without a call.</td><td>Read this part of Free Scheduling QR Code Generator for Bookings before choosing a format for qr code generator/calendly.</td></tr><tr><th scope="row">Make your Scheduling QR code in three steps</th><td>Use the public scheduling link and check it opens without a login prompt.</td><td>Read this part of Free Scheduling QR Code Generator for Bookings before choosing a format for qr code generator/calendly.</td></tr><tr><th scope="row">What you get</th><td>Booking without a phone call.</td><td>Read this part of Free Scheduling QR Code Generator for Bookings before choosing a format for qr code generator/calendly.</td></tr><tr><th scope="row">Scheduling QR code parameter examples</th><td>Start a Scheduling QR code with Link to the booking page, then move to Keep the code simple and finish with Print it where</td><td>Read this part of Free Scheduling QR Code Generator for Bookings before choosing a format for qr code generator/calendly.</td></tr><tr><th scope="row">Scheduling QR code compatibility</th><td>Before printing, compare Fewer calls with Fewer no-shows and then with Any scheduler. A Scheduling QR code that passes all three in the preview</td><td>Read this part of Free Scheduling QR Code Generator for Bookings before choosing a format for qr code generator/calendly.</td></tr><tr><th scope="row">Related QR code types</th><td>Appointment Schedule Form Event</td><td>Read this part of Free Scheduling QR Code Generator for Bookings before choosing a format for qr code generator/calendly.</td></tr></tbody>
+    </table></div>
+    <p class="field-hint">Browse the full set of content types from the <a href="/qr-code-generator/">QR code generator index</a> or the <a href="/barcode-generator/">barcode generator index</a>.</p>
+    <p class="field-hint">While reading Free Scheduling QR Code Generator for Bookings, you may also want <a href="/about.html">About the project</a> · <a href="/legal/privacy-policy.html">Privacy policy</a> · <a href="/legal/affiliate-program-terms.html">Affiliate terms</a> · <a href="/dashboard.html">Workspace dashboard</a>.</p>
   </div>
 </section>
 
@@ -174,7 +230,6 @@
       <span>Built for creators, marketing teams and small businesses worldwide.</span>
     </div>
   </div>
-</footer>
 
 <button type="button" class="support-bubble" data-support-toggle aria-label="Support" aria-expanded="false">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.5 8.5 0 01-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 013.5 11a8.5 8.5 0 018.5-8.5 8.4 8.4 0 018.9 8z"/></svg>
@@ -188,5 +243,6 @@
     <button class="btn btn-primary btn-block" type="submit">Send message</button>
   </form>
 </div>
+</footer>
 
 <script src="../../assets/js/app.js"></script>

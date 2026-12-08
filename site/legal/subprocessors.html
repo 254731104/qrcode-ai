@@ -27,6 +27,13 @@
 <link rel="stylesheet" href="../assets/css/site.css">
 <link rel="stylesheet" href="../assets/css/types.css">
 <script src="../assets/js/site-config.js"></script>
+<script src="../assets/js/i18n.js"></script>
+<script defer src="../assets/i18n/en-US.js"></script>
+<script defer src="../assets/i18n/zh-CN.js"></script>
+<script defer src="../assets/i18n/es.js"></script>
+<script defer src="../assets/i18n/fr.js"></script>
+<script defer src="../assets/i18n/ar.js"></script>
+<script defer src="../assets/i18n/hi.js"></script>
 <script src="../assets/js/brand-fill.js"></script>
 <script>(function(){var t=null;try{t=localStorage.getItem("qrcode-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
 
@@ -62,7 +69,7 @@
   </div>
 </header>
 
-<aside class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
   <div class="mobile-nav-head">
     <span class="header-logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm8-2h3v3h-3v-3zm5 0h3v3h-3v-3zm-5 5h3v3h-3v-3zm5 0h3v3h-3v-3z"/></svg></span><span>__NAME__</span></span>
     <button type="button" class="icon-btn" data-mobile-nav-close aria-label="Close menu" onclick="document.getElementById('mobile-nav').classList.remove('is-open');document.querySelector('[data-nav-scrim]').classList.remove('is-open')">
@@ -83,7 +90,7 @@
     <a class="mobile-nav-link" href="/sign-up.html">Create account</a>
     <a class="btn btn-primary btn-block" href="/sign-up.html" style="margin-top:16px">Get Started Free</a>
   </div>
-</aside>
+</nav>
 
 <section class="section-tight">
   <div class="container container-narrow">
@@ -91,6 +98,25 @@
     <div class="prose"><p class="updated">Last updated: October 2026</p><h2>How we manage subprocessors</h2><p>We maintain a short, auditable list of vendors that process customer data on our instructions. Each is bound by contract to our data-protection terms and security requirements. We give at least 30 days notice before adding a new subprocessor.</p><h2>Register</h2><ul><li><strong>Cloud hosting</strong> — infrastructure, encryption and backups. Data: all service data.</li><li><strong>Object storage and CDN</strong> — static assets and user uploads. Data: uploaded files and generated images.</li><li><strong>Payment processing</strong> — subscription billing and tax. Data: name, billing address, transaction records.</li><li><strong>Transactional email</strong> — receipts, security notices, password resets. Data: email address, name.</li><li><strong>Error monitoring</strong> — application diagnostics. Data: anonymized error traces; request bodies are redacted.</li><li><strong>Analytics</strong> — aggregate product usage. Data: pseudonymous identifiers, no scan content.</li></ul><h2>Objection process</h2><p>If you have a data-protection reason to object to a new subprocessor, notify us within the notice window. We will work in good faith to resolve the concern, and may offer an alternative or let you terminate the affected service without penalty.</p><h2>Subprocessor changes</h2><p>Material updates are posted on this page with an effective date. Historical changes are listed below so you can audit the sequence over time.</p></div>
     <hr class="divider">
     <p class="field-hint">This document applies to this service and forms part of the agreement between you and the service operator.</p>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Page summary</span>
+      <h2>What this page covers: Subprocessors</h2>
+    </div>
+    <div class="tprose">
+      <p>The complete register of subprocessors __NAME__ relies on, with the purpose and data categories each one handles, and the notice period for changes. The guidance here is arranged around How we manage subprocessors, Register, Objection process, Subprocessor changes, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use.</p>
+      <p>The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform.</p>
+    </div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Section</th><th>What it says here</th><th>When to use it</th></tr></thead>
+      <tbody><tr><th scope="row">How we manage subprocessors</th><td>We maintain a short, auditable list of vendors that process customer data on our instructions. Each is bound by contract to our data-protection terms</td><td>Read this part of Subprocessors before choosing a format for legal/subprocessors.html.</td></tr><tr><th scope="row">Register</th><td>Cloud hosting — infrastructure, encryption and backups. Data: all service data. Object storage and CDN — static assets and user uploads. Data: uploaded files</td><td>Read this part of Subprocessors before choosing a format for legal/subprocessors.html.</td></tr><tr><th scope="row">Objection process</th><td>If you have a data-protection reason to object to a new subprocessor, notify us within the notice window. We will work in good faith</td><td>Read this part of Subprocessors before choosing a format for legal/subprocessors.html.</td></tr><tr><th scope="row">Subprocessor changes</th><td>Material updates are posted on this page with an effective date. Historical changes are listed below so you can audit the sequence over time.</td><td>Read this part of Subprocessors before choosing a format for legal/subprocessors.html.</td></tr></tbody>
+    </table></div>
+    <p class="field-hint">Browse the full set of content types from the <a href="/qr-code-generator/">QR code generator index</a> or the <a href="/barcode-generator/">barcode generator index</a>.</p>
+    <p class="field-hint">While reading Subprocessors, you may also want <a href="/faq.html">Help centre</a> · <a href="/legal/subprocessors.html">Subprocessors</a> · <a href="/404.html">Missing page help</a> · <a href="/pricing.html">Pricing</a>.</p>
   </div>
 </section>
 
@@ -116,7 +142,6 @@
       <span>Built for creators, marketing teams and small businesses worldwide.</span>
     </div>
   </div>
-</footer>
 
 <button type="button" class="support-bubble" data-support-toggle aria-label="Support" aria-expanded="false">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.5 8.5 0 01-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 013.5 11a8.5 8.5 0 018.5-8.5 8.4 8.4 0 018.9 8z"/></svg>
@@ -130,5 +155,6 @@
     <button class="btn btn-primary btn-block" type="submit">Send message</button>
   </form>
 </div>
+</footer>
 
 <script src="../assets/js/app.js"></script>

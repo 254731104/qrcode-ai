@@ -24,7 +24,7 @@
         <span class="ws-logo-mark"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3z"/><path d="M14 14h3v3h-3zM18 18h3v3h-3z"/></svg></span>
       </span>
       <span class="ws-rail-tools">
-        <button class="ws-rail-btn" aria-label="Language">🇺🇸</button>
+        <button class="ws-rail-btn" aria-label="Language" data-i18n-switch>🇺🇸</button>
         <button class="ws-rail-btn has-dot" aria-label="Notifications"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 10-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 01-3.4 0"/></svg></button>
         <button class="ws-rail-btn" aria-label="Help"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 113.5 2.3c-.6.3-1 .9-1 1.7v.5"/><path d="M12 17h.01"/></svg></button>
       </span>
@@ -32,10 +32,10 @@
     </div>
 
     <nav class="ws-nav" aria-label="Workspace">
-      <button class="ws-link is-active" data-ws-nav="codes"><span class="ws-link-icon" style="background:#005eff1f;color:#005eff">▦</span><span class="ws-link-label">QR Codes</span><button class="ws-plus" data-ws-plus="QR Codes" aria-label="New QR Codes">+</button></button><button class="ws-link" data-ws-nav="links"><span class="ws-link-icon" style="background:#a855f71f;color:#a855f7">⛓</span><span class="ws-link-label">Smart Links</span><button class="ws-plus" data-ws-plus="Smart Links" aria-label="New Smart Links">+</button></button><button class="ws-link" data-ws-nav="barcodes"><span class="ws-link-icon" style="background:#7c5cff1f;color:#7c5cff">▤</span><span class="ws-link-label">Barcodes</span><button class="ws-plus" data-ws-plus="Barcodes" aria-label="New Barcodes">+</button></button><button class="ws-link" data-ws-nav="logos"><span class="ws-link-icon" style="background:#e8794a1f;color:#e8794a">◈</span><span class="ws-link-label">Logos Diffusion</span></button><button class="ws-link" data-ws-nav="magics"><span class="ws-link-icon" style="background:#22d3ee1f;color:#22d3ee">✦</span><span class="ws-link-label">QR Magics</span></button>
+      <button class="ws-link is-active" data-ws-nav="codes"><span class="ws-link-icon" style="background:#005eff1f;color:#005eff">▦</span><span class="ws-link-label" data-i18n="nav.qrCode">QR Codes</span><button class="ws-plus" data-ws-plus="QR Codes" aria-label="New QR Codes">+</button></button><button class="ws-link" data-ws-nav="links"><span class="ws-link-icon" style="background:#a855f71f;color:#a855f7">⛓</span><span class="ws-link-label" data-i18n="nav.linkShortener">Smart Links</span><button class="ws-plus" data-ws-plus="Smart Links" aria-label="New Smart Links">+</button></button><button class="ws-link" data-ws-nav="barcodes"><span class="ws-link-icon" style="background:#7c5cff1f;color:#7c5cff">▤</span><span class="ws-link-label" data-i18n="nav.barcode">Barcodes</span><button class="ws-plus" data-ws-plus="Barcodes" aria-label="New Barcodes">+</button></button><button class="ws-link" data-ws-nav="logos"><span class="ws-link-icon" style="background:#e8794a1f;color:#e8794a">◈</span><span class="ws-link-label" data-i18n="nav.qrArt">Logos Diffusion</span></button><button class="ws-link" data-ws-nav="magics"><span class="ws-link-icon" style="background:#22d3ee1f;color:#22d3ee">✦</span><span class="ws-link-label" data-i18n="nav.qrArt">QR Magics</span></button>
       <div class="ws-divider"></div>
-      <button class="ws-link" data-ws-nav="analytics"><span class="ws-link-icon" style="background:#22c55e1f;color:#22c55e">◔</span><span class="ws-link-label">Analytics</span></button><button class="ws-link" data-ws-nav="domains"><span class="ws-link-icon" style="background:#a855f71f;color:#a855f7">⊕</span><span class="ws-link-label">Domains</span></button><button class="ws-link" data-ws-nav="api" data-ws-acc="1"><span class="ws-link-icon" style="background:#60a5fa1f;color:#60a5fa">{ }</span><span class="ws-link-label">API</span><span style="color:var(--ws-faint)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></button><button class="ws-link" data-ws-nav="settings"><span class="ws-link-icon" style="background:#94a3b81f;color:#94a3b8">⚙</span><span class="ws-link-label">Settings</span></button>
-      <div style="padding-left:29px"><button class="ws-link" data-ws-nav="api-analytics"><span class="ws-link-icon" style="background:#22c55e1f;color:#22c55e">◔</span><span class="ws-link-label">Analytics</span></button><button class="ws-link" data-ws-nav="api-templates"><span class="ws-link-icon" style="background:#60a5fa1f;color:#60a5fa">▦</span><span class="ws-link-label">Templates</span></button><button class="ws-link" data-ws-nav="api-qr"><span class="ws-link-icon" style="background:#005eff1f;color:#005eff">▦</span><span class="ws-link-label">QR Codes</span></button><button class="ws-link" data-ws-nav="api-logs"><span class="ws-link-icon" style="background:#ef44441f;color:#ef4444">▤</span><span class="ws-link-label">Logs</span></button><button class="ws-link" data-ws-nav="api-webhooks"><span class="ws-link-icon" style="background:#ef44441f;color:#ef4444">⌁</span><span class="ws-link-label">Webhooks</span></button></div>
+      <button class="ws-link" data-ws-nav="analytics"><span class="ws-link-icon" style="background:#22c55e1f;color:#22c55e">◔</span><span class="ws-link-label">Analytics</span></button><button class="ws-link" data-ws-nav="domains"><span class="ws-link-icon" style="background:#a855f71f;color:#a855f7">⊕</span><span class="ws-link-label">Domains</span></button><button class="ws-link" data-ws-nav="api" data-ws-acc="1"><span class="ws-link-icon" style="background:#60a5fa1f;color:#60a5fa">{ }</span><span class="ws-link-label" data-i18n="nav.menu">API</span><span style="color:var(--ws-faint)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></button><button class="ws-link" data-ws-nav="settings"><span class="ws-link-icon" style="background:#94a3b81f;color:#94a3b8">⚙</span><span class="ws-link-label" data-i18n="nav.dashboard">Settings</span></button>
+      <div style="padding-left:29px"><button class="ws-link" data-ws-nav="api-analytics"><span class="ws-link-icon" style="background:#22c55e1f;color:#22c55e">◔</span><span class="ws-link-label">Analytics</span></button><button class="ws-link" data-ws-nav="api-templates"><span class="ws-link-icon" style="background:#60a5fa1f;color:#60a5fa">▦</span><span class="ws-link-label">Templates</span></button><button class="ws-link" data-ws-nav="api-qr"><span class="ws-link-icon" style="background:#005eff1f;color:#005eff">▦</span><span class="ws-link-label" data-i18n="nav.qrCode">QR Codes</span></button><button class="ws-link" data-ws-nav="api-logs"><span class="ws-link-icon" style="background:#ef44441f;color:#ef4444">▤</span><span class="ws-link-label">Logs</span></button><button class="ws-link" data-ws-nav="api-webhooks"><span class="ws-link-icon" style="background:#ef44441f;color:#ef4444">⌁</span><span class="ws-link-label">Webhooks</span></button></div>
     </nav>
 
     <div class="ws-rail-foot">
@@ -48,6 +48,11 @@
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.9l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.9-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1A1.7 1.7 0 008 19.4a1.7 1.7 0 00-1.9.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.9 1.7 1.7 0 00-1.5-1H2a2 2 0 110-4h.1A1.7 1.7 0 004.6 8a1.7 1.7 0 00-.3-1.9l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.9.3H9a1.7 1.7 0 001-1.5V2a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.9-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.9V9a1.7 1.7 0 001.5 1H22a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg>
       </button>
       <button class="ws-create-team"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg> Create Team</button>
+      <p class="ws-quick-links" style="font-size:11px;line-height:1.9;padding:12px 14px 0;color:var(--ws-faint)">
+        <a href="/qr-code.html">New QR code</a> ·
+        <a href="/qr-code-generator/">Content types</a> ·
+        <a href="/barcode-generator/editor.html">Barcode editor</a>
+      </p>
     </div>
   </aside>
 
@@ -372,6 +377,13 @@
 <script src="assets/js/session.js"></script>
 <script src="assets/js/qr-core.js"></script>
 <script src="assets/js/site-config.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script defer src="assets/i18n/en-US.js"></script>
+<script defer src="assets/i18n/zh-CN.js"></script>
+<script defer src="assets/i18n/es.js"></script>
+<script defer src="assets/i18n/fr.js"></script>
+<script defer src="assets/i18n/ar.js"></script>
+<script defer src="assets/i18n/hi.js"></script>
 <script src="assets/js/brand-fill.js"></script>
 <script src="assets/js/app.js"></script>
 <script src="assets/js/ws-logic.js"></script>

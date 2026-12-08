@@ -92,7 +92,12 @@
     var t = state.qr.type;
     var v = String(state.qr.value || "").trim();
     switch (t) {
-      case "url-website-link": return v || (window.SITE_CONFIG && window.SITE_CONFIG.siteUrl) || "";
+      case "url-website-link": {
+        if (v) return v;
+        var base = (window.SITE_CONFIG && window.SITE_CONFIG.siteUrl) || "";
+        // 未填品牌域名时回退空串，绝不能把 __SITE_URL__ 编进二维码。
+        return base.indexOf("__") === 0 ? "" : base;
+      }
       case "pdf-document": return v;
       case "app-store-play-store": return v;
       case "form": return v;
@@ -159,6 +164,14 @@
     var t = state.qr.type;
     var v = String(state.qr.value || "").trim();
     if (!v) return { ok: false, msg: "Enter a destination to generate your QR code." };
+    // QR 容量上限约 2953 字节；超限时给出明确错误，而不是让底层编码器抛异常。
+    // 不用 Blob：现有 console-tabs-test.js 在 vm 沙箱里跑，该上下文没有 Blob。
+    var bytes = 0;
+    for (var bi = 0; bi < v.length; bi++) {
+      var bc = v.charCodeAt(bi);
+      bytes += bc < 128 ? 1 : (bc < 2048 ? 2 : (bc >= 55296 && bc <= 56319 ? 4 : 3));
+    }
+    if (bytes > 2900) return { ok: false, msg: "Content is too long for a QR code (max ~2900 bytes)." };
     if (t === "email") return isEmail(v) ? { ok: true } : { ok: false, msg: "That does not look like a valid email address." };
     if (t === "phone-call" || t === "message-sms") return /^[+\d][\d\s\-().]{4,}$/.test(v) ? { ok: true } : { ok: false, msg: "Enter a phone number including the country code." };
     if (t === "plain-text" || t === "wifi") return { ok: true };

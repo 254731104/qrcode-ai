@@ -36,6 +36,7 @@
 
   function save() {
     try { localStorage.setItem(STORE, JSON.stringify(db)); } catch (e) { /* quota */ }
+    renderUsage();
   }
 
   var db = load();
@@ -269,17 +270,25 @@
   };
 
   /* ------------------------------------------------------- usage limits */
-  var LIMITS = [
-    { key: "ai", title: "AI Generation", used: 0, total: 5, note: "Unlimited on Pro" },
-    { key: "qr", title: "QR Code", used: 0, total: 3, note: "" },
-    { key: "links", title: "Smart Links", used: 0, total: 3, note: "" },
-    { key: "barcodes", title: "Barcodes", used: 0, total: 3, note: "" }
-  ];
+  // 原来 used 恒为 0，配额条只是装饰。改为从工作区实际数据计算，
+  // 每次 save() 后都会重新渲染，创建/删除记录会真实反映在用量上。
+  function usageLimits() {
+    return [
+      { key: "ai", title: "AI Generation", total: 5, note: "Unlimited on Pro",
+        used: (db.logos || []).length + (db.magics || []).length },
+      { key: "qr", title: "QR Code", total: 3, note: "",
+        used: (db.codes || db.qr || []).length },
+      { key: "links", title: "Smart Links", total: 3, note: "",
+        used: (db.links || []).length },
+      { key: "barcodes", title: "Barcodes", total: 3, note: "",
+        used: (db.barcodes || []).length }
+    ];
+  }
 
   function renderUsage() {
     var host = el("[data-ws-usage]");
     if (!host) return;
-    host.innerHTML = LIMITS.map(function (l) {
+    host.innerHTML = usageLimits().map(function (l) {
       var pct = (l.used / l.total) * 100;
       var full = pct >= 100;
       return '<div class="ws-meter">' +
@@ -579,5 +588,5 @@
     boot();
   }
 
-  window.WS = { db: db, save: save, show: show, svg: svg, IC: IC, drawLineChart: drawLineChart, drawMap: drawMap };
+  window.WS = { db: db, save: save, show: show, svg: svg, IC: IC, usage: usageLimits, drawLineChart: drawLineChart, drawMap: drawMap };
 })();

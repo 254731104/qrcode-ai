@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Free Certificate QR Code Generator for Verification and Badges</title>
+<title>Free Certificate QR Code Generator for Badges</title>
 <meta name="description" content="Create a QR code that verifies a certificate or badge. Print it on a diploma, badge or award wall.">
 <meta name="publisher" content="__NAME__">
 <meta name="copyright" content="©2026 __NAME__. All rights reserved.">
@@ -14,7 +14,7 @@
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="__NAME__">
-<meta property="og:title" content="Free Certificate QR Code Generator for Verification and Badges">
+<meta property="og:title" content="Free Certificate QR Code Generator for Badges">
 <meta property="og:description" content="Create a QR code that verifies a certificate or badge. Print it on a diploma, badge or award wall.">
 <meta property="og:url" content="__SITE_URL__/qr-code-generator/certificate/">
 <meta property="og:image" content="__SITE_URL__/assets/img/brand-og-image.jpg">
@@ -27,9 +27,16 @@
 <link rel="stylesheet" href="../../assets/css/site.css">
 <link rel="stylesheet" href="../../assets/css/types.css">
 <script src="../../assets/js/site-config.js"></script>
+<script src="../../assets/js/i18n.js"></script>
+<script defer src="../../assets/i18n/en-US.js"></script>
+<script defer src="../../assets/i18n/zh-CN.js"></script>
+<script defer src="../../assets/i18n/es.js"></script>
+<script defer src="../../assets/i18n/fr.js"></script>
+<script defer src="../../assets/i18n/ar.js"></script>
+<script defer src="../../assets/i18n/hi.js"></script>
 <script src="../../assets/js/brand-fill.js"></script>
 <script>(function(){var t=null;try{t=localStorage.getItem("qrcode-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Free Certificate QR Code Generator for Verification and Badges","description":"Create a QR code that verifies a certificate or badge. Print it on a diploma, badge or award wall.","url":"__SITE_URL__/qr-code-generator/certificate/","inLanguage":"en-US"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Free Certificate QR Code Generator for Badges","description":"Create a QR code that verifies a certificate or badge. Print it on a diploma, badge or award wall.","url":"__SITE_URL__/qr-code-generator/certificate/","inLanguage":"en-US"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"__SITE_URL__/"},{"@type":"ListItem","position":2,"name":"QR Code Generators","item":"__SITE_URL__/qr-code-generator/"},{"@type":"ListItem","position":3,"name":"Certificate","item":"__SITE_URL__/qr-code-generator/certificate/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is a certificate QR code free?","acceptedAnswer":{"@type":"Answer","text":"Yes."}},{"@type":"Question","name":"How does verification work?","acceptedAnswer":{"@type":"Answer","text":"The code opens a page that shows whether that credential is valid. The page is the actual source of truth."}},{"@type":"Question","name":"What if someone copies my certificate code?","acceptedAnswer":{"@type":"Answer","text":"They can also copy the certificate. A unique code per credential and a record of issue dates is what makes forgery detectable."}},{"@type":"Question","name":"How large does a certificate code need to be?","acceptedAnswer":{"@type":"Answer","text":"Around 1.2 cm square, since the payload is short. Test on the actual paper."}},{"@type":"Question","name":"Should certificates be noindex?","acceptedAnswer":{"@type":"Answer","text":"Usually yes, unless you want them indexed for their names. Verification pages are for people with a link, not for search."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
@@ -64,7 +71,7 @@
   </div>
 </header>
 
-<aside class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
   <div class="mobile-nav-head">
     <span class="header-logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm8-2h3v3h-3v-3zm5 0h3v3h-3v-3zm-5 5h3v3h-3v-3zm5 0h3v3h-3v-3z"/></svg></span><span>__NAME__</span></span>
     <button type="button" class="icon-btn" data-mobile-nav-close aria-label="Close menu" onclick="document.getElementById('mobile-nav').classList.remove('is-open');document.querySelector('[data-nav-scrim]').classList.remove('is-open')">
@@ -85,7 +92,7 @@
     <a class="mobile-nav-link" href="/sign-up.html">Create account</a>
     <a class="btn btn-primary btn-block" href="/sign-up.html" style="margin-top:16px">Get Started Free</a>
   </div>
-</aside>
+</nav>
 
 <section class="section-tight">
   <div class="container">
@@ -94,7 +101,7 @@
       <span>/</span><span>Certificate</span></nav>
     <div class="section-head">
       <span class="eyebrow">Certificate QR Code</span>
-      <h1 style="font-size:clamp(30px,4vw,46px)">Free Certificate QR Code Generator for Verification and Badges</h1>
+      <h1 style="font-size:clamp(30px,4vw,46px)">Free Certificate QR Code Generator for Badges</h1>
       <p class="lead">Create a QR code that verifies a certificate or badge. Print it on a diploma, badge or award wall.</p>
     </div>
     <div class="type-editor-cta">
@@ -128,10 +135,40 @@
   </div>
 </section>
 
+
+<section class="section-tight">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Worked example</span>
+      <h2>Certificate QR code parameter examples</h2>
+    </div>
+    <div class="tprose"><p>In the Certificate editor, Publish a verification page sets the payload and Print and issue decides where the printed piece goes. Between them, Use a unique code per credential controls the look. The rows keep the editor's own field names so you can follow the same order on the next code you make.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Parameter</th><th>Example value</th><th>Field check</th></tr></thead>
+      <tbody><tr><th scope="row">Publish a verification page</th><td>Each credential needs a page that says what it is and confirms it is genuine.</td><td>Field check: Is a certificate QR code free?.</td></tr><tr><th scope="row">Use a unique code per credential</th><td>One code for one certificate, so each can be checked separately.</td><td>Field check: How does verification work?.</td></tr><tr><th scope="row">Print and issue</th><td>The code sits beside the signature, usually smaller than you think is enough.</td><td>Field check: What if someone copies my certificate code?.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Deployment check</span>
+      <h2>Certificate QR code compatibility</h2>
+    </div>
+    <div class="tprose"><p>The claims checked here are Verifiable, Unique per credential and Print-friendly. When a Certificate QR code moves from the preview to a wall or a packet, those are the claims that get tested. The neighbour column points at event and ticket, where the same check is made under different conditions.</p><p>A field note for Certificate: A certificate QR code opens a verification page. It turns a printed credential. The question “How does verification work?” comes up after the first print, and the answer starts with The code opens a page that shows whether that credential. Keep event and ticket nearby when the destination changes.</p><p>Do not separate What if someone copies my certificate code? from the Unique per credential claim: for Certificate, they describe the same decision seen from two sides. They can also copy the certificate. A unique code per credential and is the practical rule. Revisit it after Publish a verification page, and again before the Print and issue step, because the destination may have moved in between.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Check</th><th>Field result</th><th>Where it applies</th></tr></thead>
+      <tbody><tr><th scope="row">Verifiable</th><td>Third parties can confirm without contacting you.</td><td>Neighbour: Event. Question: How does verification work?.</td></tr><tr><th scope="row">Unique per credential</th><td>Each code maps to one record.</td><td>Neighbour: Ticket. Question: What if someone copies my certificate code?.</td></tr><tr><th scope="row">Print-friendly</th><td>Small codes work on badges and certificates.</td><td>Neighbour: Vcard. Question: How large does a certificate code need.</td></tr><tr><th scope="row">Is a certificate QR code free?</th><td>Yes.</td><td>Verify at the event stage.</td></tr><tr><th scope="row">How does verification work?</th><td>The code opens a page that shows whether that credential is valid. The page is</td><td>Verify at the event stage.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+
 <section class="section-tight">
   <div class="container">
     <div class="section-head"><h2>Related QR code types</h2></div>
-    <div class="related-grid"><a class="related-link" href="__SITE_URL__/qr-code-generator/event/">Event</a><a class="related-link" href="__SITE_URL__/qr-code-generator/ticket/">Ticket</a><a class="related-link" href="__SITE_URL__/qr-code-generator/vcard/">Vcard</a><a class="related-link" href="__SITE_URL__/qr-code-generator/pdf/">Pdf</a></div>
+    <div class="related-grid"><a class="related-link" href="/qr-code-generator/event/">Event</a><a class="related-link" href="/qr-code-generator/ticket/">Ticket</a><a class="related-link" href="/qr-code-generator/vcard/">Vcard</a><a class="related-link" href="/qr-code-generator/pdf/">Pdf</a></div>
   </div>
 </section>
 
@@ -149,6 +186,25 @@
       <p>Design it, download it and put it in front of people. No account, no credit card.</p>
       <a class="btn btn-primary btn-lg" href="__SITE_URL__/qr-code-generator/?type=certificate">Create your Certificate QR code</a>
     </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Page summary</span>
+      <h2>What this page covers: Free Certificate QR Code Generator for Badges</h2>
+    </div>
+    <div class="tprose">
+      <p>Create a QR code that verifies a certificate or badge. Print it on a diploma, badge or award wall. The guidance here is arranged around What a Certificate QR code is and how it works, Make your Certificate QR code in three steps, What you get, Certificate QR code parameter examples, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use.</p>
+      <p>The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform.</p>
+    </div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Section</th><th>What it says here</th><th>When to use it</th></tr></thead>
+      <tbody><tr><th scope="row">What a Certificate QR code is and how it works</th><td>A certificate QR code opens a verification page. It turns a printed credential into something a third party can check, which is what makes</td><td>Read this part of Free Certificate QR Code Generator for Badges before choosing a format for qr code generator/certificate.</td></tr><tr><th scope="row">Make your Certificate QR code in three steps</th><td>Each credential needs a page that says what it is and confirms it is genuine.</td><td>Read this part of Free Certificate QR Code Generator for Badges before choosing a format for qr code generator/certificate.</td></tr><tr><th scope="row">What you get</th><td>Third parties can confirm without contacting you.</td><td>Read this part of Free Certificate QR Code Generator for Badges before choosing a format for qr code generator/certificate.</td></tr><tr><th scope="row">Certificate QR code parameter examples</th><td>In the Certificate editor, Publish a verification page sets the payload and Print and issue decides where the printed piece goes. Between them, Use</td><td>Read this part of Free Certificate QR Code Generator for Badges before choosing a format for qr code generator/certificate.</td></tr><tr><th scope="row">Certificate QR code compatibility</th><td>The claims checked here are Verifiable, Unique per credential and Print-friendly. When a Certificate QR code moves from the preview to a wall or</td><td>Read this part of Free Certificate QR Code Generator for Badges before choosing a format for qr code generator/certificate.</td></tr><tr><th scope="row">Related QR code types</th><td>Event Ticket Vcard Pdf</td><td>Read this part of Free Certificate QR Code Generator for Badges before choosing a format for qr code generator/certificate.</td></tr></tbody>
+    </table></div>
+    <p class="field-hint">Browse the full set of content types from the <a href="/qr-code-generator/">QR code generator index</a> or the <a href="/barcode-generator/">barcode generator index</a>.</p>
+    <p class="field-hint">While reading Free Certificate QR Code Generator for Badges, you may also want <a href="/legal/privacy-policy.html">Privacy policy</a> · <a href="/legal/affiliate-program-terms.html">Affiliate terms</a> · <a href="/dashboard.html">Workspace dashboard</a> · <a href="/legal/dpa.html">Data processing agreement</a>.</p>
   </div>
 </section>
 
@@ -174,7 +230,6 @@
       <span>Built for creators, marketing teams and small businesses worldwide.</span>
     </div>
   </div>
-</footer>
 
 <button type="button" class="support-bubble" data-support-toggle aria-label="Support" aria-expanded="false">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.5 8.5 0 01-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 013.5 11a8.5 8.5 0 018.5-8.5 8.4 8.4 0 018.9 8z"/></svg>
@@ -188,5 +243,6 @@
     <button class="btn btn-primary btn-block" type="submit">Send message</button>
   </form>
 </div>
+</footer>
 
 <script src="../../assets/js/app.js"></script>

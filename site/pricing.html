@@ -27,6 +27,13 @@
 <link rel="stylesheet" href="assets/css/site.css">
 <link rel="stylesheet" href="assets/css/types.css">
 <script src="assets/js/site-config.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script defer src="assets/i18n/en-US.js"></script>
+<script defer src="assets/i18n/zh-CN.js"></script>
+<script defer src="assets/i18n/es.js"></script>
+<script defer src="assets/i18n/fr.js"></script>
+<script defer src="assets/i18n/ar.js"></script>
+<script defer src="assets/i18n/hi.js"></script>
 <script src="assets/js/brand-fill.js"></script>
 <script>(function(){var t=null;try{t=localStorage.getItem("qrcode-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
 
@@ -62,7 +69,7 @@
   </div>
 </header>
 
-<aside class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
   <div class="mobile-nav-head">
     <span class="header-logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm8-2h3v3h-3v-3zm5 0h3v3h-3v-3zm-5 5h3v3h-3v-3zm5 0h3v3h-3v-3z"/></svg></span><span>__NAME__</span></span>
     <button type="button" class="icon-btn" data-mobile-nav-close aria-label="Close menu" onclick="document.getElementById('mobile-nav').classList.remove('is-open');document.querySelector('[data-nav-scrim]').classList.remove('is-open')">
@@ -83,7 +90,7 @@
     <a class="mobile-nav-link" href="/sign-up.html">Create account</a>
     <a class="btn btn-primary btn-block" href="/sign-up.html" style="margin-top:16px">Get Started Free</a>
   </div>
-</aside>
+</nav>
 
 <section class="section-tight">
   <div class="container">
@@ -184,6 +191,25 @@
   </div>
 </section>
 
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Page summary</span>
+      <h2>What this page covers: Pricing · __NAME__</h2>
+    </div>
+    <div class="tprose">
+      <p>__NAME__ pricing: 3 free QR codes and 5 AI credits to start. Paid plans run $14.99 monthly or $89.99 yearly, with unlimited scans and analytics. The guidance here is arranged around What you get without paying, Bulk generation credits, Frequently asked questions about plans, Create Your Custom QR Code with AI Art, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use.</p>
+      <p>The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform.</p>
+    </div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Section</th><th>What it says here</th><th>When to use it</th></tr></thead>
+      <tbody><tr><th scope="row">What you get without paying</th><td>A static QR code never expires — the trial applies to dynamic codes and smart links, which stop delivering after seven days unless the</td><td>Read this part of Pricing · __NAME__ before choosing a format for pricing.html.</td></tr><tr><th scope="row">Bulk generation credits</th><td>Credits are prepaid at a flat $0.01 each. One AI art QR code costs 12 credits, an image QR code 7, and a custom</td><td>Read this part of Pricing · __NAME__ before choosing a format for pricing.html.</td></tr><tr><th scope="row">Frequently asked questions about plans</th><td>No. The free allowance works with no card and no account for static codes. The seven-day trial on dynamic codes and smart links needs</td><td>Read this part of Pricing · __NAME__ before choosing a format for pricing.html.</td></tr><tr><th scope="row">Create Your Custom QR Code with AI Art</th><td>Start on the free tier — design, download and track your first branded QR code in under a minute.</td><td>Read this part of Pricing · __NAME__ before choosing a format for pricing.html.</td></tr></tbody>
+    </table></div>
+    <p class="field-hint">Browse the full set of content types from the <a href="/qr-code-generator/">QR code generator index</a> or the <a href="/barcode-generator/">barcode generator index</a>.</p>
+    <p class="field-hint">While reading Pricing · __NAME__, you may also want <a href="/templates.html">Template library</a> · <a href="/legal/license.html">Licence</a> · <a href="/features.html">Platform features</a> · <a href="/contact.html">Contact the team</a>.</p>
+  </div>
+</section>
+
 <footer class="section-footer" aria-label="Site footer">
   <hr class="divider">
   <div class="container">
@@ -206,7 +232,6 @@
       <span>Built for creators, marketing teams and small businesses worldwide.</span>
     </div>
   </div>
-</footer>
 
 <button type="button" class="support-bubble" data-support-toggle aria-label="Support" aria-expanded="false">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.5 8.5 0 01-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 013.5 11a8.5 8.5 0 018.5-8.5 8.4 8.4 0 018.9 8z"/></svg>
@@ -220,5 +245,6 @@
     <button class="btn btn-primary btn-block" type="submit">Send message</button>
   </form>
 </div>
+</footer>
 
 <script src="assets/js/app.js"></script>

@@ -265,9 +265,28 @@
     return DEFAULT;
   }
 
+  /* ------------------------------------------------------- rail switcher -- */
+  function initRailSwitch() {
+    document.addEventListener("click", function (e) {
+      var btn = e.target.closest("[data-i18n-switch]");
+      if (!btn) return;
+      var availableCodes = LOCALES.map(function (l) { return l.code; });
+      var i = availableCodes.indexOf(current);
+      var next = availableCodes[(i + 1) % availableCodes.length];
+      if (!next) return;
+      setLocale(next);
+      var l = find(next) || find(DEFAULT);
+      // 用两字符语言代码替代国旗，避免依赖 emoji 字体。
+      btn.textContent = next.split("-")[0].toUpperCase().slice(0, 2);
+      btn.setAttribute("title", l ? l.english : next);
+      btn.setAttribute("aria-label", "Language: " + next);
+    });
+  }
+
   /* ---------------------------------------------------------------- boot -- */
   function boot() {
     buildSwitcher();
+    initRailSwitch();
     setLocale(detect(), { silent: true });
   }
 

@@ -36,7 +36,7 @@ payload = {
     "contactEmail": CONTACT_EMAIL,
     "demoAccounts": DEMO_ACCOUNTS,
     "themeStorageKey": CFG.get("site", {}).get("themeStorageKey",
-                                               "qra-theme"),
+                                               "qrcode-theme"),
 }
 
 text = """/* ==========================================================================

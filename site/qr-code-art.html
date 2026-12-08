@@ -27,6 +27,13 @@
 <link rel="stylesheet" href="assets/css/site.css">
 <link rel="stylesheet" href="assets/css/types.css">
 <script src="assets/js/site-config.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script defer src="assets/i18n/en-US.js"></script>
+<script defer src="assets/i18n/zh-CN.js"></script>
+<script defer src="assets/i18n/es.js"></script>
+<script defer src="assets/i18n/fr.js"></script>
+<script defer src="assets/i18n/ar.js"></script>
+<script defer src="assets/i18n/hi.js"></script>
 <script src="assets/js/brand-fill.js"></script>
 <script>(function(){var t=null;try{t=localStorage.getItem("qrcode-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
 
@@ -63,7 +70,7 @@
   </div>
 </header>
 
-<aside class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
   <div class="mobile-nav-head">
     <span class="header-logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm8-2h3v3h-3v-3zm5 0h3v3h-3v-3zm-5 5h3v3h-3v-3zm5 0h3v3h-3v-3z"/></svg></span><span>__NAME__</span></span>
     <button type="button" class="icon-btn" data-mobile-nav-close aria-label="Close menu" onclick="document.getElementById('mobile-nav').classList.remove('is-open');document.querySelector('[data-nav-scrim]').classList.remove('is-open')">
@@ -84,7 +91,7 @@
     <a class="mobile-nav-link" href="/sign-up.html">Create account</a>
     <a class="btn btn-primary btn-block" href="/sign-up.html" style="margin-top:16px">Get Started Free</a>
   </div>
-</aside>
+</nav>
 
 <section class="hero">
   <div class="container hero-inner">
@@ -175,30 +182,50 @@
       </div>
     </div>
 
-    <div class="grid grid-3"><a class="card card-hover" href="/app-download-link.html"><span class="card-icon" style="background:#0a66c21f;color:#0a66c2">📲</span><h3>App Download Link</h3><p>One smart link that detects the device and routes iOS users to the App Store, Android users to Google Play, and everyone else to your website.</p></a><a class="card card-hover" href="/deep-link-generator.html"><span class="card-icon" style="background:#7048e81f;color:#7048e8">🔗</span><h3>Deep Link Generator</h3><p>Send app users straight into your native app while web visitors land on a fallback page. Supports custom URI schemes and universal links.</p></a><a class="card card-hover" href="/contextual-routing.html"><span class="card-icon" style="background:#f767071f;color:#f76707">🎯</span><h3>Contextual Routing</h3><p>Route by platform, location, language or campaign. The same code can open different destinations depending on who scans it and when.</p></a></div>
+    <div class="grid grid-3"><a class="card card-hover" href="/templates.html"><span class="card-icon" style="background:#7c3aed1f;color:#7c3aed">🎨</span><h3>Art templates</h3><p>Start from a tested art layout and change the prompt, palette and logo instead of composing from an empty canvas.</p></a><a class="card card-hover" href="/qr-code.html"><span class="card-icon" style="background:#2563eb1f;color:#2563eb">🔗</span><h3>Manual editor</h3><p>Switch back to the plain editor when a campaign needs a strictly monochrome code for small print.</p></a><a class="card card-hover" href="/custom-qr-code.html"><span class="card-icon" style="background:#005eff1f;color:#005eff">🎯</span><h3>Custom QR code</h3><p>Use precise hex values, module shapes and quiet-zone controls when a brand kit has hard rules.</p></a></div>
   </div>
 </section>
 
 <section class="section">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">Feature breakdown</span>
-      <h2>Everything the art mode inherits from the platform</h2>
+      <span class="eyebrow">Art mode internals</span>
+      <h2>How the generator keeps a prompt-driven design readable</h2>
+      <p>Prompt, style family and decoration intensity are the only inputs that change the artwork. The code itself is built by the same engine used in the plain editor.</p>
     </div>
-    <div class="grid grid-2"><div class="benefit"><div class="benefit-num" style="color:#10a36c">01</div><div><h3>Free to Use</h3><p>Create custom QR codes for free across all three modes: Custom QR Code, QR Code Art, and Image QR Code. No credit card required. Ideal for personal projects, small campaigns, or testing before you scale.</p></div></div><div class="benefit"><div class="benefit-num" style="color:#005eff">02</div><div><h3>+30% More Scans with Custom Designs</h3><p>Custom-branded QR codes with logos, colors, and unique designs attract more attention than standard black-and-white codes. Based on __NAME__ platform data, artistic QR codes receive up to 30% more scans on average.</p></div></div><div class="benefit"><div class="benefit-num" style="color:#6b4fd1">03</div><div><h3>Static and Dynamic QR Codes</h3><p>Static QR codes encode the destination directly into the code, ideal for printed marketing materials. Dynamic QR codes store an editable short redirect, so you can change the destination after printing and track every scan.</p></div></div><div class="benefit"><div class="benefit-num" style="color:#e1306c">04</div><div><h3>Customization for Branding</h3><p>Align your QR Codes with your brand identity by customizing logos, colors, backgrounds, and other shapes to make a lasting impression.</p></div></div><div class="benefit"><div class="benefit-num" style="color:#9318ff">05</div><div><h3>AI-Powered Capabilities</h3><p>Harness the power of AI to create advanced artistic designs, track scan performance, and analyze real-time data to optimize your marketing campaigns.</p></div></div><div class="benefit"><div class="benefit-num" style="color:#f59f00">06</div><div><h3>Examples Library</h3><p>Access a comprehensive library of QR code examples (templates) for WiFi, URL, business cards, vCard, LinkedIn, Instagram, WeChat, forms, and more ready to use instantly.</p></div></div><div class="benefit"><div class="benefit-num" style="color:#0ca678">07</div><div><h3>Advanced Security</h3><p>Ensure your QR codes are protected with encryption and secure tracking, providing peace of mind for both you and your users.</p></div></div><div class="benefit"><div class="benefit-num" style="color:#0891b2">08</div><div><h3>60 QR Code Types Supported</h3><p>From Wi-Fi, URLs, and LinkedIn to payment links and forms, __NAME__ supports 60 QR code content types to suit every need.</p></div></div></div>
+    <div class="grid grid-2"><div class="benefit"><div class="benefit-num" style="color:#7c3aed">01</div><div><h3>Prompt-first composition</h3><p>Write the subject, the mood and a palette in one sentence. The art renderer fills the decorative field from that description while the QR modules keep their own geometry, so a painterly background never changes the payload.</p></div></div><div class="benefit"><div class="benefit-num" style="color:#005eff">02</div><div><h3>Five style families</h3><p>Neon, watercolour, flat vector, photographic bokeh and wave patterns each treat edges differently. Switching families keeps the prompt and the code, which makes it quick to compare how much decoration a design can carry.</p></div></div><div class="benefit"><div class="benefit-num" style="color:#e1306c">03</div><div><h3>Intensity control</h3><p>The slider sets how much of the canvas the artwork may occupy. Below roughly forty percent the code stays conservative; above sixty percent the design looks bolder but needs a scan test before it goes to print.</p></div></div><div class="benefit"><div class="benefit-num" style="color:#0ca678">04</div><div><h3>Protected data core</h3><p>Finder patterns, timing lines and alignment modules are drawn after the background. The decorative layer is subtracted from the reserve area, so the camera still sees the structures it needs to lock on.</p></div></div><div class="benefit"><div class="benefit-num" style="color:#0891b2">05</div><div><h3>Local rendering</h3><p>Prompt, preview and download happen in the browser. Nothing about the artwork or the payload is uploaded, which matters when the code contains a private link or an internal document.</p></div></div><div class="benefit"><div class="benefit-num" style="color:#e8590c">06</div><div><h3>Vector hand-off</h3><p>Once the design is approved, export SVG or EPS for the printer and keep a PNG for screens. The same code value is preserved across formats, so a poster and a social thumbnail resolve to the same destination.</p></div></div></div>
   </div>
 </section>
 
 <section class="section">
   <div class="container">
     <div class="cta-band">
-      <h2>Create Your Custom QR Code with AI Art</h2>
-      <p>Describe your design, download the artwork, and put it on packaging, posters or product pages in minutes.</p>
+      <h2>Turn a description into a scannable poster</h2>
+      <p>Write one prompt, test the result with a phone camera, then export the vector file for print.</p>
       <div class="hero-cta" style="justify-content:center">
         <a class="btn btn-primary btn-lg" href="/sign-up.html">Create a QR Code Free</a>
         <a class="btn btn-outline btn-lg" href="/pricing.html">See Pricing</a>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Page summary</span>
+      <h2>What this page covers: AI QR Code Art Generator · __NAME__</h2>
+    </div>
+    <div class="tprose">
+      <p>Generate artistic QR codes from a text prompt. AI-powered designs that stay machine-readable, plus image QR mode for photos and logos. The guidance here is arranged around Write a prompt, get a scannable artwork, How the generator keeps a prompt-driven design readable, Turn a description into a scannable poster, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use.</p>
+      <p>The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform.</p>
+    </div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Section</th><th>What it says here</th><th>When to use it</th></tr></thead>
+      <tbody><tr><th scope="row">Write a prompt, get a scannable artwork</th><td>Pick a content type, write your prompt, and the art mode builds a decorative background around a guaranteed-readable QR core. You can still adjust</td><td>Read this part of AI QR Code Art Generator · QR before choosing a format for qr code art.html.</td></tr><tr><th scope="row">How the generator keeps a prompt-driven design readable</th><td>Prompt, style family and decoration intensity are the only inputs that change the artwork. The code itself is built by the same engine used</td><td>Read this part of AI QR Code Art Generator · QR before choosing a format for qr code art.html.</td></tr><tr><th scope="row">Turn a description into a scannable poster</th><td>Write one prompt, test the result with a phone camera, then export the vector file for print.</td><td>Read this part of AI QR Code Art Generator · QR before choosing a format for qr code art.html.</td></tr></tbody>
+    </table></div>
+    <p class="field-hint">Browse the full set of content types from the <a href="/qr-code-generator/">QR code generator index</a> or the <a href="/barcode-generator/">barcode generator index</a>.</p>
+    <p class="field-hint">While reading AI QR Code Art Generator · QR Code, you may also want <a href="/legal/privacy-policy.html">Privacy policy</a> · <a href="/legal/affiliate-program-terms.html">Affiliate terms</a> · <a href="/dashboard.html">Workspace dashboard</a> · <a href="/legal/dpa.html">Data processing agreement</a>.</p>
   </div>
 </section>
 
@@ -224,7 +251,6 @@
       <span>Built for creators, marketing teams and small businesses worldwide.</span>
     </div>
   </div>
-</footer>
 
 <button type="button" class="support-bubble" data-support-toggle aria-label="Support" aria-expanded="false">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.5 8.5 0 01-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 013.5 11a8.5 8.5 0 018.5-8.5 8.4 8.4 0 018.9 8z"/></svg>
@@ -238,5 +264,6 @@
     <button class="btn btn-primary btn-block" type="submit">Send message</button>
   </form>
 </div>
+</footer>
 
 <script src="assets/js/app.js"></script>

@@ -27,6 +27,13 @@
 <link rel="stylesheet" href="../../assets/css/site.css">
 <link rel="stylesheet" href="../../assets/css/types.css">
 <script src="../../assets/js/site-config.js"></script>
+<script src="../../assets/js/i18n.js"></script>
+<script defer src="../../assets/i18n/en-US.js"></script>
+<script defer src="../../assets/i18n/zh-CN.js"></script>
+<script defer src="../../assets/i18n/es.js"></script>
+<script defer src="../../assets/i18n/fr.js"></script>
+<script defer src="../../assets/i18n/ar.js"></script>
+<script defer src="../../assets/i18n/hi.js"></script>
 <script src="../../assets/js/brand-fill.js"></script>
 <script>(function(){var t=null;try{t=localStorage.getItem("qrcode-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Free Email QR Code Generator for Direct Contact","description":"Create an email QR code that opens a new message with the recipient address and subject filled in. Print it on business cards and flyers.","url":"__SITE_URL__/qr-code-generator/email/","inLanguage":"en-US"}</script>
@@ -64,7 +71,7 @@
   </div>
 </header>
 
-<aside class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
   <div class="mobile-nav-head">
     <span class="header-logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm8-2h3v3h-3v-3zm5 0h3v3h-3v-3zm-5 5h3v3h-3v-3zm5 0h3v3h-3v-3z"/></svg></span><span>__NAME__</span></span>
     <button type="button" class="icon-btn" data-mobile-nav-close aria-label="Close menu" onclick="document.getElementById('mobile-nav').classList.remove('is-open');document.querySelector('[data-nav-scrim]').classList.remove('is-open')">
@@ -85,7 +92,7 @@
     <a class="mobile-nav-link" href="/sign-up.html">Create account</a>
     <a class="btn btn-primary btn-block" href="/sign-up.html" style="margin-top:16px">Get Started Free</a>
   </div>
-</aside>
+</nav>
 
 <section class="section-tight">
   <div class="container">
@@ -128,10 +135,40 @@
   </div>
 </section>
 
+
+<section class="section-tight">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Worked example</span>
+      <h2>Email QR code parameter examples</h2>
+    </div>
+    <div class="tprose"><p>Start a Email QR code with Enter the address and subject, then move to Add the body text and finish with Print and check. That is the order of the controls, and the table uses the same order. The value in the middle column is taken from the instruction for that field, not from a different type.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Parameter</th><th>Example value</th><th>Field check</th></tr></thead>
+      <tbody><tr><th scope="row">Enter the address and subject</th><td>A short, specific subject line pre-opens the message with intent already set.</td><td>Field check: Is an email QR code free?.</td></tr><tr><th scope="row">Add the body text</th><td>Optional. A one-line body saves the reader typing the same words on every card.</td><td>Field check: Do I need to include a subject line?.</td></tr><tr><th scope="row">Print and check</th><td>Scan and send a test to yourself to confirm the address is right.</td><td>Field check: Can I pre-write the email body?.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Deployment check</span>
+      <h2>Email QR code compatibility</h2>
+    </div>
+    <div class="tprose"><p>Before printing, compare Address, subject and body prefilled with Ideal for print and then with Repointable. A Email QR code that passes all three in the preview can still fail at the vcard stage, so the table names that stage alongside each field result.</p><p>A field note for Email: An email QR code opens the mail composer with the address, subject and. The question “Do I need to include a subject line?” comes up after the first print, and the answer starts with It helps. A subject like "Menu request" or "Bulk order. Keep vcard and sms nearby when the destination changes.</p><p>A second field note concerns Can I pre-write the email body?. For Email, Any text can be included, which is useful for a standard enquiry is the answer that matters most once the code leaves the screen. It sits with Repointable in the table and with Add the body text in the steps; sms is the closest format if that answer changes.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Check</th><th>Field result</th><th>Where it applies</th></tr></thead>
+      <tbody><tr><th scope="row">Address, subject and body prefilled</th><td>The mail opens ready to send.</td><td>Neighbour: Vcard. Question: Do I need to include a subject.</td></tr><tr><th scope="row">Ideal for print</th><td>Cuts the typing that stops business cards working.</td><td>Neighbour: Sms. Question: Can I pre-write the email body?.</td></tr><tr><th scope="row">Repointable</th><td>Change the address later on a dynamic code.</td><td>Neighbour: Pdf. Question: Why does my email code not scan?.</td></tr><tr><th scope="row">Is an email QR code free?</th><td>Yes.</td><td>Verify at the vcard stage.</td></tr><tr><th scope="row">Do I need to include a subject line?</th><td>It helps. A subject like &quot;Menu request&quot; or &quot;Bulk order enquiry&quot; tells the recipient why</td><td>Verify at the vcard stage.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+
 <section class="section-tight">
   <div class="container">
     <div class="section-head"><h2>Related QR code types</h2></div>
-    <div class="related-grid"><a class="related-link" href="__SITE_URL__/qr-code-generator/vcard/">Vcard</a><a class="related-link" href="__SITE_URL__/qr-code-generator/sms/">Sms</a><a class="related-link" href="__SITE_URL__/qr-code-generator/pdf/">Pdf</a><a class="related-link" href="__SITE_URL__/qr-code-generator/link/">Link</a></div>
+    <div class="related-grid"><a class="related-link" href="/qr-code-generator/vcard/">Vcard</a><a class="related-link" href="/qr-code-generator/sms/">Sms</a><a class="related-link" href="/qr-code-generator/pdf/">Pdf</a><a class="related-link" href="/qr-code-generator/link/">Link</a></div>
   </div>
 </section>
 
@@ -149,6 +186,25 @@
       <p>Design it, download it and put it in front of people. No account, no credit card.</p>
       <a class="btn btn-primary btn-lg" href="__SITE_URL__/qr-code-generator/?type=email">Create your Email QR code</a>
     </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Page summary</span>
+      <h2>What this page covers: Free Email QR Code Generator for Direct Contact</h2>
+    </div>
+    <div class="tprose">
+      <p>Create an email QR code that opens a new message with the recipient address and subject filled in. Print it on business cards and flyers. The guidance here is arranged around What a Email QR code is and how it works, Make your Email QR code in three steps, What you get, Email QR code parameter examples, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use.</p>
+      <p>The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform.</p>
+    </div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Section</th><th>What it says here</th><th>When to use it</th></tr></thead>
+      <tbody><tr><th scope="row">What a Email QR code is and how it works</th><td>An email QR code opens the mail composer with the address, subject and body prepared. A visitor sends without typing an address, which removes</td><td>Read this part of Free Email QR Code Generator for Direct before choosing a format for qr code generator/email.</td></tr><tr><th scope="row">Make your Email QR code in three steps</th><td>A short, specific subject line pre-opens the message with intent already set.</td><td>Read this part of Free Email QR Code Generator for Direct before choosing a format for qr code generator/email.</td></tr><tr><th scope="row">What you get</th><td>The mail opens ready to send.</td><td>Read this part of Free Email QR Code Generator for Direct before choosing a format for qr code generator/email.</td></tr><tr><th scope="row">Email QR code parameter examples</th><td>Start a Email QR code with Enter the address and subject, then move to Add the body text and finish with Print and check.</td><td>Read this part of Free Email QR Code Generator for Direct before choosing a format for qr code generator/email.</td></tr><tr><th scope="row">Email QR code compatibility</th><td>Before printing, compare Address, subject and body prefilled with Ideal for print and then with Repointable. A Email QR code that passes all three</td><td>Read this part of Free Email QR Code Generator for Direct before choosing a format for qr code generator/email.</td></tr><tr><th scope="row">Related QR code types</th><td>Vcard Sms Pdf Link</td><td>Read this part of Free Email QR Code Generator for Direct before choosing a format for qr code generator/email.</td></tr></tbody>
+    </table></div>
+    <p class="field-hint">Browse the full set of content types from the <a href="/qr-code-generator/">QR code generator index</a> or the <a href="/barcode-generator/">barcode generator index</a>.</p>
+    <p class="field-hint">While reading Free Email QR Code Generator for Direct Contact, you may also want <a href="/features.html">Platform features</a> · <a href="/contact.html">Contact the team</a> · <a href="/legal/report-abuse.html">Report abuse</a> · <a href="/affiliate-program.html">Affiliate program</a>.</p>
   </div>
 </section>
 
@@ -174,7 +230,6 @@
       <span>Built for creators, marketing teams and small businesses worldwide.</span>
     </div>
   </div>
-</footer>
 
 <button type="button" class="support-bubble" data-support-toggle aria-label="Support" aria-expanded="false">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.5 8.5 0 01-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 013.5 11a8.5 8.5 0 018.5-8.5 8.4 8.4 0 018.9 8z"/></svg>
@@ -188,5 +243,6 @@
     <button class="btn btn-primary btn-block" type="submit">Send message</button>
   </form>
 </div>
+</footer>
 
 <script src="../../assets/js/app.js"></script>

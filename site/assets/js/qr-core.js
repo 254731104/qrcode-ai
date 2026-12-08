@@ -896,8 +896,17 @@
     var dim = size + margin * 2;
 
     function cellPath(r, c) {
-      if (dotShape === "square") return "M" + (c + margin) + " " + (r + margin) + "h1v1h-1z";
-      return null;
+      var x = c + margin, y = r + margin;
+      if (dotShape === "square") return "M" + x + " " + y + "h1v1h-1z";
+      // 圆点/圆角必须输出模块路径，否则 SVG 只剩三个定位眼，扫码必然失败。
+      // 未知形状一律回退方形，保证导出可用。
+      var rad = dotShape === "dots" ? 0.5 : 0.28;
+      var d = 1 - 2 * rad;
+      return "M" + (x + rad) + " " + y + "h" + d +
+        "a" + rad + " " + rad + " 0 0 1 " + rad + " " + rad +
+        "v" + d + "a" + rad + " " + rad + " 0 0 1 " + (-rad) + " " + rad +
+        "h" + (-d) + "a" + rad + " " + rad + " 0 0 1 " + (-rad) + " " + (-rad) +
+        "v" + (-d) + "a" + rad + " " + rad + " 0 0 1 " + rad + " " + (-rad) + "z";
     }
 
     for (var r = 0; r < size; r++) {

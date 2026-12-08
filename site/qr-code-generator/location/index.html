@@ -27,6 +27,13 @@
 <link rel="stylesheet" href="../../assets/css/site.css">
 <link rel="stylesheet" href="../../assets/css/types.css">
 <script src="../../assets/js/site-config.js"></script>
+<script src="../../assets/js/i18n.js"></script>
+<script defer src="../../assets/i18n/en-US.js"></script>
+<script defer src="../../assets/i18n/zh-CN.js"></script>
+<script defer src="../../assets/i18n/es.js"></script>
+<script defer src="../../assets/i18n/fr.js"></script>
+<script defer src="../../assets/i18n/ar.js"></script>
+<script defer src="../../assets/i18n/hi.js"></script>
 <script src="../../assets/js/brand-fill.js"></script>
 <script>(function(){var t=null;try{t=localStorage.getItem("qrcode-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Free Location QR Code Generator for Addresses and Venues","description":"Create a QR code that opens a map location. Print it on flyers, packaging and directional signage.","url":"__SITE_URL__/qr-code-generator/location/","inLanguage":"en-US"}</script>
@@ -64,7 +71,7 @@
   </div>
 </header>
 
-<aside class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
   <div class="mobile-nav-head">
     <span class="header-logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm8-2h3v3h-3v-3zm5 0h3v3h-3v-3zm-5 5h3v3h-3v-3zm5 0h3v3h-3v-3z"/></svg></span><span>__NAME__</span></span>
     <button type="button" class="icon-btn" data-mobile-nav-close aria-label="Close menu" onclick="document.getElementById('mobile-nav').classList.remove('is-open');document.querySelector('[data-nav-scrim]').classList.remove('is-open')">
@@ -85,7 +92,7 @@
     <a class="mobile-nav-link" href="/sign-up.html">Create account</a>
     <a class="btn btn-primary btn-block" href="/sign-up.html" style="margin-top:16px">Get Started Free</a>
   </div>
-</aside>
+</nav>
 
 <section class="section-tight">
   <div class="container">
@@ -128,10 +135,40 @@
   </div>
 </section>
 
+
+<section class="section-tight">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Worked example</span>
+      <h2>Location QR code parameter examples</h2>
+    </div>
+    <div class="tprose"><p>The Location example is anchored in Venue entrances where the postcode covers a large area, delivery boxes. Its three parameters are Choose map coordinates or an address, Keep the code quiet and Test the landing pin; each one is visible in the editor before export. Reading the rows in that sequence makes it obvious which change would require a new print.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Parameter</th><th>Example value</th><th>Field check</th></tr></thead>
+      <tbody><tr><th scope="row">Choose map coordinates or an address</th><td>Coordinates are exact. A typed address is easier to enter but can land on the wrong</td><td>Field check: Is a location QR code free?.</td></tr><tr><th scope="row">Keep the code quiet</th><td>Direction codes are often small and low-contrast surfaces need extra care. Leave a plain light margin.</td><td>Field check: Coordinates or address — which is better?.</td></tr><tr><th scope="row">Test the landing pin</th><td>Scan it standing where the code is printed and confirm the pin is where you expect.</td><td>Field check: Does it work on iPhone?.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Deployment check</span>
+      <h2>Location QR code compatibility</h2>
+    </div>
+    <div class="tprose"><p>Compatibility for Location is not abstract: it means Precise landing still holds after the code is placed, Any maps app survives the chosen material, and Useful on vehicles matches the destination on the other end. The wifi comparison is the quickest way to spot a wrong choice.</p><p>A field note for Location: A location QR code carries either a map address or GPS coordinates. Scanning. The question “Coordinates or address — which is better?” comes up after the first print, and the answer starts with Coordinates. A typed street name can point at the wrong. Keep google maps and wifi nearby when the destination changes.</p><p>The next check for Location is “Does it work on iPhone?”. Its answer begins Apple Maps opens the same coordinate format., which is why the Precise landing row above is placed before the Test the landing pin step. A google maps code can be judged on the same point, but the answer for Location has to hold on the material you actually print.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Check</th><th>Field result</th><th>Where it applies</th></tr></thead>
+      <tbody><tr><th scope="row">Precise landing</th><td>Coordinates avoid street-name ambiguity.</td><td>Neighbour: Google Maps. Question: Coordinates or address — which is better?.</td></tr><tr><th scope="row">Any maps app</th><td>Opens in Google Maps, Apple Maps and most others.</td><td>Neighbour: Wifi. Question: Does it work on iPhone?.</td></tr><tr><th scope="row">Useful on vehicles</th><td>Faster for drivers than reading an address.</td><td>Neighbour: Link. Question: Why does my location code fail to.</td></tr><tr><th scope="row">Is a location QR code free?</th><td>Yes.</td><td>Verify at the google maps stage.</td></tr><tr><th scope="row">Coordinates or address — which is better?</th><td>Coordinates. A typed street name can point at the wrong building on a long road;</td><td>Verify at the google maps stage.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+
 <section class="section-tight">
   <div class="container">
     <div class="section-head"><h2>Related QR code types</h2></div>
-    <div class="related-grid"><a class="related-link" href="__SITE_URL__/qr-code-generator/google-maps/">Google Maps</a><a class="related-link" href="__SITE_URL__/qr-code-generator/wifi/">Wifi</a><a class="related-link" href="__SITE_URL__/qr-code-generator/link/">Link</a><a class="related-link" href="__SITE_URL__/qr-code-generator/menu/">Menu</a></div>
+    <div class="related-grid"><a class="related-link" href="/qr-code-generator/google-maps/">Google Maps</a><a class="related-link" href="/qr-code-generator/wifi/">Wifi</a><a class="related-link" href="/qr-code-generator/link/">Link</a><a class="related-link" href="/qr-code-generator/menu/">Menu</a></div>
   </div>
 </section>
 
@@ -149,6 +186,25 @@
       <p>Design it, download it and put it in front of people. No account, no credit card.</p>
       <a class="btn btn-primary btn-lg" href="__SITE_URL__/qr-code-generator/?type=location">Create your Location QR code</a>
     </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Page summary</span>
+      <h2>What this page covers: Free Location QR Code Generator for Addresses and Venues</h2>
+    </div>
+    <div class="tprose">
+      <p>Create a QR code that opens a map location. Print it on flyers, packaging and directional signage. The guidance here is arranged around What a Location QR code is and how it works, Make your Location QR code in three steps, What you get, Location QR code parameter examples, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use.</p>
+      <p>The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform.</p>
+    </div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Section</th><th>What it says here</th><th>When to use it</th></tr></thead>
+      <tbody><tr><th scope="row">What a Location QR code is and how it works</th><td>A location QR code carries either a map address or GPS coordinates. Scanning drops a pin on the phone's map app with directions started.</td><td>Read this part of Free Location QR Code Generator for Addresses before choosing a format for qr code generator/location.</td></tr><tr><th scope="row">Make your Location QR code in three steps</th><td>Coordinates are exact. A typed address is easier to enter but can land on the wrong building.</td><td>Read this part of Free Location QR Code Generator for Addresses before choosing a format for qr code generator/location.</td></tr><tr><th scope="row">What you get</th><td>Coordinates avoid street-name ambiguity.</td><td>Read this part of Free Location QR Code Generator for Addresses before choosing a format for qr code generator/location.</td></tr><tr><th scope="row">Location QR code parameter examples</th><td>The Location example is anchored in Venue entrances where the postcode covers a large area, delivery boxes. Its three parameters are Choose map coordinates</td><td>Read this part of Free Location QR Code Generator for Addresses before choosing a format for qr code generator/location.</td></tr><tr><th scope="row">Location QR code compatibility</th><td>Compatibility for Location is not abstract: it means Precise landing still holds after the code is placed, Any maps app survives the chosen material,</td><td>Read this part of Free Location QR Code Generator for Addresses before choosing a format for qr code generator/location.</td></tr><tr><th scope="row">Related QR code types</th><td>Google Maps Wifi Link Menu</td><td>Read this part of Free Location QR Code Generator for Addresses before choosing a format for qr code generator/location.</td></tr></tbody>
+    </table></div>
+    <p class="field-hint">Browse the full set of content types from the <a href="/qr-code-generator/">QR code generator index</a> or the <a href="/barcode-generator/">barcode generator index</a>.</p>
+    <p class="field-hint">While reading Free Location QR Code Generator for Addresses and, you may also want <a href="/legal/report-abuse.html">Report abuse</a> · <a href="/affiliate-program.html">Affiliate program</a> · <a href="/legal/terms-of-service.html">Terms of service</a> · <a href="/sign-in.html">Sign in to your workspace</a>.</p>
   </div>
 </section>
 
@@ -174,7 +230,6 @@
       <span>Built for creators, marketing teams and small businesses worldwide.</span>
     </div>
   </div>
-</footer>
 
 <button type="button" class="support-bubble" data-support-toggle aria-label="Support" aria-expanded="false">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.5 8.5 0 01-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 013.5 11a8.5 8.5 0 018.5-8.5 8.4 8.4 0 018.9 8z"/></svg>
@@ -188,5 +243,6 @@
     <button class="btn btn-primary btn-block" type="submit">Send message</button>
   </form>
 </div>
+</footer>
 
 <script src="../../assets/js/app.js"></script>

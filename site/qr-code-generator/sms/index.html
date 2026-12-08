@@ -27,6 +27,13 @@
 <link rel="stylesheet" href="../../assets/css/site.css">
 <link rel="stylesheet" href="../../assets/css/types.css">
 <script src="../../assets/js/site-config.js"></script>
+<script src="../../assets/js/i18n.js"></script>
+<script defer src="../../assets/i18n/en-US.js"></script>
+<script defer src="../../assets/i18n/zh-CN.js"></script>
+<script defer src="../../assets/i18n/es.js"></script>
+<script defer src="../../assets/i18n/fr.js"></script>
+<script defer src="../../assets/i18n/ar.js"></script>
+<script defer src="../../assets/i18n/hi.js"></script>
 <script src="../../assets/js/brand-fill.js"></script>
 <script>(function(){var t=null;try{t=localStorage.getItem("qrcode-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Free SMS QR Code Generator for Pre-Filled Messages","description":"Create an SMS QR code that opens a text message with the number and body filled in. Ideal for opt-ins, offers and no-wifi signage.","url":"__SITE_URL__/qr-code-generator/sms/","inLanguage":"en-US"}</script>
@@ -64,7 +71,7 @@
   </div>
 </header>
 
-<aside class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
   <div class="mobile-nav-head">
     <span class="header-logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm8-2h3v3h-3v-3zm5 0h3v3h-3v-3zm-5 5h3v3h-3v-3zm5 0h3v3h-3v-3z"/></svg></span><span>__NAME__</span></span>
     <button type="button" class="icon-btn" data-mobile-nav-close aria-label="Close menu" onclick="document.getElementById('mobile-nav').classList.remove('is-open');document.querySelector('[data-nav-scrim]').classList.remove('is-open')">
@@ -85,7 +92,7 @@
     <a class="mobile-nav-link" href="/sign-up.html">Create account</a>
     <a class="btn btn-primary btn-block" href="/sign-up.html" style="margin-top:16px">Get Started Free</a>
   </div>
-</aside>
+</nav>
 
 <section class="section-tight">
   <div class="container">
@@ -128,10 +135,40 @@
   </div>
 </section>
 
+
+<section class="section-tight">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Worked example</span>
+      <h2>SMS QR code parameter examples</h2>
+    </div>
+    <div class="tprose"><p>In the SMS editor, Enter the number sets the payload and Print and test decides where the printed piece goes. Between them, Write the message controls the look. The rows keep the editor's own field names so you can follow the same order on the next code you make.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Parameter</th><th>Example value</th><th>Field check</th></tr></thead>
+      <tbody><tr><th scope="row">Enter the number</th><td>Use the international format with no plus sign or spaces.</td><td>Field check: Is an SMS QR code free?.</td></tr><tr><th scope="row">Write the message</th><td>Keep it under about 160 characters so it fits one SMS segment.</td><td>Field check: Does the message get sent automatically?.</td></tr><tr><th scope="row">Print and test</th><td>Scan and send once to check the number and the wording, then put the piece out.</td><td>Field check: What number format should I use?.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Deployment check</span>
+      <h2>SMS QR code compatibility</h2>
+    </div>
+    <div class="tprose"><p>The claims checked here are Number and body prefilled, Works without an app and Repointable. When a SMS QR code moves from the preview to a wall or a packet, those are the claims that get tested. The neighbour column points at whatsapp and email, where the same check is made under different conditions.</p><p>A field note for SMS: An SMS QR code opens the phone's messaging app with the recipient's number. The question “Does the message get sent automatically?” comes up after the first print, and the answer starts with The scan opens a pre-filled message and the visitor still. Keep whatsapp and email nearby when the destination changes.</p><p>Do not separate What number format should I use? from the Works without an app claim: for SMS, they describe the same decision seen from two sides. Country code first, then the number, with no plus sign and no is the practical rule. Revisit it after Enter the number, and again before the Print and test step, because the destination may have moved in between.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Check</th><th>Field result</th><th>Where it applies</th></tr></thead>
+      <tbody><tr><th scope="row">Number and body prefilled</th><td>The visitor only has to press send.</td><td>Neighbour: Whatsapp. Question: Does the message get sent automatically?.</td></tr><tr><th scope="row">Works without an app</th><td>Opens the system messaging app.</td><td>Neighbour: Email. Question: What number format should I use?.</td></tr><tr><th scope="row">Repointable</th><td>Change the number or wording later.</td><td>Neighbour: Phone. Question: Why does my SMS code scan slowly?.</td></tr><tr><th scope="row">Is an SMS QR code free?</th><td>And no account is required.</td><td>Verify at the whatsapp stage.</td></tr><tr><th scope="row">Does the message get sent automatically?</th><td>The scan opens a pre-filled message and the visitor still taps send — that is</td><td>Verify at the whatsapp stage.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+
 <section class="section-tight">
   <div class="container">
     <div class="section-head"><h2>Related QR code types</h2></div>
-    <div class="related-grid"><a class="related-link" href="__SITE_URL__/qr-code-generator/whatsapp/">Whatsapp</a><a class="related-link" href="__SITE_URL__/qr-code-generator/email/">Email</a><a class="related-link" href="__SITE_URL__/qr-code-generator/phone/">Phone</a><a class="related-link" href="__SITE_URL__/qr-code-generator/link/">Link</a></div>
+    <div class="related-grid"><a class="related-link" href="/qr-code-generator/whatsapp/">Whatsapp</a><a class="related-link" href="/qr-code-generator/email/">Email</a><a class="related-link" href="/qr-code-generator/phone/">Phone</a><a class="related-link" href="/qr-code-generator/link/">Link</a></div>
   </div>
 </section>
 
@@ -149,6 +186,25 @@
       <p>Design it, download it and put it in front of people. No account, no credit card.</p>
       <a class="btn btn-primary btn-lg" href="__SITE_URL__/qr-code-generator/?type=sms">Create your SMS QR code</a>
     </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Page summary</span>
+      <h2>What this page covers: Free SMS QR Code Generator for Pre-Filled Messages</h2>
+    </div>
+    <div class="tprose">
+      <p>Create an SMS QR code that opens a text message with the number and body filled in. Ideal for opt-ins, offers and no-wifi signage. The guidance here is arranged around What a SMS QR code is and how it works, Make your SMS QR code in three steps, What you get, SMS QR code parameter examples, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use.</p>
+      <p>The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform.</p>
+    </div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Section</th><th>What it says here</th><th>When to use it</th></tr></thead>
+      <tbody><tr><th scope="row">What a SMS QR code is and how it works</th><td>An SMS QR code opens the phone's messaging app with the recipient's number and a prefilled body already in place. The visitor taps send;</td><td>Read this part of Free SMS QR Code Generator for Pre-Filled before choosing a format for qr code generator/sms.</td></tr><tr><th scope="row">Make your SMS QR code in three steps</th><td>Use the international format with no plus sign or spaces.</td><td>Read this part of Free SMS QR Code Generator for Pre-Filled before choosing a format for qr code generator/sms.</td></tr><tr><th scope="row">What you get</th><td>The visitor only has to press send.</td><td>Read this part of Free SMS QR Code Generator for Pre-Filled before choosing a format for qr code generator/sms.</td></tr><tr><th scope="row">SMS QR code parameter examples</th><td>In the SMS editor, Enter the number sets the payload and Print and test decides where the printed piece goes. Between them, Write the</td><td>Read this part of Free SMS QR Code Generator for Pre-Filled before choosing a format for qr code generator/sms.</td></tr><tr><th scope="row">SMS QR code compatibility</th><td>The claims checked here are Number and body prefilled, Works without an app and Repointable. When a SMS QR code moves from the preview</td><td>Read this part of Free SMS QR Code Generator for Pre-Filled before choosing a format for qr code generator/sms.</td></tr><tr><th scope="row">Related QR code types</th><td>Whatsapp Email Phone Link</td><td>Read this part of Free SMS QR Code Generator for Pre-Filled before choosing a format for qr code generator/sms.</td></tr></tbody>
+    </table></div>
+    <p class="field-hint">Browse the full set of content types from the <a href="/qr-code-generator/">QR code generator index</a> or the <a href="/barcode-generator/">barcode generator index</a>.</p>
+    <p class="field-hint">While reading Free SMS QR Code Generator for Pre-Filled Messages, you may also want <a href="/legal/terms-of-service.html">Terms of service</a> · <a href="/sign-in.html">Sign in to your workspace</a> · <a href="/faq.html">Help centre</a> · <a href="/legal/subprocessors.html">Subprocessors</a>.</p>
   </div>
 </section>
 
@@ -174,7 +230,6 @@
       <span>Built for creators, marketing teams and small businesses worldwide.</span>
     </div>
   </div>
-</footer>
 
 <button type="button" class="support-bubble" data-support-toggle aria-label="Support" aria-expanded="false">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.5 8.5 0 01-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 013.5 11a8.5 8.5 0 018.5-8.5 8.4 8.4 0 018.9 8z"/></svg>
@@ -188,5 +243,6 @@
     <button class="btn btn-primary btn-block" type="submit">Send message</button>
   </form>
 </div>
+</footer>
 
 <script src="../../assets/js/app.js"></script>

@@ -396,6 +396,21 @@ page("custom-qr-code.html",
      "/custom-qr-code.html", custom_body, "/qr-code.html", ORG_LD + faq_ld(CUSTOM_FAQ))
 
 # ============================================================ 4. QR CODE ART
+# Art-only data: the art page must not reuse the platform-wide feature grid.
+ART_BENEFITS = [
+    ("Prompt-first composition", "Write the subject, the mood and a palette in one sentence. The art renderer fills the decorative field from that description while the QR modules keep their own geometry, so a painterly background never changes the payload.", "#7c3aed"),
+    ("Five style families", "Neon, watercolour, flat vector, photographic bokeh and wave patterns each treat edges differently. Switching families keeps the prompt and the code, which makes it quick to compare how much decoration a design can carry.", "#005eff"),
+    ("Intensity control", "The slider sets how much of the canvas the artwork may occupy. Below roughly forty percent the code stays conservative; above sixty percent the design looks bolder but needs a scan test before it goes to print.", "#e1306c"),
+    ("Protected data core", "Finder patterns, timing lines and alignment modules are drawn after the background. The decorative layer is subtracted from the reserve area, so the camera still sees the structures it needs to lock on.", "#0ca678"),
+    ("Local rendering", "Prompt, preview and download happen in the browser. Nothing about the artwork or the payload is uploaded, which matters when the code contains a private link or an internal document.", "#0891b2"),
+    ("Vector hand-off", "Once the design is approved, export SVG or EPS for the printer and keep a PNG for screens. The same code value is preserved across formats, so a poster and a social thumbnail resolve to the same destination.", "#e8590c"),
+]
+ART_TOOLS = [
+    ("Art templates", "/templates.html", "🎨", "#7c3aed", "Start from a tested art layout and change the prompt, palette and logo instead of composing from an empty canvas."),
+    ("Manual editor", "/qr-code.html", "🔗", "#2563eb", "Switch back to the plain editor when a campaign needs a strictly monochrome code for small print."),
+    ("Custom QR code", "/custom-qr-code.html", "🎯", "#005eff", "Use precise hex values, module shapes and quiet-zone controls when a brand kit has hard rules."),
+]
+
 art_body = f"""
 <section class="hero">
   <div class="container hero-inner">
@@ -481,21 +496,22 @@ art_body = f"""
       </div>
     </div>
 
-    {tool_cards(TOOL_GRID[:3])}
+    {tool_cards(ART_TOOLS)}
   </div>
 </section>
 
 <section class="section">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">Feature breakdown</span>
-      <h2>Everything the art mode inherits from the platform</h2>
+      <span class="eyebrow">Art mode internals</span>
+      <h2>How the generator keeps a prompt-driven design readable</h2>
+      <p>Prompt, style family and decoration intensity are the only inputs that change the artwork. The code itself is built by the same engine used in the plain editor.</p>
     </div>
-    {benefit_grid(FEATURES)}
+    {benefit_grid(ART_BENEFITS)}
   </div>
 </section>
 
-{cta_band("Create Your Custom QR Code with AI Art", "Describe your design, download the artwork, and put it on packaging, posters or product pages in minutes.")}
+{cta_band("Turn a description into a scannable poster", "Write one prompt, test the result with a phone camera, then export the vector file for print.")}
 """
 
 page("qr-code-art.html",
@@ -576,6 +592,45 @@ page("templates.html",
      "/templates.html", templates_body, "/templates.html", ORG_LD)
 
 # ============================================================ 6. FEATURES
+# Page-specific capability data. These lists exist only on /features so the
+# body is not a copy of the home page's feature grid, tool grid and FAQ.
+FEATURE_DETAIL = [
+    ("Generation without an account", "A static code is drawn in the browser from the payload you type, so the first export costs nothing and leaves no account behind. The generator keeps the content type, error level and style in the URL state while you work, which makes it easy to reproduce a test code later.", "#10a36c"),
+    ("Art mode as a first-class editor", "The art tab paints a decorative field around a protected data core. A prompt describes the subject and palette, while the intensity control decides how much of the canvas the artwork may occupy. The QR modules themselves are never replaced by decoration.", "#9318ff"),
+    ("Static and dynamic routes", "A static symbol stores the destination inside the pattern and cannot be changed after printing. A dynamic symbol stores a short redirect, which lets you change the target, pause a campaign or split traffic between two destinations after the physical piece has shipped.", "#6b4fd1"),
+    ("Brand controls that survive export", "Foreground, background, module shape, finder shape and quiet zone are applied before any file is written. SVG and EPS keep those choices as vectors, and PNG is rendered at 512 or 1024 pixels so a printer can scale without interpolation blur.", "#e1306c"),
+    ("Scan reporting in aggregate", "Dynamic codes report device class, country, hour and campaign parameters. Reports are aggregated rather than tied to a person, and the bot filter removes automated previews so a posted link does not inflate a campaign by itself.", "#0ca678"),
+    ("Sixty content types", "The type picker covers links, WiFi, vCard and MeCard, email, SMS, phone, location, events, documents, payments and the major social platforms. Each type validates its own fields, so a payment address is not accepted where a phone number belongs.", "#0891b2"),
+    ("Automation and bulk work", "The API applies templates and style presets to many codes in one job, with credits deducted per generated asset. Teams use it to produce shelf labels or event badges from a spreadsheet without opening the editor for every row.", "#f59f00"),
+    ("Deliberate security defaults", "Destinations are checked before a dynamic route is published, and scan analytics carry no personal identifiers. A printed code can still be faked by anyone who sticks a new symbol over it, so the platform treats the physical placement as part of the security story.", "#0ca678"),
+]
+FEATURE_TOOLS = [
+    ("Routing rules", "/contextual-routing.html", "🎯", "#f76707", "One code can open different destinations by device, language or campaign. The rule lives on the short link, not in the printed pattern."),
+    ("App download link", "/app-download-link.html", "📲", "#0a66c2", "A single printed address sends iOS visitors to the App Store, Android visitors to Play and everyone else to a web page."),
+    ("Custom domain", "/custom-domain-name.html", "🌐", "#5f3dc4", "Serve short links from a domain you control so the brand is visible in the address bar and a platform change does not break print."),
+    ("UTM builder", "/utm-builder.html", "🏷️", "#0ca678", "Attach source, medium, campaign, term and content to a destination before folding it into a code for GA4 reporting."),
+    ("Team workspaces", "/team-workspaces.html", "👥", "#c2255c", "Keep brand presets in one shared library and give designers, marketers and agencies only the roles they need."),
+    ("Scan analytics", "/tracking.html", "📈", "#0ca678", "Compare placements by scans over time, device mix and geography, then retire the codes that never earn a scan."),
+]
+FEATURE_FAQ = [
+    ("Which parts of the platform are free?",
+     "Static generation, the content picker and the basic style controls work without an account. An account is needed to save assets, use a dynamic redirect, open analytics or share a workspace. Vector export is not paywalled."),
+    ("What does the seven-day trial actually cover?",
+     "It begins when the first dynamic code or smart link is created in a scope. Static codes do not start it. After seven days the dynamic destinations in that scope stop resolving until a plan is active; the printed symbols themselves do not change."),
+    ("Can one printed code run several campaigns?",
+     "Yes, if it points at a short link you control. Change the target between campaigns, or add routing rules that pick a destination from the device and campaign parameters. A static code cannot do this."),
+    ("How does a logo affect readability?",
+     "A logo covers modules, so raise error correction to H and keep the overlay around a fifth of the code width. The preview shows the remaining quiet zone; if the border is tight, increase the margin before exporting."),
+    ("Do you store who scanned a code?",
+     "No. Reports contain device class, approximate location, time and referrer in aggregate. There is no name or contact detail attached to an individual scan, which keeps the analytics usable without profiling visitors."),
+    ("What is the difference between art mode and image mode?",
+     "Art mode draws a decorative field from a text prompt around a protected QR core. Image mode composites a supplied photo or logo into the design. Both keep the machine-readable pattern, but the creative input is different."),
+    ("Can a team keep a consistent look?",
+     "Yes. Save colors, module shapes and logo rules in a workspace preset, then apply the preset to each new code. That removes the usual drift where every campaign gets a slightly different shade of the brand color."),
+    ("What happens if a destination is taken down?",
+     "A static code keeps pointing at a dead page. A dynamic code can be paused or repointed from the dashboard, so a printed code on a shelf or a vehicle does not have to be replaced when a campaign ends."),
+]
+
 features_body = f"""
 <section class="section-tight">
   <div class="container">
@@ -597,7 +652,7 @@ features_body = f"""
       <h2>Why QR Code AI Beats Adobe, Canva, QRCode Monkey, and QR Tiger</h2>
       <p>QR Code AI is the only major free QR code generator with AI Art built in: Combine AI-powered designs, 50+ customization parameters, dynamic QR codes, scan intelligence, and 60 content types from WiFi to PDF.</p>
     </div>
-    {benefit_grid(FEATURES)}
+    {benefit_grid(FEATURE_DETAIL)}
   </div>
 </section>
 
@@ -605,10 +660,10 @@ features_body = f"""
   <div class="container">
     <div class="section-head">
       <span class="eyebrow">Workflow</span>
-      <h2>Unlock Advanced QR Code Features for Custom Campaigns</h2>
-      <p>Connect generation to routing, tracking and team workflows built for real campaigns.</p>
+      <h2>From one printed code to a measured campaign</h2>
+      <p>A code only does useful work when the destination, the route and the report agree. These tools sit between the generator and the analytics view.</p>
     </div>
-    {tool_cards(TOOL_GRID)}
+    {tool_cards(FEATURE_TOOLS)}
   </div>
 </section>
 
@@ -616,13 +671,13 @@ features_body = f"""
   <div class="container">
     <div class="section-head center">
       <span class="eyebrow">Support</span>
-      <h2>Frequently Asked Questions</h2>
+      <h2>Questions about running features in production</h2>
     </div>
-    {faq_block(HOME_FAQ[:10])}
+    {faq_block(FEATURE_FAQ)}
   </div>
 </section>
 
-{cta_band()}
+{cta_band("Start with one code, then scale the workflow", "Generate a static code for free, add a dynamic route only when you need to change it after print.")}
 """
 
 page("features.html",
@@ -752,6 +807,31 @@ page("pricing.html",
      "/pricing.html", pricing_body, "/pricing.html", ORG_LD)
 
 # ============================================================ 8. BARCODE GENERATOR
+BARCODE_FORMAT_NOTES = [
+    ("Code 128", "Full ASCII", "Logistics labels and internal cartons", "Count the characters before choosing a label size; dense values need a wider symbol."),
+    ("Code 39", "Alphanumeric and self-checking", "Inventory tags and library labels", "Use it where a scanner must accept a long-lived, forgiving format."),
+    ("EAN-13", "Thirteen digits with a check digit", "Retail products outside North America", "The number must come from GS1; the generator only encodes it."),
+    ("EAN-8", "Eight digits with a check digit", "Small retail packs", "Pick it when a thirteen-digit symbol would not fit the pack."),
+    ("UPC-A", "Twelve digits with a check digit", "North American retail", "Keep the quiet zone clear or a till scanner may miss the first digit."),
+    ("UPC-E", "Eight printed digits", "Compact retail packaging", "It represents a zero-suppressed UPC-A value, so keep the original number on file."),
+    ("ITF-14", "Numeric only, wide and narrow bars", "Cases and pallets", "It is read by fixed industrial scanners rather than phone cameras."),
+    ("ISBN", "Book number with a final check character", "Printed books and catalogues", "An ISBN-10 ends in modulo-11; an ISBN-13 is an EAN-13 with a 978 or 979 prefix."),
+    ("GS1-128", "Application identifiers", "Healthcare and shipment labels", "Each AI prefixes a field, so the same bar can carry a batch, date and serial."),
+    ("Data Matrix", "Two-dimensional with Reed-Solomon correction", "Small parts and laboratory samples", "Use a fixed scanner; phone cameras are not the intended reader."),
+]
+
+
+def barcode_format_table():
+    rows = "".join(
+        f'<tr><th scope="row">{esc(name)}</th><td>{esc(charset)}</td>'
+        f'<td>{esc(use)}</td><td>{esc(note)}</td></tr>'
+        for name, charset, use, note in BARCODE_FORMAT_NOTES)
+    return f"""<div class="compare-wrap"><table class="compare">
+  <thead><tr><th>Symbology</th><th>Character rules</th><th>Typical placement</th><th>Getting it right</th></tr></thead>
+  <tbody>{rows}</tbody>
+</table></div>"""
+
+
 barcode_body = f"""
 <section class="section-tight">
   <div class="container">
@@ -786,7 +866,25 @@ barcode_body = f"""
   </div>
 </section>
 
-{cta_band("Need a QR code instead?", "The same editor handles 60 QR content types with logos, brand colors and custom shapes.")}
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Format reference</span>
+      <h2>Which barcode should be printed on the label?</h2>
+      <p>The choice is decided by the scanner and by how many characters the value has, not by the design of the label. This table collects the rules the editor applies to each format.</p>
+    </div>
+    {barcode_format_table()}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="tprose">
+      <h2>When a QR code is the better answer</h2>
+      <p>A barcode carries a short value to a fixed reader; a QR code carries a link or a structured payload to a phone. If a customer is the person holding the scanner, use the <a href="/qr-code-generator/">QR code generator index</a> instead. If a warehouse reader is doing the work, stay with one of the ten formats above.</p>
+    </div>
+  </div>
+</section>
 """
 
 page("barcode-generator/editor.html",
@@ -795,7 +893,8 @@ page("barcode-generator/editor.html",
      "/barcode-generator/editor.html", barcode_body, "/barcode-generator/editor.html", ORG_LD)
 
 # ============================================================ 9. TOOL PAGES (shared shell)
-def tool_page(filename, title, desc, path, current, hero_title, hero_text, ctas, blocks, faqs):
+def tool_page(filename, title, desc, path, current, hero_title, hero_text, ctas, blocks,
+              faqs, extra_blocks=""):
     body = f"""
 <section class="section-tight">
   <div class="container">
@@ -808,6 +907,7 @@ def tool_page(filename, title, desc, path, current, hero_title, hero_text, ctas,
     {blocks}
   </div>
 </section>
+{extra_blocks}
 """
     if faqs:
         body += f"""
@@ -1027,6 +1127,28 @@ def contextual_builder():
 <script src="assets/js/tools.js"></script>"""
 
 
+CONTEXT_EXTRA = """
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Rule order</span>
+      <h2>Which routing rule wins when two of them match?</h2>
+      <p>A resolver can only choose one destination per scan. The order below is the one used when a code has more than one rule attached, and it is worth writing down before a campaign goes to print.</p>
+    </div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Condition</th><th>What it checks</th><th>Result when it matches</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Campaign parameter</th><td>The UTM tag carried by the short link or by the placement that issued it.</td><td>The campaign landing page is selected first, even if a device rule would also match.</td></tr>
+        <tr><th scope="row">Installed app</th><td>Whether the scanning phone can open the app's registered scheme.</td><td>The app route is chosen next, so an existing user skips the store entirely.</td></tr>
+        <tr><th scope="row">Language</th><td>The browser locale sent with the request, when the page has a translated version.</td><td>The localized page is used for that visitor, while everyone else keeps the default.</td></tr>
+        <tr><th scope="row">Device class</th><td>Phone, tablet or desktop, derived from the user agent.</td><td>Desktop scanners land on the web version; phones follow the mobile route.</td></tr>
+        <tr><th scope="row">Default</th><td>No earlier condition matched, or the rule had to be disabled.</td><td>The fallback URL is served, so a printed code never ends at an empty screen.</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+"""
+
 tool_page(
     "contextual-routing.html",
     "Contextual Routing QR Code Generator · QR Code AI",
@@ -1043,7 +1165,7 @@ tool_page(
       "Yes. The printed code only encodes a short link. Every rule behind that link can be edited later, so a poster printed last year can point at a new landing page today."),
      ("Does routing support A/B tests?",
       "Splitting traffic between variants is a matter of routing rules. Assign each variant a percentage and the resolver picks one per scan, which is enough to compare landing pages."),
-    ])
+    ], extra_blocks=CONTEXT_EXTRA)
 
 
 def app_link_builder():
@@ -1095,6 +1217,27 @@ def app_link_builder():
 <script src="assets/js/tools.js"></script>"""
 
 
+APP_LINK_EXTRA = """
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Install playbook</span>
+      <h2>What to decide before printing an app install code</h2>
+      <p>A store link is easy to make and surprisingly easy to get wrong. These four checks come from the way people actually encounter a code on physical material rather than on a web page.</p>
+    </div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Decision</th><th>Question to settle</th><th>What happens if it is skipped</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Store region</th><td>Does the printed campaign run in more than one country, and does each have its own listing?</td><td>Visitors reach a listing that shows the wrong app or a region error, and the install is lost.</td></tr>
+        <tr><th scope="row">Desktop fallback</th><td>Should a laptop scanner see a QR landing page with both store badges?</td><td>They are sent to a phone-only store and have to copy the address by hand.</td></tr>
+        <tr><th scope="row">Install tracking</th><td>Which placement gets credit for each download: the poster, the receipt or the packaging?</td><td>The campaign appears to convert evenly across placements, so budget goes to the wrong one.</td></tr>
+        <tr><th scope="row">Update path</th><td>Who can change the destination after a release, and how quickly?</td><td>A new build ships while printed material still points at an old listing.</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+"""
+
 tool_page(
     "app-download-link.html",
     "App Download QR Code Generator · QR Code AI",
@@ -1111,7 +1254,7 @@ tool_page(
       "Yes. Swap the destinations behind the short link whenever you ship a new build or open a new market. The printed code never changes."),
      ("Should the QR code point directly at a store?",
       "Direct links break for desktop scanners and for users in the wrong store region. A smart link always has a working fallback, which is why it converts better in print."),
-    ])
+    ], extra_blocks=APP_LINK_EXTRA)
 
 
 def custom_domain_body():

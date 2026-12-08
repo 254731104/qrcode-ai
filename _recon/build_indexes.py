@@ -13,19 +13,21 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_pages import page, esc
 from build_types import (BARCODES, ORG_LD_SCRIPT, QR_TYPES, _faq_block,
                          _ld_breadcrumb, _ld_faq, _ld_webpage)
+from build_types2 import TYPES2
 from config import SITE_URL
 
 sys.stdout.reconfigure(encoding="utf-8")
 
 
 def _card(slug, label, desc, color):
-    return (f'<a class="related-link" href="{SITE_URL}/{slug}/" '
+    return (f'<a class="related-link" href="/{slug}/" '
             f'style="border-left:3px solid {color}">{esc(label)}</a>')
 
 
 def build_qr_index():
     cards = "".join(_card("qr-code-generator/" + t["slug"], t["label"],
-                           t["desc"], t["color"]) for t in QR_TYPES)
+                           t["desc"], t["color"])
+                    for t in QR_TYPES + TYPES2)
     faqs = [
         ("How many QR code types are supported?",
          "Every type below has its own generator page with the fields, "
@@ -66,7 +68,7 @@ def build_qr_index():
 
 <section class="section-alt">
   <div class="container">
-    <div class="section-head"><h2>All {len(QR_TYPES)} QR code types</h2></div>
+    <div class="section-head"><h2>All {len(QR_TYPES) + len(TYPES2)} QR code types</h2></div>
     <div class="related-grid">{cards}</div>
   </div>
 </section>

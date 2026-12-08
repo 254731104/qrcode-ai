@@ -65,13 +65,27 @@ TILES = {
 }
 
 
+# Only keys that already exist in assets/i18n/<locale>.js are used here.
+NAV_I18N_KEYS = {
+    "QR Codes": "nav.qrCode",
+    "Smart Links": "nav.linkShortener",
+    "Barcodes": "nav.barcode",
+    "Logos Diffusion": "nav.qrArt",
+    "QR Magics": "nav.qrArt",
+    "API": "nav.menu",
+    "Settings": "nav.dashboard",
+}
+
+
 def nav_item(view, icon_key, label, plus=False, active=False):
     color, glyph = TILES[icon_key]
     p = ('<button class="ws-plus" data-ws-plus="' + label + '" aria-label="New ' + label + '">+</button>'
          if plus else "")
+    key = NAV_I18N_KEYS.get(label)
+    i18n = f' data-i18n="{key}"' if key else ""
     return (f'<button class="ws-link{" is-active" if active else ""}" data-ws-nav="{view}">'
             f'<span class="ws-link-icon" style="background:{color}1f;color:{color}">{glyph}</span>'
-            f'<span class="ws-link-label">{label}</span>{p}</button>')
+            f'<span class="ws-link-label"{i18n}>{label}</span>{p}</button>')
 
 
 NAV_MAIN = (
@@ -97,7 +111,7 @@ NAV_UTIL = (
     nav_item("domains", "globe", "Domains") +
     f'<button class="ws-link" data-ws-nav="api" data-ws-acc="1">'
     f'<span class="ws-link-icon" style="background:{TILES["code"][0]}1f;color:{TILES["code"][0]}">'
-    f'{TILES["code"][1]}</span><span class="ws-link-label">API</span>'
+    f'{TILES["code"][1]}</span><span class="ws-link-label" data-i18n="nav.menu">API</span>'
     f'<span style="color:var(--ws-faint)">{svg(IC["chev"],14)}</span></button>' +
     nav_item("settings", "cog", "Settings")
 )
@@ -474,7 +488,7 @@ HTML = f"""<!DOCTYPE html>
         <span class="ws-logo-mark">{svg(IC['qr'],16)}</span>
       </span>
       <span class="ws-rail-tools">
-        <button class="ws-rail-btn" aria-label="Language">🇺🇸</button>
+        <button class="ws-rail-btn" aria-label="Language" data-i18n-switch>🇺🇸</button>
         <button class="ws-rail-btn has-dot" aria-label="Notifications">{svg(IC['bell'],16)}</button>
         <button class="ws-rail-btn" aria-label="Help">{svg(IC['help'],16)}</button>
       </span>
@@ -498,6 +512,11 @@ HTML = f"""<!DOCTYPE html>
         {svg(IC['cog'],14)}
       </button>
       <button class="ws-create-team">{svg(IC['plus'],15)} Create Team</button>
+      <p class="ws-quick-links" style="font-size:11px;line-height:1.9;padding:12px 14px 0;color:var(--ws-faint)">
+        <a href="/qr-code.html">New QR code</a> ·
+        <a href="/qr-code-generator/">Content types</a> ·
+        <a href="/barcode-generator/editor.html">Barcode editor</a>
+      </p>
     </div>
   </aside>
 
@@ -521,6 +540,13 @@ HTML = f"""<!DOCTYPE html>
 <script src="assets/js/session.js"></script>
 <script src="assets/js/qr-core.js"></script>
 <script src="assets/js/site-config.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script defer src="assets/i18n/en-US.js"></script>
+<script defer src="assets/i18n/zh-CN.js"></script>
+<script defer src="assets/i18n/es.js"></script>
+<script defer src="assets/i18n/fr.js"></script>
+<script defer src="assets/i18n/ar.js"></script>
+<script defer src="assets/i18n/hi.js"></script>
 <script src="assets/js/brand-fill.js"></script>
 <script src="assets/js/app.js"></script>
 <script src="assets/js/ws-logic.js"></script>

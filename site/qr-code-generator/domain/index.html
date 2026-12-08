@@ -27,6 +27,13 @@
 <link rel="stylesheet" href="../../assets/css/site.css">
 <link rel="stylesheet" href="../../assets/css/types.css">
 <script src="../../assets/js/site-config.js"></script>
+<script src="../../assets/js/i18n.js"></script>
+<script defer src="../../assets/i18n/en-US.js"></script>
+<script defer src="../../assets/i18n/zh-CN.js"></script>
+<script defer src="../../assets/i18n/es.js"></script>
+<script defer src="../../assets/i18n/fr.js"></script>
+<script defer src="../../assets/i18n/ar.js"></script>
+<script defer src="../../assets/i18n/hi.js"></script>
 <script src="../../assets/js/brand-fill.js"></script>
 <script>(function(){var t=null;try{t=localStorage.getItem("qrcode-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Free Custom Domain QR Code Generator for Branded Short Links","description":"Put your short links on your own domain. Branded links build trust and keep visitors in your own namespace.","url":"__SITE_URL__/qr-code-generator/domain/","inLanguage":"en-US"}</script>
@@ -64,7 +71,7 @@
   </div>
 </header>
 
-<aside class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
   <div class="mobile-nav-head">
     <span class="header-logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm8-2h3v3h-3v-3zm5 0h3v3h-3v-3zm-5 5h3v3h-3v-3zm5 0h3v3h-3v-3z"/></svg></span><span>__NAME__</span></span>
     <button type="button" class="icon-btn" data-mobile-nav-close aria-label="Close menu" onclick="document.getElementById('mobile-nav').classList.remove('is-open');document.querySelector('[data-nav-scrim]').classList.remove('is-open')">
@@ -85,7 +92,7 @@
     <a class="mobile-nav-link" href="/sign-up.html">Create account</a>
     <a class="btn btn-primary btn-block" href="/sign-up.html" style="margin-top:16px">Get Started Free</a>
   </div>
-</aside>
+</nav>
 
 <section class="section-tight">
   <div class="container">
@@ -128,10 +135,40 @@
   </div>
 </section>
 
+
+<section class="section-tight">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Worked example</span>
+      <h2>Custom Domain QR code parameter examples</h2>
+    </div>
+    <div class="tprose"><p>The Custom Domain example is anchored in Campaigns that people may type or read aloud, printed material where. Its three parameters are Point a subdomain at the service, Add the domain and verify and Issue branded short links; each one is visible in the editor before export. Reading the rows in that sequence makes it obvious which change would require a new print.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Parameter</th><th>Example value</th><th>Field check</th></tr></thead>
+      <tbody><tr><th scope="row">Point a subdomain at the service</th><td>Create a DNS record for the subdomain you want to use.</td><td>Field check: Is a custom domain free?.</td></tr><tr><th scope="row">Add the domain and verify</th><td>A TXT record confirms ownership before the certificate is issued.</td><td>Field check: Do I need to move my website?.</td></tr><tr><th scope="row">Issue branded short links</th><td>New links now use your domain automatically.</td><td>Field check: How long does verification take?.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Deployment check</span>
+      <h2>Custom Domain QR code compatibility</h2>
+    </div>
+    <div class="tprose"><p>Compatibility for Custom Domain is not abstract: it means Your brand in the link still holds after the code is placed, Per-client namespaces survives the chosen material, and Certificate included matches the destination on the other end. The link comparison is the quickest way to spot a wrong choice.</p><p>A field note for Custom Domain: A custom domain means your short links read as yoursite.link/xyz rather than a. The question “Do I need to move my website?” comes up after the first print, and the answer starts with You only need a subdomain for short links, so your. Keep shortener and link nearby when the destination changes.</p><p>The next check for Custom Domain is “How long does verification take?”. Its answer begins DNS changes usually appear within minutes, though some networks take longer., which is why the Your brand in the link row above is placed before the Issue branded short links step. A shortener code can be judged on the same point, but the answer for Custom Domain has to hold on the material you actually print.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Check</th><th>Field result</th><th>Where it applies</th></tr></thead>
+      <tbody><tr><th scope="row">Your brand in the link</th><td>Reads as yours, not as a shared service.</td><td>Neighbour: Shortener. Question: Do I need to move my website?.</td></tr><tr><th scope="row">Per-client namespaces</th><td>One domain per client for agency work.</td><td>Neighbour: Link. Question: How long does verification take?.</td></tr><tr><th scope="row">Certificate included</th><td>HTTPS on your own domain.</td><td>Neighbour: Utm. Question: Can I use a domain I already.</td></tr><tr><th scope="row">Is a custom domain free?</th><td>It is available on paid plans. You need a domain of your own, which costs</td><td>Verify at the shortener stage.</td></tr><tr><th scope="row">Do I need to move my website?</th><td>You only need a subdomain for short links, so your main site stays where it</td><td>Verify at the shortener stage.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+
 <section class="section-tight">
   <div class="container">
     <div class="section-head"><h2>Related QR code types</h2></div>
-    <div class="related-grid"><a class="related-link" href="__SITE_URL__/qr-code-generator/shortener/">Shortener</a><a class="related-link" href="__SITE_URL__/qr-code-generator/link/">Link</a><a class="related-link" href="__SITE_URL__/qr-code-generator/utm/">Utm</a><a class="related-link" href="__SITE_URL__/qr-code-generator/menu/">Menu</a></div>
+    <div class="related-grid"><a class="related-link" href="/qr-code-generator/shortener/">Shortener</a><a class="related-link" href="/qr-code-generator/link/">Link</a><a class="related-link" href="/qr-code-generator/utm/">Utm</a><a class="related-link" href="/qr-code-generator/menu/">Menu</a></div>
   </div>
 </section>
 
@@ -149,6 +186,25 @@
       <p>Design it, download it and put it in front of people. No account, no credit card.</p>
       <a class="btn btn-primary btn-lg" href="__SITE_URL__/qr-code-generator/?type=domain">Create your Custom Domain QR code</a>
     </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Page summary</span>
+      <h2>What this page covers: Free Custom Domain QR Code Generator for Branded Short Links</h2>
+    </div>
+    <div class="tprose">
+      <p>Put your short links on your own domain. Branded links build trust and keep visitors in your own namespace. The guidance here is arranged around What a Custom Domain QR code is and how it works, Make your Custom Domain QR code in three steps, What you get, Custom Domain QR code parameter examples, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use.</p>
+      <p>The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform.</p>
+    </div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Section</th><th>What it says here</th><th>When to use it</th></tr></thead>
+      <tbody><tr><th scope="row">What a Custom Domain QR code is and how it works</th><td>A custom domain means your short links read as yoursite.link/xyz rather than a shared shortener address. The code still points to the same destination,</td><td>Read this part of Free Custom Domain QR Code Generator for before choosing a format for qr code generator/domain.</td></tr><tr><th scope="row">Make your Custom Domain QR code in three steps</th><td>Create a DNS record for the subdomain you want to use.</td><td>Read this part of Free Custom Domain QR Code Generator for before choosing a format for qr code generator/domain.</td></tr><tr><th scope="row">What you get</th><td>Reads as yours, not as a shared service.</td><td>Read this part of Free Custom Domain QR Code Generator for before choosing a format for qr code generator/domain.</td></tr><tr><th scope="row">Custom Domain QR code parameter examples</th><td>The Custom Domain example is anchored in Campaigns that people may type or read aloud, printed material where. Its three parameters are Point a</td><td>Read this part of Free Custom Domain QR Code Generator for before choosing a format for qr code generator/domain.</td></tr><tr><th scope="row">Custom Domain QR code compatibility</th><td>Compatibility for Custom Domain is not abstract: it means Your brand in the link still holds after the code is placed, Per-client namespaces survives</td><td>Read this part of Free Custom Domain QR Code Generator for before choosing a format for qr code generator/domain.</td></tr><tr><th scope="row">Related QR code types</th><td>Shortener Link Utm Menu</td><td>Read this part of Free Custom Domain QR Code Generator for before choosing a format for qr code generator/domain.</td></tr></tbody>
+    </table></div>
+    <p class="field-hint">Browse the full set of content types from the <a href="/qr-code-generator/">QR code generator index</a> or the <a href="/barcode-generator/">barcode generator index</a>.</p>
+    <p class="field-hint">While reading Free Custom Domain QR Code Generator for Branded, you may also want <a href="/qr-code-art.html">AI QR code art</a> · <a href="/templates.html">Template library</a> · <a href="/legal/license.html">Licence</a> · <a href="/features.html">Platform features</a>.</p>
   </div>
 </section>
 
@@ -174,7 +230,6 @@
       <span>Built for creators, marketing teams and small businesses worldwide.</span>
     </div>
   </div>
-</footer>
 
 <button type="button" class="support-bubble" data-support-toggle aria-label="Support" aria-expanded="false">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.5 8.5 0 01-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 013.5 11a8.5 8.5 0 018.5-8.5 8.4 8.4 0 018.9 8z"/></svg>
@@ -188,5 +243,6 @@
     <button class="btn btn-primary btn-block" type="submit">Send message</button>
   </form>
 </div>
+</footer>
 
 <script src="../../assets/js/app.js"></script>

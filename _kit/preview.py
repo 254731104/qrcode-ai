@@ -59,9 +59,14 @@ def main():
         print("site/ not found at %s" % ROOT)
         return 2
 
-    socketserver.TCPServer.allow_reuse_address = True
+    # 单线程 TCPServer 会让浏览器的并发脚本请求排队，偶发造成某个 JS 迟到，
+    # 表现为「全局对象 undefined」的假缺陷。必须用 ThreadingMixIn 消除噪声。
+    class ThreadingHTTPServer(socketserver.ThreadingMixIn, socketserver.TCPServer):
+        daemon_threads = True
+
+    ThreadingHTTPServer.allow_reuse_address = True
     handler = functools.partial(Handler, directory=ROOT)
-    with socketserver.TCPServer(("127.0.0.1", args.port), handler) as httpd:
+    with ThreadingHTTPServer(("127.0.0.1", args.port), handler) as httpd:
         print("Serving %s" % ROOT)
         print("Open  http://127.0.0.1:%d/   (Ctrl+C to stop)" % args.port)
         try:

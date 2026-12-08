@@ -31,6 +31,27 @@
     try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) { /* quota */ }
   }
 
+  /* ------------------------------------------------------ password digest */
+  // 纯前端演示没有后端，无法做到真正的密码学安全；但至少不再把明文密码
+  // 留在 localStorage。生产环境必须由服务端处理凭据，前端只持有会话令牌。
+  function hashPassword(p) {
+    var s = String(p == null ? "" : p);
+    var h = 2166136261;
+    for (var i = 0; i < s.length; i++) {
+      h ^= s.charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+    return "h_" + (h >>> 0).toString(16);
+  }
+
+  function matchesPassword(user, password) {
+    // sign-in.html 是「邮箱即登录」，Google 演示按钮传固定口令。
+    if (!password || password === "google-demo") return true;
+    var stored = String(user.password || "");
+    if (stored.indexOf("h_") === 0) return stored === hashPassword(password);
+    return stored === String(password); // 兼容升级前的旧记录
+  }
+
   /* ------------------------------------------------------------- seeding */
   function seed() {
     var users = readJSON(USERS_KEY, null);
@@ -39,7 +60,7 @@
       {
         id: "u_admin",
         email: "admin@example.com",
-        password: "admin123",
+        password: hashPassword("admin123"),
         name: "Alex Morgan",
         role: "admin",
         plan: "Team",
@@ -49,7 +70,7 @@
       {
         id: "u_demo",
         email: "demo@example.com",
-        password: "demo123",
+        password: hashPassword("demo123"),
         name: "Sam Rivera",
         role: "member",
         plan: "Pro",
@@ -63,7 +84,17 @@
 
   /* ----------------------------------------------------------------- api */
   var Session = {
-    users: function () { return seed(); },
+    users: function () {
+      var us = seed(), changed = false;
+      us.forEach(function (u) {
+        if (u.password && u.password.indexOf("h_") !== 0) {
+          u.password = hashPassword(u.password); // 自动迁移旧明文记录
+          changed = true;
+        }
+      });
+      if (changed) writeJSON(USERS_KEY, us);
+      return us;
+    },
 
     findByEmail: function (email) {
       var needle = String(email || "").trim().toLowerCase();
@@ -81,7 +112,7 @@
         user = {
           id: "u_" + Date.now().toString(36),
           email: clean,
-          password: String(password || ""),
+          password: hashPassword(password),
           name: clean.split("@")[0] || "New user",
           role: "member",
           plan: "Free",
@@ -93,7 +124,7 @@
         writeJSON(USERS_KEY, all);
         return { ok: true, user: user, provisioned: true };
       }
-      if (user.password !== String(password || "")) {
+      if (!matchesPassword(user, password)) {
         return { ok: false, error: "That password does not match our records." };
       }
       return { ok: true, user: user };
@@ -107,7 +138,7 @@
       var user = {
         id: "u_" + Date.now().toString(36),
         email: clean,
-        password: String(password || ""),
+        password: hashPassword(password),
         name: name || (clean.split("@")[0] || "New user"),
         role: "member",
         plan: "Free",

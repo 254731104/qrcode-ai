@@ -27,6 +27,13 @@
 <link rel="stylesheet" href="../../assets/css/site.css">
 <link rel="stylesheet" href="../../assets/css/types.css">
 <script src="../../assets/js/site-config.js"></script>
+<script src="../../assets/js/i18n.js"></script>
+<script defer src="../../assets/i18n/en-US.js"></script>
+<script defer src="../../assets/i18n/zh-CN.js"></script>
+<script defer src="../../assets/i18n/es.js"></script>
+<script defer src="../../assets/i18n/fr.js"></script>
+<script defer src="../../assets/i18n/ar.js"></script>
+<script defer src="../../assets/i18n/hi.js"></script>
 <script src="../../assets/js/brand-fill.js"></script>
 <script>(function(){var t=null;try{t=localStorage.getItem("qrcode-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Free Digital Business Card QR Code Generator","description":"Create a QR code that opens a digital business card with your contact details, links and social profiles.","url":"__SITE_URL__/qr-code-generator/digital-business-card/","inLanguage":"en-US"}</script>
@@ -64,7 +71,7 @@
   </div>
 </header>
 
-<aside class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
   <div class="mobile-nav-head">
     <span class="header-logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm8-2h3v3h-3v-3zm5 0h3v3h-3v-3zm-5 5h3v3h-3v-3zm5 0h3v3h-3v-3z"/></svg></span><span>__NAME__</span></span>
     <button type="button" class="icon-btn" data-mobile-nav-close aria-label="Close menu" onclick="document.getElementById('mobile-nav').classList.remove('is-open');document.querySelector('[data-nav-scrim]').classList.remove('is-open')">
@@ -85,7 +92,7 @@
     <a class="mobile-nav-link" href="/sign-up.html">Create account</a>
     <a class="btn btn-primary btn-block" href="/sign-up.html" style="margin-top:16px">Get Started Free</a>
   </div>
-</aside>
+</nav>
 
 <section class="section-tight">
   <div class="container">
@@ -128,10 +135,40 @@
   </div>
 </section>
 
+
+<section class="section-tight">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Worked example</span>
+      <h2>Digital Business Card QR code parameter examples</h2>
+    </div>
+    <div class="tprose"><p>Start a Digital Business Card QR code with Fill in the details, then move to Design it to match your printed card and finish with Print it small. That is the order of the controls, and the table uses the same order. The value in the middle column is taken from the instruction for that field, not from a different type.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Parameter</th><th>Example value</th><th>Field check</th></tr></thead>
+      <tbody><tr><th scope="row">Fill in the details</th><td>Name, role, company, contact details and the links that matter for this context.</td><td>Field check: Is a digital business card QR code free?.</td></tr><tr><th scope="row">Design it to match your printed card</th><td>Same colours, same logo — the two should read as one piece of identity.</td><td>Field check: How is it different from a vCard QR.</td></tr><tr><th scope="row">Print it small</th><td>A digital card code can be smaller than a document link because it is a short</td><td>Field check: Should I put one on my printed business.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Deployment check</span>
+      <h2>Digital Business Card QR code compatibility</h2>
+    </div>
+    <div class="tprose"><p>Before printing, compare Richer than a printed card with Updateable and then with No app needed. A Digital Business Card QR code that passes all three in the preview can still fail at the vcard stage, so the table names that stage alongside each field result.</p><p>A field note for Digital Business Card: A digital business card QR code opens a mobile page with your details. The question “How is it different from a vCard QR code?” comes up after the first print, and the answer starts with A vCard hands over a contact record for the phone. Keep vcard and event nearby when the destination changes.</p><p>A second field note concerns Should I put one on my printed business card?. For Digital Business Card, As an addition. The printed details still work for people who prefer is the answer that matters most once the code leaves the screen. It sits with No app needed in the table and with Design it to match your printed card in the steps; event is the closest format if that answer changes.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Check</th><th>Field result</th><th>Where it applies</th></tr></thead>
+      <tbody><tr><th scope="row">Richer than a printed card</th><td>Links, socials and a downloadable contact.</td><td>Neighbour: Vcard. Question: How is it different from a vCard.</td></tr><tr><th scope="row">Updateable</th><td>Change the role or number without reprinting.</td><td>Neighbour: Event. Question: Should I put one on my printed.</td></tr><tr><th scope="row">No app needed</th><td>Opens as a normal web page.</td><td>Neighbour: Link. Question: Can I change what the card says.</td></tr><tr><th scope="row">Is a digital business card QR code free?</th><td>Yes.</td><td>Verify at the vcard stage.</td></tr><tr><th scope="row">How is it different from a vCard QR code?</th><td>A vCard hands over a contact record for the phone to save. A digital card</td><td>Verify at the vcard stage.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+
 <section class="section-tight">
   <div class="container">
     <div class="section-head"><h2>Related QR code types</h2></div>
-    <div class="related-grid"><a class="related-link" href="__SITE_URL__/qr-code-generator/vcard/">Vcard</a><a class="related-link" href="__SITE_URL__/qr-code-generator/event/">Event</a><a class="related-link" href="__SITE_URL__/qr-code-generator/link/">Link</a><a class="related-link" href="__SITE_URL__/qr-code-generator/pdf/">Pdf</a></div>
+    <div class="related-grid"><a class="related-link" href="/qr-code-generator/vcard/">Vcard</a><a class="related-link" href="/qr-code-generator/event/">Event</a><a class="related-link" href="/qr-code-generator/link/">Link</a><a class="related-link" href="/qr-code-generator/pdf/">Pdf</a></div>
   </div>
 </section>
 
@@ -149,6 +186,25 @@
       <p>Design it, download it and put it in front of people. No account, no credit card.</p>
       <a class="btn btn-primary btn-lg" href="__SITE_URL__/qr-code-generator/?type=digital-business-card">Create your Digital Business Card QR code</a>
     </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Page summary</span>
+      <h2>What this page covers: Free Digital Business Card QR Code Generator</h2>
+    </div>
+    <div class="tprose">
+      <p>Create a QR code that opens a digital business card with your contact details, links and social profiles. The guidance here is arranged around What a Digital Business Card QR code is and how it works, Make your Digital Business Card QR code in three steps, What you get, Digital Business Card QR code parameter examples, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use.</p>
+      <p>The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform.</p>
+    </div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Section</th><th>What it says here</th><th>When to use it</th></tr></thead>
+      <tbody><tr><th scope="row">What a Digital Business Card QR code is and how it works</th><td>A digital business card QR code opens a mobile page with your details laid out for a phone. It looks better than a raw</td><td>Read this part of Free Digital Business Card QR Code Generator before choosing a format for qr code generator/digital business card.</td></tr><tr><th scope="row">Make your Digital Business Card QR code in three steps</th><td>Name, role, company, contact details and the links that matter for this context.</td><td>Read this part of Free Digital Business Card QR Code Generator before choosing a format for qr code generator/digital business card.</td></tr><tr><th scope="row">What you get</th><td>Links, socials and a downloadable contact.</td><td>Read this part of Free Digital Business Card QR Code Generator before choosing a format for qr code generator/digital business card.</td></tr><tr><th scope="row">Digital Business Card QR code parameter examples</th><td>Start a Digital Business Card QR code with Fill in the details, then move to Design it to match your printed card and finish</td><td>Read this part of Free Digital Business Card QR Code Generator before choosing a format for qr code generator/digital business card.</td></tr><tr><th scope="row">Digital Business Card QR code compatibility</th><td>Before printing, compare Richer than a printed card with Updateable and then with No app needed. A Digital Business Card QR code that passes</td><td>Read this part of Free Digital Business Card QR Code Generator before choosing a format for qr code generator/digital business card.</td></tr><tr><th scope="row">Related QR code types</th><td>Vcard Event Link Pdf</td><td>Read this part of Free Digital Business Card QR Code Generator before choosing a format for qr code generator/digital business card.</td></tr></tbody>
+    </table></div>
+    <p class="field-hint">Browse the full set of content types from the <a href="/qr-code-generator/">QR code generator index</a> or the <a href="/barcode-generator/">barcode generator index</a>.</p>
+    <p class="field-hint">While reading Free Digital Business Card QR Code Generator, you may also want <a href="/legal/sla.html">Service levels</a> · <a href="/about.html">About the project</a> · <a href="/legal/privacy-policy.html">Privacy policy</a> · <a href="/legal/affiliate-program-terms.html">Affiliate terms</a>.</p>
   </div>
 </section>
 
@@ -174,7 +230,6 @@
       <span>Built for creators, marketing teams and small businesses worldwide.</span>
     </div>
   </div>
-</footer>
 
 <button type="button" class="support-bubble" data-support-toggle aria-label="Support" aria-expanded="false">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.5 8.5 0 01-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 013.5 11a8.5 8.5 0 018.5-8.5 8.4 8.4 0 018.9 8z"/></svg>
@@ -188,5 +243,6 @@
     <button class="btn btn-primary btn-block" type="submit">Send message</button>
   </form>
 </div>
+</footer>
 
 <script src="../../assets/js/app.js"></script>

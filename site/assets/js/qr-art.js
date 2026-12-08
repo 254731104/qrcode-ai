@@ -10,10 +10,14 @@
 (function () {
   "use strict";
 
+  // 本脚本在 <head> 同步加载，此时 artCanvas 还未入 DOM。
+  // 必须等 DOMContentLoaded 再初始化，否则整页按钮全部失效。
+  function boot() {
   if (!window.QRCodeCore) return;
 
   var canvas = document.getElementById("artCanvas");
   if (!canvas) return;
+  var toast = window.toast || function () {};
 
   var promptEl = document.getElementById("artPrompt");
   var styleEl = document.getElementById("artStyle");
@@ -22,7 +26,9 @@
   var dlBtn = document.getElementById("artDownload");
   var resetBtn = document.getElementById("artReset");
 
-  var PAYLOAD = (window.SITE_CONFIG && window.SITE_CONFIG.siteUrl || "") + "/en-US";
+  var siteBase = (window.SITE_CONFIG && window.SITE_CONFIG.siteUrl) || "";
+  if (!siteBase || siteBase.indexOf("__") === 0) siteBase = location.origin;
+  var PAYLOAD = siteBase.replace(/\/$/, "") + "/en-US";
   var variation = 0;
 
   /* ------------------------------------------------------------ seeded PRNG */
@@ -169,12 +175,12 @@
   if (genBtn) genBtn.addEventListener("click", function () {
     variation = 0;
     draw();
-    window.toast("Artwork generated locally from your prompt", "success");
+    toast("Artwork generated locally from your prompt", "success");
   });
   if (resetBtn) resetBtn.addEventListener("click", function () {
     variation++;
     draw();
-    window.toast("New variation generated", "success");
+    toast("New variation generated", "success");
   });
   if (dlBtn) dlBtn.addEventListener("click", function () {
     canvas.toBlob(function (blob) {
@@ -186,7 +192,7 @@
       a.click();
       a.remove();
       setTimeout(function () { URL.revokeObjectURL(href); }, 2000);
-      window.toast("Artwork downloaded · 512×512 PNG", "success");
+      toast("Artwork downloaded · 512×512 PNG", "success");
     }, "image/png");
   });
 
@@ -200,7 +206,7 @@
       input.addEventListener("change", function () {
         var file = input.files && input.files[0];
         if (!file) return;
-        if (file.size > 4 * 1024 * 1024) { window.toast("Image must be smaller than 4 MB", "error"); return; }
+        if (file.size > 4 * 1024 * 1024) { toast("Image must be smaller than 4 MB", "error"); return; }
         var reader = new FileReader();
         reader.onload = function () {
           var img = new Image();
@@ -216,7 +222,7 @@
             ctx.drawImage(img, (size - w) / 2, (size - h) / 2, w, h);
             ctx.restore();
             draw();
-            window.toast("Image mode applied — the QR core stays readable", "success");
+            toast("Image mode applied — the QR core stays readable", "success");
           };
           img.src = reader.result;
         };
@@ -236,4 +242,11 @@
   }
 
   draw();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", boot);
+  } else {
+    boot();
+  }
 })();

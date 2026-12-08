@@ -27,6 +27,13 @@
 <link rel="stylesheet" href="../../assets/css/site.css">
 <link rel="stylesheet" href="../../assets/css/types.css">
 <script src="../../assets/js/site-config.js"></script>
+<script src="../../assets/js/i18n.js"></script>
+<script defer src="../../assets/i18n/en-US.js"></script>
+<script defer src="../../assets/i18n/zh-CN.js"></script>
+<script defer src="../../assets/i18n/es.js"></script>
+<script defer src="../../assets/i18n/fr.js"></script>
+<script defer src="../../assets/i18n/ar.js"></script>
+<script defer src="../../assets/i18n/hi.js"></script>
 <script src="../../assets/js/brand-fill.js"></script>
 <script>(function(){var t=null;try{t=localStorage.getItem("qrcode-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Free Crypto QR Code Generator for Wallet and Payment Links","description":"Create a QR code that carries a crypto address or wallet payment link. Print it for checkout and donations.","url":"__SITE_URL__/qr-code-generator/crypto/","inLanguage":"en-US"}</script>
@@ -64,7 +71,7 @@
   </div>
 </header>
 
-<aside class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
   <div class="mobile-nav-head">
     <span class="header-logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm8-2h3v3h-3v-3zm5 0h3v3h-3v-3zm-5 5h3v3h-3v-3zm5 0h3v3h-3v-3z"/></svg></span><span>__NAME__</span></span>
     <button type="button" class="icon-btn" data-mobile-nav-close aria-label="Close menu" onclick="document.getElementById('mobile-nav').classList.remove('is-open');document.querySelector('[data-nav-scrim]').classList.remove('is-open')">
@@ -85,7 +92,7 @@
     <a class="mobile-nav-link" href="/sign-up.html">Create account</a>
     <a class="btn btn-primary btn-block" href="/sign-up.html" style="margin-top:16px">Get Started Free</a>
   </div>
-</aside>
+</nav>
 
 <section class="section-tight">
   <div class="container">
@@ -128,10 +135,40 @@
   </div>
 </section>
 
+
+<section class="section-tight">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Worked example</span>
+      <h2>Crypto QR code parameter examples</h2>
+    </div>
+    <div class="tprose"><p>Start a Crypto QR code with Get the payment URI, then move to Check the network and finish with Test before printing. That is the order of the controls, and the table uses the same order. The value in the middle column is taken from the instruction for that field, not from a different type.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Parameter</th><th>Example value</th><th>Field check</th></tr></thead>
+      <tbody><tr><th scope="row">Get the payment URI</th><td>Most wallets produce an address and a payment URI. The URI carries the amount and label</td><td>Field check: Is a crypto QR code free?.</td></tr><tr><th scope="row">Check the network</th><td>The URI encodes the chain. A mismatch is the usual reason a scan opens the wrong</td><td>Field check: Which format should I use — address or.</td></tr><tr><th scope="row">Test before printing</th><td>Scan it with the wallet you expect to be used and make a small test payment.</td><td>Field check: Why does my crypto code scan into the.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Deployment check</span>
+      <h2>Crypto QR code compatibility</h2>
+    </div>
+    <div class="tprose"><p>Before printing, compare Multi-wallet format with Amount and label fields and then with Print-ready. A Crypto QR code that passes all three in the preview can still fail at the bitcoin stage, so the table names that stage alongside each field result.</p><p>A field note for Crypto: A crypto QR code carries an address or a payment URI in the. The question “Which format should I use — address or payment URI?” comes up after the first print, and the answer starts with The payment URI. It carries the address, the chain and. Keep bitcoin and payment nearby when the destination changes.</p><p>A second field note concerns Why does my crypto code scan into the wrong wallet?. For Crypto, The network prefix does not match what the reader expects. Check the is the answer that matters most once the code leaves the screen. It sits with Print-ready in the table and with Check the network in the steps; payment is the closest format if that answer changes.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Check</th><th>Field result</th><th>Where it applies</th></tr></thead>
+      <tbody><tr><th scope="row">Multi-wallet format</th><td>One format works across major wallets.</td><td>Neighbour: Bitcoin. Question: Which format should I use — address.</td></tr><tr><th scope="row">Amount and label fields</th><td>Can request a specific value and show a note.</td><td>Neighbour: Payment. Question: Why does my crypto code scan into.</td></tr><tr><th scope="row">Print-ready</th><td>Clean codes for counters and boards.</td><td>Neighbour: Link. Question: Can I put an amount in the.</td></tr><tr><th scope="row">Is a crypto QR code free?</th><td>Yes.</td><td>Verify at the bitcoin stage.</td></tr><tr><th scope="row">Which format should I use — address or payment URI?</th><td>The payment URI. It carries the address, the chain and optional amount and label fields</td><td>Verify at the bitcoin stage.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+
 <section class="section-tight">
   <div class="container">
     <div class="section-head"><h2>Related QR code types</h2></div>
-    <div class="related-grid"><a class="related-link" href="__SITE_URL__/qr-code-generator/bitcoin/">Bitcoin</a><a class="related-link" href="__SITE_URL__/qr-code-generator/payment/">Payment</a><a class="related-link" href="__SITE_URL__/qr-code-generator/link/">Link</a><a class="related-link" href="__SITE_URL__/qr-code-generator/coupon/">Coupon</a></div>
+    <div class="related-grid"><a class="related-link" href="/qr-code-generator/bitcoin/">Bitcoin</a><a class="related-link" href="/qr-code-generator/payment/">Payment</a><a class="related-link" href="/qr-code-generator/link/">Link</a><a class="related-link" href="/qr-code-generator/coupon/">Coupon</a></div>
   </div>
 </section>
 
@@ -149,6 +186,25 @@
       <p>Design it, download it and put it in front of people. No account, no credit card.</p>
       <a class="btn btn-primary btn-lg" href="__SITE_URL__/qr-code-generator/?type=crypto">Create your Crypto QR code</a>
     </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Page summary</span>
+      <h2>What this page covers: Free Crypto QR Code Generator for Wallet and Payment Links</h2>
+    </div>
+    <div class="tprose">
+      <p>Create a QR code that carries a crypto address or wallet payment link. Print it for checkout and donations. The guidance here is arranged around What a Crypto QR code is and how it works, Make your Crypto QR code in three steps, What you get, Crypto QR code parameter examples, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use.</p>
+      <p>The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform.</p>
+    </div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Section</th><th>What it says here</th><th>When to use it</th></tr></thead>
+      <tbody><tr><th scope="row">What a Crypto QR code is and how it works</th><td>A crypto QR code carries an address or a payment URI in the widely used BIP21 format. Scanning it opens the wallet with the</td><td>Read this part of Free Crypto QR Code Generator for Wallet before choosing a format for qr code generator/crypto.</td></tr><tr><th scope="row">Make your Crypto QR code in three steps</th><td>Most wallets produce an address and a payment URI. The URI carries the amount and label fields too.</td><td>Read this part of Free Crypto QR Code Generator for Wallet before choosing a format for qr code generator/crypto.</td></tr><tr><th scope="row">What you get</th><td>One format works across major wallets.</td><td>Read this part of Free Crypto QR Code Generator for Wallet before choosing a format for qr code generator/crypto.</td></tr><tr><th scope="row">Crypto QR code parameter examples</th><td>Start a Crypto QR code with Get the payment URI, then move to Check the network and finish with Test before printing. That is</td><td>Read this part of Free Crypto QR Code Generator for Wallet before choosing a format for qr code generator/crypto.</td></tr><tr><th scope="row">Crypto QR code compatibility</th><td>Before printing, compare Multi-wallet format with Amount and label fields and then with Print-ready. A Crypto QR code that passes all three in the</td><td>Read this part of Free Crypto QR Code Generator for Wallet before choosing a format for qr code generator/crypto.</td></tr><tr><th scope="row">Related QR code types</th><td>Bitcoin Payment Link Coupon</td><td>Read this part of Free Crypto QR Code Generator for Wallet before choosing a format for qr code generator/crypto.</td></tr></tbody>
+    </table></div>
+    <p class="field-hint">Browse the full set of content types from the <a href="/qr-code-generator/">QR code generator index</a> or the <a href="/barcode-generator/">barcode generator index</a>.</p>
+    <p class="field-hint">While reading Free Crypto QR Code Generator for Wallet and, you may also want <a href="/about.html">About the project</a> · <a href="/legal/privacy-policy.html">Privacy policy</a> · <a href="/legal/affiliate-program-terms.html">Affiliate terms</a> · <a href="/dashboard.html">Workspace dashboard</a>.</p>
   </div>
 </section>
 
@@ -174,7 +230,6 @@
       <span>Built for creators, marketing teams and small businesses worldwide.</span>
     </div>
   </div>
-</footer>
 
 <button type="button" class="support-bubble" data-support-toggle aria-label="Support" aria-expanded="false">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.5 8.5 0 01-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 013.5 11a8.5 8.5 0 018.5-8.5 8.4 8.4 0 018.9 8z"/></svg>
@@ -188,5 +243,6 @@
     <button class="btn btn-primary btn-block" type="submit">Send message</button>
   </form>
 </div>
+</footer>
 
 <script src="../../assets/js/app.js"></script>

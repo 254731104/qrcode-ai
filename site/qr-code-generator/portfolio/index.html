@@ -27,6 +27,13 @@
 <link rel="stylesheet" href="../../assets/css/site.css">
 <link rel="stylesheet" href="../../assets/css/types.css">
 <script src="../../assets/js/site-config.js"></script>
+<script src="../../assets/js/i18n.js"></script>
+<script defer src="../../assets/i18n/en-US.js"></script>
+<script defer src="../../assets/i18n/zh-CN.js"></script>
+<script defer src="../../assets/i18n/es.js"></script>
+<script defer src="../../assets/i18n/fr.js"></script>
+<script defer src="../../assets/i18n/ar.js"></script>
+<script defer src="../../assets/i18n/hi.js"></script>
 <script src="../../assets/js/brand-fill.js"></script>
 <script>(function(){var t=null;try{t=localStorage.getItem("qrcode-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Free Portfolio QR Code Generator for Creative Work","description":"Create a QR code that opens your portfolio, lookbook or project page. Print it on business cards, packaging and studio walls.","url":"__SITE_URL__/qr-code-generator/portfolio/","inLanguage":"en-US"}</script>
@@ -64,7 +71,7 @@
   </div>
 </header>
 
-<aside class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
   <div class="mobile-nav-head">
     <span class="header-logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm8-2h3v3h-3v-3zm5 0h3v3h-3v-3zm-5 5h3v3h-3v-3zm5 0h3v3h-3v-3z"/></svg></span><span>__NAME__</span></span>
     <button type="button" class="icon-btn" data-mobile-nav-close aria-label="Close menu" onclick="document.getElementById('mobile-nav').classList.remove('is-open');document.querySelector('[data-nav-scrim]').classList.remove('is-open')">
@@ -85,7 +92,7 @@
     <a class="mobile-nav-link" href="/sign-up.html">Create account</a>
     <a class="btn btn-primary btn-block" href="/sign-up.html" style="margin-top:16px">Get Started Free</a>
   </div>
-</aside>
+</nav>
 
 <section class="section-tight">
   <div class="container">
@@ -128,10 +135,40 @@
   </div>
 </section>
 
+
+<section class="section-tight">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Worked example</span>
+      <h2>Portfolio QR code parameter examples</h2>
+    </div>
+    <div class="tprose"><p>In the Portfolio editor, Point at the work sets the payload and Print for the viewing distance decides where the printed piece goes. Between them, Keep the code understated controls the look. The rows keep the editor's own field names so you can follow the same order on the next code you make.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Parameter</th><th>Example value</th><th>Field check</th></tr></thead>
+      <tbody><tr><th scope="row">Point at the work</th><td>Use the address of the page holding the projects. Keep it stable as you add pieces.</td><td>Field check: Is a portfolio QR code free?.</td></tr><tr><th scope="row">Keep the code understated</th><td>Beside photography, a simple code reads better than a designed one.</td><td>Field check: Should I use a short link for my.</td></tr><tr><th scope="row">Print for the viewing distance</th><td>Wall signage is read from across a room and needs a much larger code than a</td><td>Field check: How big does a wall-mounted portfolio code need.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Deployment check</span>
+      <h2>Portfolio QR code compatibility</h2>
+    </div>
+    <div class="tprose"><p>The claims checked here are Work on the phone, Always current and Works with any portfolio host. When a Portfolio QR code moves from the preview to a wall or a packet, those are the claims that get tested. The neighbour column points at gallery and vcard, where the same check is made under different conditions.</p><p>A field note for Portfolio: A portfolio QR code opens a gallery of your work. The phone becomes. The question “Should I use a short link for my portfolio?” comes up after the first print, and the answer starts with Only if the address is long. Otherwise a direct link. Keep gallery and vcard nearby when the destination changes.</p><p>Do not separate How big does a wall-mounted portfolio code need to be? from the Always current claim: for Portfolio, they describe the same decision seen from two sides. For a wall read from two metres, 10 cm square is a is the practical rule. Revisit it after Point at the work, and again before the Print for the viewing distance step, because the destination may have moved in between.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Check</th><th>Field result</th><th>Where it applies</th></tr></thead>
+      <tbody><tr><th scope="row">Work on the phone</th><td>The best screen for images is the one in a visitor's hand.</td><td>Neighbour: Gallery. Question: Should I use a short link for.</td></tr><tr><th scope="row">Always current</th><td>Add new projects without reprinting.</td><td>Neighbour: Vcard. Question: How big does a wall-mounted portfolio code.</td></tr><tr><th scope="row">Works with any portfolio host</th><td>The code only needs a URL.</td><td>Neighbour: Link. Question: Can I track how many people view.</td></tr><tr><th scope="row">Is a portfolio QR code free?</th><td>Yes.</td><td>Verify at the gallery stage.</td></tr><tr><th scope="row">Should I use a short link for my portfolio?</th><td>Only if the address is long. Otherwise a direct link is simpler and keeps the</td><td>Verify at the gallery stage.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+
 <section class="section-tight">
   <div class="container">
     <div class="section-head"><h2>Related QR code types</h2></div>
-    <div class="related-grid"><a class="related-link" href="__SITE_URL__/qr-code-generator/gallery/">Gallery</a><a class="related-link" href="__SITE_URL__/qr-code-generator/vcard/">Vcard</a><a class="related-link" href="__SITE_URL__/qr-code-generator/link/">Link</a><a class="related-link" href="__SITE_URL__/qr-code-generator/pdf/">Pdf</a></div>
+    <div class="related-grid"><a class="related-link" href="/qr-code-generator/gallery/">Gallery</a><a class="related-link" href="/qr-code-generator/vcard/">Vcard</a><a class="related-link" href="/qr-code-generator/link/">Link</a><a class="related-link" href="/qr-code-generator/pdf/">Pdf</a></div>
   </div>
 </section>
 
@@ -149,6 +186,25 @@
       <p>Design it, download it and put it in front of people. No account, no credit card.</p>
       <a class="btn btn-primary btn-lg" href="__SITE_URL__/qr-code-generator/?type=portfolio">Create your Portfolio QR code</a>
     </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Page summary</span>
+      <h2>What this page covers: Free Portfolio QR Code Generator for Creative Work</h2>
+    </div>
+    <div class="tprose">
+      <p>Create a QR code that opens your portfolio, lookbook or project page. Print it on business cards, packaging and studio walls. The guidance here is arranged around What a Portfolio QR code is and how it works, Make your Portfolio QR code in three steps, What you get, Portfolio QR code parameter examples, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use.</p>
+      <p>The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform.</p>
+    </div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Section</th><th>What it says here</th><th>When to use it</th></tr></thead>
+      <tbody><tr><th scope="row">What a Portfolio QR code is and how it works</th><td>A portfolio QR code opens a gallery of your work. The phone becomes the display, which is what makes it useful on physical material.</td><td>Read this part of Free Portfolio QR Code Generator for Creative before choosing a format for qr code generator/portfolio.</td></tr><tr><th scope="row">Make your Portfolio QR code in three steps</th><td>Use the address of the page holding the projects. Keep it stable as you add pieces.</td><td>Read this part of Free Portfolio QR Code Generator for Creative before choosing a format for qr code generator/portfolio.</td></tr><tr><th scope="row">What you get</th><td>The best screen for images is the one in a visitor's hand.</td><td>Read this part of Free Portfolio QR Code Generator for Creative before choosing a format for qr code generator/portfolio.</td></tr><tr><th scope="row">Portfolio QR code parameter examples</th><td>In the Portfolio editor, Point at the work sets the payload and Print for the viewing distance decides where the printed piece goes. Between</td><td>Read this part of Free Portfolio QR Code Generator for Creative before choosing a format for qr code generator/portfolio.</td></tr><tr><th scope="row">Portfolio QR code compatibility</th><td>The claims checked here are Work on the phone, Always current and Works with any portfolio host. When a Portfolio QR code moves from</td><td>Read this part of Free Portfolio QR Code Generator for Creative before choosing a format for qr code generator/portfolio.</td></tr><tr><th scope="row">Related QR code types</th><td>Gallery Vcard Link Pdf</td><td>Read this part of Free Portfolio QR Code Generator for Creative before choosing a format for qr code generator/portfolio.</td></tr></tbody>
+    </table></div>
+    <p class="field-hint">Browse the full set of content types from the <a href="/qr-code-generator/">QR code generator index</a> or the <a href="/barcode-generator/">barcode generator index</a>.</p>
+    <p class="field-hint">While reading Free Portfolio QR Code Generator for Creative Work, you may also want <a href="/legal/report-abuse.html">Report abuse</a> · <a href="/affiliate-program.html">Affiliate program</a> · <a href="/legal/terms-of-service.html">Terms of service</a> · <a href="/sign-in.html">Sign in to your workspace</a>.</p>
   </div>
 </section>
 
@@ -174,7 +230,6 @@
       <span>Built for creators, marketing teams and small businesses worldwide.</span>
     </div>
   </div>
-</footer>
 
 <button type="button" class="support-bubble" data-support-toggle aria-label="Support" aria-expanded="false">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.5 8.5 0 01-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 013.5 11a8.5 8.5 0 018.5-8.5 8.4 8.4 0 018.9 8z"/></svg>
@@ -188,5 +243,6 @@
     <button class="btn btn-primary btn-block" type="submit">Send message</button>
   </form>
 </div>
+</footer>
 
 <script src="../../assets/js/app.js"></script>

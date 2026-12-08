@@ -8,7 +8,7 @@
 window.SITE_CONFIG = {
   "siteUrl": "__SITE_URL__",
   "brandName": "__NAME__",
-  "brandShort": "__BRAND_SHORT__",
+  "brandShort": "__NAME__",
   "defaultLocale": "en-US",
   "contactEmail": "__CONTACT_EMAIL__",
   "demoAccounts": [
@@ -23,5 +23,5 @@ window.SITE_CONFIG = {
       "role": "member"
     }
   ],
-  "themeStorageKey": "qra-theme"
+  "themeStorageKey": "qrcode-theme"
 };

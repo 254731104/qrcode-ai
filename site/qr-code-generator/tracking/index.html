@@ -27,6 +27,13 @@
 <link rel="stylesheet" href="../../assets/css/site.css">
 <link rel="stylesheet" href="../../assets/css/types.css">
 <script src="../../assets/js/site-config.js"></script>
+<script src="../../assets/js/i18n.js"></script>
+<script defer src="../../assets/i18n/en-US.js"></script>
+<script defer src="../../assets/i18n/zh-CN.js"></script>
+<script defer src="../../assets/i18n/es.js"></script>
+<script defer src="../../assets/i18n/fr.js"></script>
+<script defer src="../../assets/i18n/ar.js"></script>
+<script defer src="../../assets/i18n/hi.js"></script>
 <script src="../../assets/js/brand-fill.js"></script>
 <script>(function(){var t=null;try{t=localStorage.getItem("qrcode-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Free QR Code Scan Tracking and Analytics","description":"Track how many people scan your QR codes, where they are and on what device. Dynamic codes with live analytics.","url":"__SITE_URL__/qr-code-generator/tracking/","inLanguage":"en-US"}</script>
@@ -64,7 +71,7 @@
   </div>
 </header>
 
-<aside class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
   <div class="mobile-nav-head">
     <span class="header-logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm8-2h3v3h-3v-3zm5 0h3v3h-3v-3zm-5 5h3v3h-3v-3zm5 0h3v3h-3v-3z"/></svg></span><span>__NAME__</span></span>
     <button type="button" class="icon-btn" data-mobile-nav-close aria-label="Close menu" onclick="document.getElementById('mobile-nav').classList.remove('is-open');document.querySelector('[data-nav-scrim]').classList.remove('is-open')">
@@ -85,7 +92,7 @@
     <a class="mobile-nav-link" href="/sign-up.html">Create account</a>
     <a class="btn btn-primary btn-block" href="/sign-up.html" style="margin-top:16px">Get Started Free</a>
   </div>
-</aside>
+</nav>
 
 <section class="section-tight">
   <div class="container">
@@ -128,10 +135,40 @@
   </div>
 </section>
 
+
+<section class="section-tight">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Worked example</span>
+      <h2>Scan Tracking QR code parameter examples</h2>
+    </div>
+    <div class="tprose"><p>The Scan Tracking example is anchored in Any campaign where the code is on something physical — packaging. Its three parameters are Create a dynamic code, Place it and let it run and Read the report; each one is visible in the editor before export. Reading the rows in that sequence makes it obvious which change would require a new print.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Parameter</th><th>Example value</th><th>Field check</th></tr></thead>
+      <tbody><tr><th scope="row">Create a dynamic code</th><td>Dynamic codes store the destination behind a link, which is what makes the scan recordable.</td><td>Field check: Do I collect personal data about scanners?.</td></tr><tr><th scope="row">Place it and let it run</th><td>Each read is logged against the code, so separate codes give separate numbers.</td><td>Field check: What is a unique visitor in these reports?.</td></tr><tr><th scope="row">Read the report</th><td>Look at the totals first, then the country and device split to see who is actually</td><td>Field check: Does a scan mean a page visit?.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Deployment check</span>
+      <h2>Scan Tracking QR code compatibility</h2>
+    </div>
+    <div class="tprose"><p>Compatibility for Scan Tracking is not abstract: it means Scan counts over time still holds after the code is placed, Country and device mix survives the chosen material, and Per-code comparison matches the destination on the other end. The link comparison is the quickest way to spot a wrong choice.</p><p>A field note for Scan Tracking: Scan tracking records each read of a dynamic code: the count, the time,. The question “What is a unique visitor in these reports?” comes up after the first print, and the answer starts with A rotating daily identifier, not a distinct person. The same. Keep utm and link nearby when the destination changes.</p><p>The next check for Scan Tracking is “Does a scan mean a page visit?”. Its answer begins A scan is the code being read. The page may not, which is why the Scan counts over time row above is placed before the Read the report step. A utm code can be judged on the same point, but the answer for Scan Tracking has to hold on the material you actually print.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Check</th><th>Field result</th><th>Where it applies</th></tr></thead>
+      <tbody><tr><th scope="row">Scan counts over time</th><td>See when a placement works, not just if it ever did.</td><td>Neighbour: Utm. Question: What is a unique visitor in these.</td></tr><tr><th scope="row">Country and device mix</th><td>Know where the audience is and what they scan with.</td><td>Neighbour: Link. Question: Does a scan mean a page visit?.</td></tr><tr><th scope="row">Per-code comparison</th><td>Which artwork actually brings traffic.</td><td>Neighbour: Shortener. Question: How long do tracking records last?.</td></tr><tr><th scope="row">Do I collect personal data about scanners?</th><td>You see aggregate signals — country, device class, time, referrer, any UTM parameters you attached.</td><td>Verify at the utm stage.</td></tr><tr><th scope="row">What is a unique visitor in these reports?</th><td>A rotating daily identifier, not a distinct person. The same phone appears as a new</td><td>Verify at the utm stage.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+
 <section class="section-tight">
   <div class="container">
     <div class="section-head"><h2>Related QR code types</h2></div>
-    <div class="related-grid"><a class="related-link" href="__SITE_URL__/qr-code-generator/utm/">Utm</a><a class="related-link" href="__SITE_URL__/qr-code-generator/link/">Link</a><a class="related-link" href="__SITE_URL__/qr-code-generator/shortener/">Shortener</a><a class="related-link" href="__SITE_URL__/qr-code-generator/menu/">Menu</a></div>
+    <div class="related-grid"><a class="related-link" href="/qr-code-generator/utm/">Utm</a><a class="related-link" href="/qr-code-generator/link/">Link</a><a class="related-link" href="/qr-code-generator/shortener/">Shortener</a><a class="related-link" href="/qr-code-generator/menu/">Menu</a></div>
   </div>
 </section>
 
@@ -149,6 +186,25 @@
       <p>Design it, download it and put it in front of people. No account, no credit card.</p>
       <a class="btn btn-primary btn-lg" href="__SITE_URL__/qr-code-generator/?type=tracking">Create your Scan Tracking QR code</a>
     </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Page summary</span>
+      <h2>What this page covers: Free QR Code Scan Tracking and Analytics</h2>
+    </div>
+    <div class="tprose">
+      <p>Track how many people scan your QR codes, where they are and on what device. Dynamic codes with live analytics. The guidance here is arranged around What a Scan Tracking QR code is and how it works, Make your Scan Tracking QR code in three steps, What you get, Scan Tracking QR code parameter examples, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use.</p>
+      <p>The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform.</p>
+    </div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Section</th><th>What it says here</th><th>When to use it</th></tr></thead>
+      <tbody><tr><th scope="row">What a Scan Tracking QR code is and how it works</th><td>Scan tracking records each read of a dynamic code: the count, the time, the country, the device class and the referrer. It answers the</td><td>Read this part of Free QR Code Scan Tracking and Analytics before choosing a format for qr code generator/tracking.</td></tr><tr><th scope="row">Make your Scan Tracking QR code in three steps</th><td>Dynamic codes store the destination behind a link, which is what makes the scan recordable.</td><td>Read this part of Free QR Code Scan Tracking and Analytics before choosing a format for qr code generator/tracking.</td></tr><tr><th scope="row">What you get</th><td>See when a placement works, not just if it ever did.</td><td>Read this part of Free QR Code Scan Tracking and Analytics before choosing a format for qr code generator/tracking.</td></tr><tr><th scope="row">Scan Tracking QR code parameter examples</th><td>The Scan Tracking example is anchored in Any campaign where the code is on something physical — packaging. Its three parameters are Create a</td><td>Read this part of Free QR Code Scan Tracking and Analytics before choosing a format for qr code generator/tracking.</td></tr><tr><th scope="row">Scan Tracking QR code compatibility</th><td>Compatibility for Scan Tracking is not abstract: it means Scan counts over time still holds after the code is placed, Country and device mix</td><td>Read this part of Free QR Code Scan Tracking and Analytics before choosing a format for qr code generator/tracking.</td></tr><tr><th scope="row">Related QR code types</th><td>Utm Link Shortener Menu</td><td>Read this part of Free QR Code Scan Tracking and Analytics before choosing a format for qr code generator/tracking.</td></tr></tbody>
+    </table></div>
+    <p class="field-hint">Browse the full set of content types from the <a href="/qr-code-generator/">QR code generator index</a> or the <a href="/barcode-generator/">barcode generator index</a>.</p>
+    <p class="field-hint">While reading Free QR Code Scan Tracking and Analytics, you may also want <a href="/legal/privacy-policy.html">Privacy policy</a> · <a href="/legal/affiliate-program-terms.html">Affiliate terms</a> · <a href="/dashboard.html">Workspace dashboard</a> · <a href="/legal/dpa.html">Data processing agreement</a>.</p>
   </div>
 </section>
 
@@ -174,7 +230,6 @@
       <span>Built for creators, marketing teams and small businesses worldwide.</span>
     </div>
   </div>
-</footer>
 
 <button type="button" class="support-bubble" data-support-toggle aria-label="Support" aria-expanded="false">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.5 8.5 0 01-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 013.5 11a8.5 8.5 0 018.5-8.5 8.4 8.4 0 018.9 8z"/></svg>
@@ -188,5 +243,6 @@
     <button class="btn btn-primary btn-block" type="submit">Send message</button>
   </form>
 </div>
+</footer>
 
 <script src="../../assets/js/app.js"></script>

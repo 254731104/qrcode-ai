@@ -27,6 +27,13 @@
 <link rel="stylesheet" href="../../assets/css/site.css">
 <link rel="stylesheet" href="../../assets/css/types.css">
 <script src="../../assets/js/site-config.js"></script>
+<script src="../../assets/js/i18n.js"></script>
+<script defer src="../../assets/i18n/en-US.js"></script>
+<script defer src="../../assets/i18n/zh-CN.js"></script>
+<script defer src="../../assets/i18n/es.js"></script>
+<script defer src="../../assets/i18n/fr.js"></script>
+<script defer src="../../assets/i18n/ar.js"></script>
+<script defer src="../../assets/i18n/hi.js"></script>
 <script src="../../assets/js/brand-fill.js"></script>
 <script>(function(){var t=null;try{t=localStorage.getItem("qrcode-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Free Ticket QR Code Generator for Events and Appointments","description":"Create a ticket QR code for event entry, appointments and bookings. Print it on cards, tickets and wristbands.","url":"__SITE_URL__/qr-code-generator/ticket/","inLanguage":"en-US"}</script>
@@ -64,7 +71,7 @@
   </div>
 </header>
 
-<aside class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
   <div class="mobile-nav-head">
     <span class="header-logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm8-2h3v3h-3v-3zm5 0h3v3h-3v-3zm-5 5h3v3h-3v-3zm5 0h3v3h-3v-3z"/></svg></span><span>__NAME__</span></span>
     <button type="button" class="icon-btn" data-mobile-nav-close aria-label="Close menu" onclick="document.getElementById('mobile-nav').classList.remove('is-open');document.querySelector('[data-nav-scrim]').classList.remove('is-open')">
@@ -85,7 +92,7 @@
     <a class="mobile-nav-link" href="/sign-up.html">Create account</a>
     <a class="btn btn-primary btn-block" href="/sign-up.html" style="margin-top:16px">Get Started Free</a>
   </div>
-</aside>
+</nav>
 
 <section class="section-tight">
   <div class="container">
@@ -128,10 +135,40 @@
   </div>
 </section>
 
+
+<section class="section-tight">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Worked example</span>
+      <h2>Ticket QR code parameter examples</h2>
+    </div>
+    <div class="tprose"><p>The Ticket example is anchored in Event admission, restaurant bookings, clinic appointments and equipment hire. The reference. Its three parameters are Create or link the booking record, Design for the carrier and Print and run the check-in test; each one is visible in the editor before export. Reading the rows in that sequence makes it obvious which change would require a new print.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Parameter</th><th>Example value</th><th>Field check</th></tr></thead>
+      <tbody><tr><th scope="row">Create or link the booking record</th><td>The code needs something to validate against — a ticket system, a booking page or a</td><td>Field check: Is a ticket QR code free?.</td></tr><tr><th scope="row">Design for the carrier</th><td>On a wristband, keep it simple. On a card, you can add the event name and</td><td>Field check: Do I need ticketing software?.</td></tr><tr><th scope="row">Print and run the check-in test</th><td>Scan several in a row to confirm the scanner keeps up.</td><td>Field check: Can one ticket be used twice?.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Deployment check</span>
+      <h2>Ticket QR code compatibility</h2>
+    </div>
+    <div class="tprose"><p>Compatibility for Ticket is not abstract: it means Validation-ready still holds after the code is placed, Durable carriers survives the chosen material, and Faster admission matches the destination on the other end. The form comparison is the quickest way to spot a wrong choice.</p><p>A field note for Ticket: A ticket QR code carries a booking reference or a check-in link. Scanning. The question “Do I need ticketing software?” comes up after the first print, and the answer starts with You need something to validate against. A simple spreadsheet plus. Keep event and form nearby when the destination changes.</p><p>The next check for Ticket is “Can one ticket be used twice?”. Its answer begins That is decided by the validation system, not the code. Mark, which is why the Validation-ready row above is placed before the Print and run the check-in test step. A event code can be judged on the same point, but the answer for Ticket has to hold on the material you actually print.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Check</th><th>Field result</th><th>Where it applies</th></tr></thead>
+      <tbody><tr><th scope="row">Validation-ready</th><td>The code carries a reference the organiser checks.</td><td>Neighbour: Event. Question: Do I need ticketing software?.</td></tr><tr><th scope="row">Durable carriers</th><td>Works on wristbands, cards and stickers.</td><td>Neighbour: Form. Question: Can one ticket be used twice?.</td></tr><tr><th scope="row">Faster admission</th><td>No lists, no manual searching.</td><td>Neighbour: Vcard. Question: Will the code work on a wristband?.</td></tr><tr><th scope="row">Is a ticket QR code free?</th><td>Yes.</td><td>Verify at the event stage.</td></tr><tr><th scope="row">Do I need ticketing software?</th><td>You need something to validate against. A simple spreadsheet plus a scanner works for small</td><td>Verify at the event stage.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+
 <section class="section-tight">
   <div class="container">
     <div class="section-head"><h2>Related QR code types</h2></div>
-    <div class="related-grid"><a class="related-link" href="__SITE_URL__/qr-code-generator/event/">Event</a><a class="related-link" href="__SITE_URL__/qr-code-generator/form/">Form</a><a class="related-link" href="__SITE_URL__/qr-code-generator/vcard/">Vcard</a><a class="related-link" href="__SITE_URL__/qr-code-generator/link/">Link</a></div>
+    <div class="related-grid"><a class="related-link" href="/qr-code-generator/event/">Event</a><a class="related-link" href="/qr-code-generator/form/">Form</a><a class="related-link" href="/qr-code-generator/vcard/">Vcard</a><a class="related-link" href="/qr-code-generator/link/">Link</a></div>
   </div>
 </section>
 
@@ -149,6 +186,25 @@
       <p>Design it, download it and put it in front of people. No account, no credit card.</p>
       <a class="btn btn-primary btn-lg" href="__SITE_URL__/qr-code-generator/?type=ticket">Create your Ticket QR code</a>
     </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Page summary</span>
+      <h2>What this page covers: Free Ticket QR Code Generator for Events and Appointments</h2>
+    </div>
+    <div class="tprose">
+      <p>Create a ticket QR code for event entry, appointments and bookings. Print it on cards, tickets and wristbands. The guidance here is arranged around What a Ticket QR code is and how it works, Make your Ticket QR code in three steps, What you get, Ticket QR code parameter examples, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use.</p>
+      <p>The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform.</p>
+    </div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Section</th><th>What it says here</th><th>When to use it</th></tr></thead>
+      <tbody><tr><th scope="row">What a Ticket QR code is and how it works</th><td>A ticket QR code carries a booking reference or a check-in link. Scanning presents a code the organiser can validate, or opens the booking</td><td>Read this part of Free Ticket QR Code Generator for Events before choosing a format for qr code generator/ticket.</td></tr><tr><th scope="row">Make your Ticket QR code in three steps</th><td>The code needs something to validate against — a ticket system, a booking page or a list.</td><td>Read this part of Free Ticket QR Code Generator for Events before choosing a format for qr code generator/ticket.</td></tr><tr><th scope="row">What you get</th><td>The code carries a reference the organiser checks.</td><td>Read this part of Free Ticket QR Code Generator for Events before choosing a format for qr code generator/ticket.</td></tr><tr><th scope="row">Ticket QR code parameter examples</th><td>The Ticket example is anchored in Event admission, restaurant bookings, clinic appointments and equipment hire. The reference. Its three parameters are Create or link</td><td>Read this part of Free Ticket QR Code Generator for Events before choosing a format for qr code generator/ticket.</td></tr><tr><th scope="row">Ticket QR code compatibility</th><td>Compatibility for Ticket is not abstract: it means Validation-ready still holds after the code is placed, Durable carriers survives the chosen material, and Faster</td><td>Read this part of Free Ticket QR Code Generator for Events before choosing a format for qr code generator/ticket.</td></tr><tr><th scope="row">Related QR code types</th><td>Event Form Vcard Link</td><td>Read this part of Free Ticket QR Code Generator for Events before choosing a format for qr code generator/ticket.</td></tr></tbody>
+    </table></div>
+    <p class="field-hint">Browse the full set of content types from the <a href="/qr-code-generator/">QR code generator index</a> or the <a href="/barcode-generator/">barcode generator index</a>.</p>
+    <p class="field-hint">While reading Free Ticket QR Code Generator for Events and, you may also want <a href="/legal/dpa.html">Data processing agreement</a> · <a href="/qr-code-art.html">AI QR code art</a> · <a href="/templates.html">Template library</a> · <a href="/legal/license.html">Licence</a>.</p>
   </div>
 </section>
 
@@ -174,7 +230,6 @@
       <span>Built for creators, marketing teams and small businesses worldwide.</span>
     </div>
   </div>
-</footer>
 
 <button type="button" class="support-bubble" data-support-toggle aria-label="Support" aria-expanded="false">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.5 8.5 0 01-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 013.5 11a8.5 8.5 0 018.5-8.5 8.4 8.4 0 018.9 8z"/></svg>
@@ -188,5 +243,6 @@
     <button class="btn btn-primary btn-block" type="submit">Send message</button>
   </form>
 </div>
+</footer>
 
 <script src="../../assets/js/app.js"></script>

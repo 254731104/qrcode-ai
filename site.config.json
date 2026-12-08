@@ -16,7 +16,8 @@
     "activeLocales": [
       "en-US"
     ],
-    "gscFile": "google5aa71d56b18699db.html"
+    "gscFile": "google5aa71d56b18699db.html",
+    "themeStorageKey": "qrcode-theme"
   },
   "adsense": {
     "publisherId": "__ADSENSE_PUBLISHER_ID__",

@@ -12,9 +12,11 @@
   if (!root || !window.Session) return;
 
   var form = root.querySelector("[data-auth-form]");
-  var emailInput = root.querySelector("[data-auth-email]");
-  var nameInput = root.querySelector("[data-auth-name]");
-  var passInput = root.querySelector("[data-auth-pass]");
+  // HTML 使用 id="authEmail"/"authName"/"authPassword"，并非 data-auth-* 属性。
+  // 只按 data 属性查询会得到 null，validate() 读取 .value 时抛错，两个表单全废。
+  var emailInput = root.querySelector("[data-auth-email]") || root.querySelector("#authEmail");
+  var nameInput = root.querySelector("[data-auth-name]") || root.querySelector("#authName");
+  var passInput = root.querySelector("[data-auth-pass]") || root.querySelector("#authPassword");
   var passWrap = root.querySelector("[data-auth-pass-wrap]");
   var submitBtn = root.querySelector("[data-auth-submit]");
   var googleBtn = root.querySelector("[data-auth-google]");

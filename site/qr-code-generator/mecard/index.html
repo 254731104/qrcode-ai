@@ -27,6 +27,13 @@
 <link rel="stylesheet" href="../../assets/css/site.css">
 <link rel="stylesheet" href="../../assets/css/types.css">
 <script src="../../assets/js/site-config.js"></script>
+<script src="../../assets/js/i18n.js"></script>
+<script defer src="../../assets/i18n/en-US.js"></script>
+<script defer src="../../assets/i18n/zh-CN.js"></script>
+<script defer src="../../assets/i18n/es.js"></script>
+<script defer src="../../assets/i18n/fr.js"></script>
+<script defer src="../../assets/i18n/ar.js"></script>
+<script defer src="../../assets/i18n/hi.js"></script>
 <script src="../../assets/js/brand-fill.js"></script>
 <script>(function(){var t=null;try{t=localStorage.getItem("qrcode-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Free MeCard QR Code Generator for Fast Contact Sharing","description":"Create a MeCard QR code that saves a contact to a phone. Lighter than vCard and good for printed cards with limited space.","url":"__SITE_URL__/qr-code-generator/mecard/","inLanguage":"en-US"}</script>
@@ -64,7 +71,7 @@
   </div>
 </header>
 
-<aside class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
   <div class="mobile-nav-head">
     <span class="header-logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm8-2h3v3h-3v-3zm5 0h3v3h-3v-3zm-5 5h3v3h-3v-3zm5 0h3v3h-3v-3z"/></svg></span><span>__NAME__</span></span>
     <button type="button" class="icon-btn" data-mobile-nav-close aria-label="Close menu" onclick="document.getElementById('mobile-nav').classList.remove('is-open');document.querySelector('[data-nav-scrim]').classList.remove('is-open')">
@@ -85,7 +92,7 @@
     <a class="mobile-nav-link" href="/sign-up.html">Create account</a>
     <a class="btn btn-primary btn-block" href="/sign-up.html" style="margin-top:16px">Get Started Free</a>
   </div>
-</aside>
+</nav>
 
 <section class="section-tight">
   <div class="container">
@@ -128,10 +135,40 @@
   </div>
 </section>
 
+
+<section class="section-tight">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Worked example</span>
+      <h2>MeCard QR code parameter examples</h2>
+    </div>
+    <div class="tprose"><p>The MeCard example is anchored in Business cards with a small code area, event badges, product warranty. Its three parameters are Fill in the essential fields, Keep it compact and Print at the size the card allows; each one is visible in the editor before export. Reading the rows in that sequence makes it obvious which change would require a new print.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Parameter</th><th>Example value</th><th>Field check</th></tr></thead>
+      <tbody><tr><th scope="row">Fill in the essential fields</th><td>Name, organisation, phone and email cover almost every printed card.</td><td>Field check: What is the difference between MeCard and vCard?.</td></tr><tr><th scope="row">Keep it compact</th><td>MeCard is shorter than vCard, so the code stays simple and quick to read.</td><td>Field check: Does every phone support MeCard?.</td></tr><tr><th scope="row">Print at the size the card allows</th><td>Around 1.2 cm square is a practical floor for a MeCard code.</td><td>Field check: Why does my MeCard code scan slowly?.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Deployment check</span>
+      <h2>MeCard QR code compatibility</h2>
+    </div>
+    <div class="tprose"><p>Compatibility for MeCard is not abstract: it means Compact payload still holds after the code is placed, Saves straight to the phone survives the chosen material, and Good for small cards matches the destination on the other end. The digital business card comparison is the quickest way to spot a wrong choice.</p><p>A field note for MeCard: A MeCard QR code carries contact details in the MeCard format. It is. The question “Does every phone support MeCard?” comes up after the first print, and the answer starts with Most modern phones do, but support is less universal than. Keep vcard and digital business card nearby when the destination changes.</p><p>The next check for MeCard is “Why does my MeCard code scan slowly?”. Its answer begins Usually the code is too small for the amount of data., which is why the Compact payload row above is placed before the Print at the size the card allows step. A vcard code can be judged on the same point, but the answer for MeCard has to hold on the material you actually print.</p></div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Check</th><th>Field result</th><th>Where it applies</th></tr></thead>
+      <tbody><tr><th scope="row">Compact payload</th><td>Smaller, denser code than a full vCard.</td><td>Neighbour: Vcard. Question: Does every phone support MeCard?.</td></tr><tr><th scope="row">Saves straight to the phone</th><td>The native contact prompt appears.</td><td>Neighbour: Digital Business Card. Question: Why does my MeCard code scan slowly?.</td></tr><tr><th scope="row">Good for small cards</th><td>Fits areas a full vCard will not.</td><td>Neighbour: Event. Question: Should I use MeCard or vCard for.</td></tr><tr><th scope="row">What is the difference between MeCard and vCard?</th><td>MeCard is a simpler, shorter format with fewer optional fields. vCard carries more structure and</td><td>Verify at the vcard stage.</td></tr><tr><th scope="row">Does every phone support MeCard?</th><td>Most modern phones do, but support is less universal than for vCard. If you are</td><td>Verify at the vcard stage.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+
 <section class="section-tight">
   <div class="container">
     <div class="section-head"><h2>Related QR code types</h2></div>
-    <div class="related-grid"><a class="related-link" href="__SITE_URL__/qr-code-generator/vcard/">Vcard</a><a class="related-link" href="__SITE_URL__/qr-code-generator/digital-business-card/">Digital Business Card</a><a class="related-link" href="__SITE_URL__/qr-code-generator/event/">Event</a><a class="related-link" href="__SITE_URL__/qr-code-generator/link/">Link</a></div>
+    <div class="related-grid"><a class="related-link" href="/qr-code-generator/vcard/">Vcard</a><a class="related-link" href="/qr-code-generator/digital-business-card/">Digital Business Card</a><a class="related-link" href="/qr-code-generator/event/">Event</a><a class="related-link" href="/qr-code-generator/link/">Link</a></div>
   </div>
 </section>
 
@@ -149,6 +186,25 @@
       <p>Design it, download it and put it in front of people. No account, no credit card.</p>
       <a class="btn btn-primary btn-lg" href="__SITE_URL__/qr-code-generator/?type=mecard">Create your MeCard QR code</a>
     </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Page summary</span>
+      <h2>What this page covers: Free MeCard QR Code Generator for Fast Contact Sharing</h2>
+    </div>
+    <div class="tprose">
+      <p>Create a MeCard QR code that saves a contact to a phone. Lighter than vCard and good for printed cards with limited space. The guidance here is arranged around What a MeCard QR code is and how it works, Make your MeCard QR code in three steps, What you get, MeCard QR code parameter examples, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use.</p>
+      <p>The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform.</p>
+    </div>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Section</th><th>What it says here</th><th>When to use it</th></tr></thead>
+      <tbody><tr><th scope="row">What a MeCard QR code is and how it works</th><td>A MeCard QR code carries contact details in the MeCard format. It is a leaner relative of vCard, holding the fields that matter for</td><td>Read this part of Free MeCard QR Code Generator for Fast before choosing a format for qr code generator/mecard.</td></tr><tr><th scope="row">Make your MeCard QR code in three steps</th><td>Name, organisation, phone and email cover almost every printed card.</td><td>Read this part of Free MeCard QR Code Generator for Fast before choosing a format for qr code generator/mecard.</td></tr><tr><th scope="row">What you get</th><td>Smaller, denser code than a full vCard.</td><td>Read this part of Free MeCard QR Code Generator for Fast before choosing a format for qr code generator/mecard.</td></tr><tr><th scope="row">MeCard QR code parameter examples</th><td>The MeCard example is anchored in Business cards with a small code area, event badges, product warranty. Its three parameters are Fill in the</td><td>Read this part of Free MeCard QR Code Generator for Fast before choosing a format for qr code generator/mecard.</td></tr><tr><th scope="row">MeCard QR code compatibility</th><td>Compatibility for MeCard is not abstract: it means Compact payload still holds after the code is placed, Saves straight to the phone survives the</td><td>Read this part of Free MeCard QR Code Generator for Fast before choosing a format for qr code generator/mecard.</td></tr><tr><th scope="row">Related QR code types</th><td>Vcard Digital Business Card Event Link</td><td>Read this part of Free MeCard QR Code Generator for Fast before choosing a format for qr code generator/mecard.</td></tr></tbody>
+    </table></div>
+    <p class="field-hint">Browse the full set of content types from the <a href="/qr-code-generator/">QR code generator index</a> or the <a href="/barcode-generator/">barcode generator index</a>.</p>
+    <p class="field-hint">While reading Free MeCard QR Code Generator for Fast Contact, you may also want <a href="/templates.html">Template library</a> · <a href="/legal/license.html">Licence</a> · <a href="/features.html">Platform features</a> · <a href="/contact.html">Contact the team</a>.</p>
   </div>
 </section>
 
@@ -174,7 +230,6 @@
       <span>Built for creators, marketing teams and small businesses worldwide.</span>
     </div>
   </div>
-</footer>
 
 <button type="button" class="support-bubble" data-support-toggle aria-label="Support" aria-expanded="false">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.5 8.5 0 01-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 013.5 11a8.5 8.5 0 018.5-8.5 8.4 8.4 0 018.9 8z"/></svg>
@@ -188,5 +243,6 @@
     <button class="btn btn-primary btn-block" type="submit">Send message</button>
   </form>
 </div>
+</footer>
 
 <script src="../../assets/js/app.js"></script>
