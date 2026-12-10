@@ -1,4 +1,0 @@
-# ads.txt — QRCode AI
-# 尚未接入广告。开通 Google AdSense 后在 site.config.json 中填入
-# publisherId 并把 adsense.enabled 改为 true，重新运行 build_seo.py
-# 即写入真实授权行。此占位文件不含任何第三方发布商 ID。
