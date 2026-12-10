@@ -125,7 +125,7 @@
 
     "home.compare.title": "हमारी तुलना",
     "home.compare.feature": "सुविधा",
-    "home.compare.us": "__NAME__",
+    "home.compare.us": "__BRAND__",
     "home.compare.them1": "सामान्य मुफ़्त टूल",
     "home.compare.them2": "पेड प्लेटफ़ॉर्म",
     "home.compare.them3": "कस्टम विकास",
@@ -175,7 +175,7 @@
     "footer.links.reportAbuse": "दुरुपयोग रिपोर्ट करें",
     "footer.links.affiliateTerms": "एफ़िलिएट शर्तें",
     "footer.links.allTools": "सभी टूल",
-    "footer.copyright": "© {year} __NAME__. सर्वाधिकार सुरक्षित।",
+    "footer.copyright": "© {year} __BRAND__. सर्वाधिकार सुरक्षित।",
 
     "auth.signIn.title": "वापस स्वागत है",
     "auth.signIn.sub": "अपने कोड और विश्लेषण प्रबंधित करने के लिए साइन इन करें।",

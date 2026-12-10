@@ -125,7 +125,7 @@
 
     "home.compare.title": "Notre comparatif",
     "home.compare.feature": "Fonctionnalité",
-    "home.compare.us": "__NAME__",
+    "home.compare.us": "__BRAND__",
     "home.compare.them1": "Outil gratuit courant",
     "home.compare.them2": "Plateforme payante",
     "home.compare.them3": "Développement sur mesure",
@@ -175,7 +175,7 @@
     "footer.links.reportAbuse": "Signaler un abus",
     "footer.links.affiliateTerms": "Conditions d'affiliation",
     "footer.links.allTools": "Tous les outils",
-    "footer.copyright": "© {year} __NAME__. Tous droits réservés.",
+    "footer.copyright": "© {year} __BRAND__. Tous droits réservés.",
 
     "auth.signIn.title": "Bon retour",
     "auth.signIn.sub": "Connectez-vous pour gérer vos codes et vos analyses.",

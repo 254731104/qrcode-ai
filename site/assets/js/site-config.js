@@ -6,11 +6,11 @@
    is hardcoded in any other script.
    ========================================================================== */
 window.SITE_CONFIG = {
-  "siteUrl": "__SITE_URL__",
-  "brandName": "__NAME__",
-  "brandShort": "__NAME__",
+  "siteUrl": "https://qrcode-ai-cxz.pages.dev",
+  "brandName": "QRCode AI",
+  "brandShort": "QRCode AI",
   "defaultLocale": "en-US",
-  "contactEmail": "__CONTACT_EMAIL__",
+  "contactEmail": "",
   "demoAccounts": [
     {
       "email": "admin@example.com",

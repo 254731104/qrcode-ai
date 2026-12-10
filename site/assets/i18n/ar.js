@@ -125,7 +125,7 @@
 
     "home.compare.title": "كيف نقارن بالآخرين",
     "home.compare.feature": "الميزة",
-    "home.compare.us": "__NAME__",
+    "home.compare.us": "__BRAND__",
     "home.compare.them1": "أداة مجانية تقليدية",
     "home.compare.them2": "منصة مدفوعة",
     "home.compare.them3": "تطوير مخصص",
@@ -175,7 +175,7 @@
     "footer.links.reportAbuse": "الإبلاغ عن إساءة",
     "footer.links.affiliateTerms": "شروط الشركاء",
     "footer.links.allTools": "كل الأدوات",
-    "footer.copyright": "© {year} __NAME__. جميع الحقوق محفوظة.",
+    "footer.copyright": "© {year} __BRAND__. جميع الحقوق محفوظة.",
 
     "auth.signIn.title": "مرحبًا بعودتك",
     "auth.signIn.sub": "سجّل الدخول لإدارة رموزك وتحليلاتك.",

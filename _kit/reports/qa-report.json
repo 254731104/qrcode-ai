@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:04:58",
+  "generated_at": "2026-12-10T14:20:52",
   "site": "D:\\01 project\\WorkBuddy\\04_海外Niche网站\\51_复刻网站10个\\01 qrcode-ai-new-new\\site",
   "pages": 137,
   "summary": {
@@ -31,14 +31,8 @@
     {
       "rule": "A1",
       "level": "INFO",
-      "msg": "占位符 2725 处 / 5 种，全部可由 site.config.json 统一替换",
-      "detail": [
-        "__NAME__: 1329",
-        "__SITE_URL__: 1239",
-        "__BRAND_TWITTER__: 134",
-        "__BRAND_DESCRIPTION__: 17",
-        "__CONTACT_EMAIL__: 6"
-      ]
+      "msg": "占位符 0 处 / 0 种，全部可由 site.config.json 统一替换",
+      "detail": []
     },
     {
       "rule": "A2",

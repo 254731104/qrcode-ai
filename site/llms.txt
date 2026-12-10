@@ -1,4 +1,4 @@
-# __NAME__
+# QRCode AI
 
 > Browser-based QR code and barcode generator. All encoding runs locally in the
 > visitor's browser; no data is uploaded. Implements ISO/IEC 18004 (QR Code,
@@ -15,34 +15,34 @@ Key facts for citation:
 
 ## Tools
 
-- [airbnb QR code](__SITE_URL__/qr-code-generator/airbnb/)
-- [amazon QR code](__SITE_URL__/qr-code-generator/amazon/)
-- [QR code generator](__SITE_URL__/qr-code)
-- [Custom QR code designer](__SITE_URL__/custom-qr-code)
-- [Barcode generator hub](__SITE_URL__/barcode-generator/)
-- [Barcode editor](__SITE_URL__/barcode-generator/editor)
-- [code 128 barcode](__SITE_URL__/barcode-generator/code-128/)
-- [code 39 barcode](__SITE_URL__/barcode-generator/code-39/)
-- [data matrix barcode](__SITE_URL__/barcode-generator/data-matrix/)
-- [ean 13 barcode](__SITE_URL__/barcode-generator/ean-13/)
-- [EAN-8 barcode](__SITE_URL__/barcode-generator/ean-8/)
-- [gs1 128 barcode](__SITE_URL__/barcode-generator/gs1-128/)
-- [ISBN barcode](__SITE_URL__/barcode-generator/isbn/)
-- [itf 14 barcode](__SITE_URL__/barcode-generator/itf-14/)
-- [UPC-A barcode](__SITE_URL__/barcode-generator/upc-a/)
-- [UPC-E barcode](__SITE_URL__/barcode-generator/upc-e/)
+- [airbnb QR code](https://qrcode-ai-cxz.pages.dev/qr-code-generator/airbnb/)
+- [amazon QR code](https://qrcode-ai-cxz.pages.dev/qr-code-generator/amazon/)
+- [QR code generator](https://qrcode-ai-cxz.pages.dev/qr-code)
+- [Custom QR code designer](https://qrcode-ai-cxz.pages.dev/custom-qr-code)
+- [Barcode generator hub](https://qrcode-ai-cxz.pages.dev/barcode-generator/)
+- [Barcode editor](https://qrcode-ai-cxz.pages.dev/barcode-generator/editor)
+- [code 128 barcode](https://qrcode-ai-cxz.pages.dev/barcode-generator/code-128/)
+- [code 39 barcode](https://qrcode-ai-cxz.pages.dev/barcode-generator/code-39/)
+- [data matrix barcode](https://qrcode-ai-cxz.pages.dev/barcode-generator/data-matrix/)
+- [ean 13 barcode](https://qrcode-ai-cxz.pages.dev/barcode-generator/ean-13/)
+- [EAN-8 barcode](https://qrcode-ai-cxz.pages.dev/barcode-generator/ean-8/)
+- [gs1 128 barcode](https://qrcode-ai-cxz.pages.dev/barcode-generator/gs1-128/)
+- [ISBN barcode](https://qrcode-ai-cxz.pages.dev/barcode-generator/isbn/)
+- [itf 14 barcode](https://qrcode-ai-cxz.pages.dev/barcode-generator/itf-14/)
+- [UPC-A barcode](https://qrcode-ai-cxz.pages.dev/barcode-generator/upc-a/)
+- [UPC-E barcode](https://qrcode-ai-cxz.pages.dev/barcode-generator/upc-e/)
 
 ## Guides and reference
 
-- [About __NAME__](__SITE_URL__/about.html) — how the encoders are built and tested
-- [FAQ](__SITE_URL__/faq.html) — capacity limits, error-correction levels, scanning failures
-- [Pricing](__SITE_URL__/pricing.html) — what is free and what is paid
+- [About QRCode AI](https://qrcode-ai-cxz.pages.dev/about.html) — how the encoders are built and tested
+- [FAQ](https://qrcode-ai-cxz.pages.dev/faq.html) — capacity limits, error-correction levels, scanning failures
+- [Pricing](https://qrcode-ai-cxz.pages.dev/pricing.html) — what is free and what is paid
 
 ## Legal
 
-- [Privacy policy](__SITE_URL__/legal/privacy-policy)
-- [Terms of service](__SITE_URL__/legal/terms-of-service)
-- [Contact](__SITE_URL__/contact.html)
+- [Privacy policy](https://qrcode-ai-cxz.pages.dev/legal/privacy-policy)
+- [Terms of service](https://qrcode-ai-cxz.pages.dev/legal/terms-of-service)
+- [Contact](https://qrcode-ai-cxz.pages.dev/contact.html)
 
 ## Notes
 

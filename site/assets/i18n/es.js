@@ -125,7 +125,7 @@
 
     "home.compare.title": "Cómo nos comparamos",
     "home.compare.feature": "Función",
-    "home.compare.us": "__NAME__",
+    "home.compare.us": "__BRAND__",
     "home.compare.them1": "Herramienta gratuita típica",
     "home.compare.them2": "Plataforma de pago",
     "home.compare.them3": "Desarrollo a medida",
@@ -175,7 +175,7 @@
     "footer.links.reportAbuse": "Reportar abuso",
     "footer.links.affiliateTerms": "Términos de afiliados",
     "footer.links.allTools": "Todas las herramientas",
-    "footer.copyright": "© {year} __NAME__. Todos los derechos reservados.",
+    "footer.copyright": "© {year} __BRAND__. Todos los derechos reservados.",
 
     "auth.signIn.title": "Bienvenido de nuevo",
     "auth.signIn.sub": "Inicia sesión para gestionar tus códigos y tu analítica.",

@@ -1,16 +1,16 @@
 {
   "_README": "上线前必改清单见 site/_LAUNCH_CHECKLIST.md。所有含 __ 占位符的值都要替换成真实值。",
   "brand": {
-    "name": "__NAME__",
-    "shortName": "__NAME__",
-    "tagline": "__BRAND_TAGLINE__",
-    "description": "__BRAND_DESCRIPTION__",
-    "twitterHandle": "__BRAND_TWITTER__",
+    "name": "QRCode AI",
+    "shortName": "QRCode AI",
+    "tagline": "AI-Powered QR Codes, Beautifully Simple",
+    "description": "Free QR code generator online with logo, brand colors and scan analytics. Create codes for links, WiFi, PDFs and contact cards, then export PNG, SVG or EPS.",
+    "twitterHandle": "",
     "ogImage": "assets/img/brand-og-image.jpg",
     "logoSvg": "assets/img/logo.svg"
   },
   "site": {
-    "url": "__SITE_URL__",
+    "url": "https://qrcode-ai-cxz.pages.dev",
     "localePrefix": true,
     "defaultLocale": "en-US",
     "activeLocales": [
@@ -20,17 +20,17 @@
     "themeStorageKey": "qrcode-theme"
   },
   "adsense": {
-    "publisherId": "__ADSENSE_PUBLISHER_ID__",
+    "publisherId": "",
     "enabled": false,
     "_note": "enabled=false 时 build_seo.py 不写 ads.txt。开通后填入自己的 pub- 开头 ID 并置 true。"
   },
   "affiliate": {
-    "commissionPercent": "__AFFILIATE_COMMISSION__"
+    "commissionPercent": "0"
   },
   "legal": {
-    "companyName": "__LEGAL_COMPANY__",
-    "registeredAddress": "__LEGAL_ADDRESS__",
-    "contactEmail": "__CONTACT_EMAIL__"
+    "companyName": "",
+    "registeredAddress": "",
+    "contactEmail": ""
   },
   "pricing": {
     "_note": "真实定价见原站 odin.qrcode-ai.com/premium/pricing 实测值，已按真实档位建模。",

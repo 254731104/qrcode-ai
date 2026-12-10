@@ -66,4 +66,4 @@ Disallow: /
 User-agent: Bytespider
 Disallow: /
 
-Sitemap: __SITE_URL__/sitemap.xml
+Sitemap: https://qrcode-ai-cxz.pages.dev/sitemap.xml

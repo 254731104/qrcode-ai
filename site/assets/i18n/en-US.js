@@ -133,7 +133,7 @@
     /* ----------------------------------------------------------- compare */
     "home.compare.title": "How we compare",
     "home.compare.feature": "Feature",
-    "home.compare.us": "__NAME__",
+    "home.compare.us": "__BRAND__",
     "home.compare.them1": "Typical free tool",
     "home.compare.them2": "Paid platform",
     "home.compare.them3": "Agency build",
@@ -186,7 +186,7 @@
     "footer.links.reportAbuse": "Report abuse",
     "footer.links.affiliateTerms": "Affiliate terms",
     "footer.links.allTools": "All tools",
-    "footer.copyright": "© {year} __NAME__. All rights reserved.",
+    "footer.copyright": "© {year} __BRAND__. All rights reserved.",
 
     /* -------------------------------------------------------------- auth */
     "auth.signIn.title": "Welcome back",

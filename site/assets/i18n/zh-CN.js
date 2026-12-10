@@ -125,7 +125,7 @@
 
     "home.compare.title": "横向对比",
     "home.compare.feature": "功能",
-    "home.compare.us": "__NAME__",
+    "home.compare.us": "__BRAND__",
     "home.compare.them1": "常见免费工具",
     "home.compare.them2": "付费平台",
     "home.compare.them3": "外包定制",
@@ -175,7 +175,7 @@
     "footer.links.reportAbuse": "举报滥用",
     "footer.links.affiliateTerms": "联盟条款",
     "footer.links.allTools": "全部工具",
-    "footer.copyright": "© {year} __NAME__。保留所有权利。",
+    "footer.copyright": "© {year} __BRAND__。保留所有权利。",
 
     "auth.signIn.title": "欢迎回来",
     "auth.signIn.sub": "登录后管理你的码与数据。",

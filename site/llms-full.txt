@@ -1,14 +1,14 @@
 
 
-===== __SITE_URL__/about.html =====
-About __NAME__ — a browser-based QR and barcode studio 
+===== https://qrcode-ai-cxz.pages.dev/about.html =====
+About QRCode AI — a browser-based QR and barcode studio 
  Skip to content 
  About 
- About __NAME__ 
+ About QRCode AI 
  A browser-based QR code and barcode studio. No account, no upload,
  no watermark — every code is generated on your own device. 
  What we actually do 
- __NAME__ turns a piece of data — a URL, a Wi-Fi password, a vCard, a payment
+ QRCode AI turns a piece of data — a URL, a Wi-Fi password, a vCard, a payment
  request, a barcode value — into a scannable image. You type or paste the data,
  pick a style, and download a PNG or SVG. That is the whole product. 
  There is no server round-trip in that sentence. The encoding happens in
@@ -63,25 +63,25 @@ About __NAME__ — a browser-based QR and barcode studio
  Affiliate links to printing and design services, always labelled. 
  We do not sell encoded data. We cannot, because it never reaches us. 
  Contact 
- Questions, bug reports and removal requests: __CONTACT_EMAIL__ .
+ Questions, bug reports and removal requests:  .
  If a code you generated here does not scan, send the payload and we will
  reproduce it — that is the fastest way to get a fix shipped. 
  Page summary 
- What this page covers: About __NAME__ — a browser-based QR and barcode studio 
- How __NAME__ builds its QR and barcode encoders, how every code is verified with an independent decoder, and what the site does with your data. The guidance here is arranged around What we actually do, Why the encoder is written from the specification, How we verify a code is actually scannable, Who this is for, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
+ What this page covers: About QRCode AI — a browser-based QR and barcode studio 
+ How QRCode AI builds its QR and barcode encoders, how every code is verified with an independent decoder, and what the site does with your data. The guidance here is arranged around What we actually do, Why the encoder is written from the specification, How we verify a code is actually scannable, Who this is for, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
  The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform. 
  Section What it says here When to use it 
- What we actually do __NAME__ turns a piece of data — a URL, a Wi-Fi password, a vCard, a payment request, a barcode value — into a scannable Read this part of About __NAME__ — a browser-based QR and before choosing a format for about.html. Why the encoder is written from the specification Most free generators wrap a third-party library. We implemented the encoders directly against the published standards, because the details that break real scanners live Read this part of About __NAME__ — a browser-based QR and before choosing a format for about.html. How we verify a code is actually scannable Generating an image is not proof that a scanner can read it. Our test suite does not stop at “an image appeared”. Every encoder Read this part of About __NAME__ — a browser-based QR and before choosing a format for about.html. Who this is for Restaurants printing table tents. Event organisers putting a check-in code on a badge. Small shops labelling stock with EAN-13. Developers who need a barcode Read this part of About __NAME__ — a browser-based QR and before choosing a format for about.html. What is free and what is not Creating a static code and downloading it is free, without a limit that resets or a watermark that appears after the third download. A Read this part of About __NAME__ — a browser-based QR and before choosing a format for about.html. How the site is funded We do not sell encoded data. We cannot, because it never reaches us. Read this part of About __NAME__ — a browser-based QR and before choosing a format for about.html. 
+ What we actually do QRCode AI turns a piece of data — a URL, a Wi-Fi password, a vCard, a payment request, a barcode value — into a scannable Read this part of About QRCode AI — a browser-based QR and before choosing a format for about.html. Why the encoder is written from the specification Most free generators wrap a third-party library. We implemented the encoders directly against the published standards, because the details that break real scanners live Read this part of About QRCode AI — a browser-based QR and before choosing a format for about.html. How we verify a code is actually scannable Generating an image is not proof that a scanner can read it. Our test suite does not stop at “an image appeared”. Every encoder Read this part of About QRCode AI — a browser-based QR and before choosing a format for about.html. Who this is for Restaurants printing table tents. Event organisers putting a check-in code on a badge. Small shops labelling stock with EAN-13. Developers who need a barcode Read this part of About QRCode AI — a browser-based QR and before choosing a format for about.html. What is free and what is not Creating a static code and downloading it is free, without a limit that resets or a watermark that appears after the third download. A Read this part of About QRCode AI — a browser-based QR and before choosing a format for about.html. How the site is funded We do not sell encoded data. We cannot, because it never reaches us. Read this part of About QRCode AI — a browser-based QR and before choosing a format for about.html. 
  Browse the full set of content types from the QR code generator index or the barcode generator index . 
- While reading About __NAME__ — a browser-based QR and barcode, you may also want Template library · Licence · Platform features · Contact the team .
+ While reading About QRCode AI — a browser-based QR and barcode, you may also want Template library · Licence · Platform features · Contact the team .
 
 
-===== __SITE_URL__/affiliate-program.html =====
-Affiliate Program — Earn with __NAME__ · __NAME__ 
+===== https://qrcode-ai-cxz.pages.dev/affiliate-program.html =====
+Affiliate Program — Earn with QRCode AI · QRCode AI 
  Skip to content 
  Platform tool 
  Affiliate Program 
- Earn recurring commission by recommending __NAME__, and get a free Pro workspace for producing client campaigns. 
+ Earn recurring commission by recommending QRCode AI, and get a free Pro workspace for producing client campaigns. 
  Apply now See plans 
  Apply to the program 
  Full name 
@@ -112,28 +112,28 @@ Affiliate Program — Earn with __NAME__ · __NAME__
  Create a QR Code Free 
  See Pricing 
  Page summary 
- What this page covers: Affiliate Program — Earn with __NAME__ · QR 
- Join the __NAME__ affiliate program: recurring commission, free Pro workspace, brand assets and priority support for creators and agencies. The guidance here is arranged around Frequently Asked Questions, Create Your Custom QR Code with AI Art, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
+ What this page covers: Affiliate Program — Earn with QRCode AI · QR 
+ Join the QRCode AI affiliate program: recurring commission, free Pro workspace, brand assets and priority support for creators and agencies. The guidance here is arranged around Frequently Asked Questions, Create Your Custom QR Code with AI Art, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
  The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform. 
  Section What it says here When to use it 
  Frequently Asked Questions Commission is a percentage of the subscription revenue your referrals generate, with the rate set by your tier. Because subscriptions renew, a single well-placed Read this part of Affiliate Program — Earn with QR Code before choosing a format for affiliate program.html. Create Your Custom QR Code with AI Art Start free, no credit card required. Design, download and track your first branded QR code in under a minute. Read this part of Affiliate Program — Earn with QR Code before choosing a format for affiliate program.html. 
  Browse the full set of content types from the QR code generator index or the barcode generator index . 
- While reading Affiliate Program — Earn with __NAME__, you may also want Contact the team · Report abuse · Affiliate program · Terms of service . 
+ While reading Affiliate Program — Earn with QRCode AI, you may also want Contact the team · Report abuse · Affiliate program · Terms of service . 
  Working notes 
- How Affiliate Program — Earn with __NAME__ · is organised 
- The working notes for Affiliate Program — Earn with __NAME__ · __NAME__ follow the subheadings on this page: Frequently Asked Questions, Create Your Custom QR Code with AI Art. Rather than repeating the introduction, each row below takes its first explanation straight from the section it describes, which makes it easy to see how the advice is organised. 
+ How Affiliate Program — Earn with QRCode AI · is organised 
+ The working notes for Affiliate Program — Earn with QRCode AI · QRCode AI follow the subheadings on this page: Frequently Asked Questions, Create Your Custom QR Code with AI Art. Rather than repeating the introduction, each row below takes its first explanation straight from the section it describes, which makes it easy to see how the advice is organised. 
  Subsection Explanation on this page Sequence 
  Frequently Asked Questions Commission is a percentage of the subscription revenue your referrals generate, with the rate set by your tier. Because subscriptions renew, a On affiliate program.html, this follows the opening and leads into Create Your Custom QR Code. Create Your Custom QR Code with AI Art Start free, no credit card required. Design, download and track your first branded QR code in under a minute. On affiliate program.html, this follows Frequently Asked Questions and leads into the next step. 
- Join the __NAME__ affiliate program: recurring commission, free Pro workspace, brand assets and priority support for creators and agencies. The notes above are drawn from the sections of this page itself; they are not a generic description copied from the rest of the site. 
+ Join the QRCode AI affiliate program: recurring commission, free Pro workspace, brand assets and priority support for creators and agencies. The notes above are drawn from the sections of this page itself; they are not a generic description copied from the rest of the site. 
  Decisions 
- Section and question pairs on Affiliate Program — Earn with __NAME__ 
+ Section and question pairs on Affiliate Program — Earn with QRCode AI 
  The second table pairs affiliate program.html with the questions asked most often about it. The first column names a section of the page, the second a question from the page itself, and the third says which one to resolve first when you put Affiliate Program — Earn with QR into use. 
  Section Question from this page Order of work 
  Frequently Asked Questions How much can I earn? On affiliate program.html, settle How much can I earn? before moving to Frequently Asked Questions. Create Your Custom QR Code with AI Art Do I get a free workspace? On affiliate program.html, settle Do I get a free before moving to Create Your Custom QR Code. Frequently Asked Questions How do I track my referrals? On affiliate program.html, settle How do I track my before moving to Frequently Asked Questions.
 
 
-===== __SITE_URL__/app-download-link.html =====
-App Download QR Code Generator · __NAME__ 
+===== https://qrcode-ai-cxz.pages.dev/app-download-link.html =====
+App Download QR Code Generator · QRCode AI 
  Skip to content 
  Platform tool 
  App Download Link 
@@ -171,7 +171,7 @@ App Download QR Code Generator · __NAME__
  Create a QR Code Free 
  See Pricing 
  Page summary 
- What this page covers: App Download QR Code Generator · __NAME__ 
+ What this page covers: App Download QR Code Generator · QRCode AI 
  Create one QR code that detects the device and routes users to the App Store, Google Play or your website. Built for app install campaigns. The guidance here is arranged around What to decide before printing an app install code, Frequently Asked Questions, Create Your Custom QR Code with AI Art, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
  The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform. 
  Section What it says here When to use it 
@@ -179,7 +179,7 @@ App Download QR Code Generator · __NAME__
  Browse the full set of content types from the QR code generator index or the barcode generator index . 
  While reading App Download QR Code Generator · QR Code, you may also want Help centre · Subprocessors · Missing page help · Pricing . 
  Working notes 
- How App Download QR Code Generator · __NAME__ is organised 
+ How App Download QR Code Generator · QRCode AI is organised 
  Read app download link.html as a sequence rather than a list. The sections named What to decide before printing an app install code, Frequently Asked Questions, Create Your Custom QR Code with AI Art each answer one part of the same job, and the extracts below are taken from those sections. The table keeps the order of the page so nothing is taken out of context. 
  Subsection Explanation on this page Sequence 
  What to decide before printing an app install code A store link is easy to make and surprisingly easy to get wrong. These four checks come from the way people actually On app download link.html, this follows the opening and leads into Frequently Asked Questions. Frequently Asked Questions The QR code encodes a short link. When someone scans it, the server checks their device and app installation, then forwards them On app download link.html, this follows What to decide before printing and leads into Create Your Custom QR Code. Create Your Custom QR Code with AI Art Start free, no credit card required. Design, download and track your first branded QR code in under a minute. On app download link.html, this follows Frequently Asked Questions and leads into the next step. 
@@ -191,11 +191,11 @@ App Download QR Code Generator · __NAME__
  What to decide before printing an app install code How does a smart app link work? On app download link.html, settle How does a smart app before moving to What to decide before printing. Frequently Asked Questions Can I change the store after printing? On app download link.html, settle Can I change the store before moving to Frequently Asked Questions. Create Your Custom QR Code with AI Art Should the QR code point directly at a store? On app download link.html, settle Should the QR code point before moving to Create Your Custom QR Code.
 
 
-===== __SITE_URL__/contact.html =====
-Contact Us · __NAME__ 
+===== https://qrcode-ai-cxz.pages.dev/contact.html =====
+Contact Us · QRCode AI 
  Skip to content 
  Contact 
- Talk to the __NAME__ team 
+ Talk to the QRCode AI team 
  Questions about generation, pricing, APIs or privacy? Send a message and we will reply within one business day. 
  Send us a message 
  Name 
@@ -222,28 +222,28 @@ Contact Us · __NAME__
  Create a QR Code Free 
  See Pricing 
  Page summary 
- What this page covers: Contact Us · __NAME__ 
- Contact the __NAME__ team about product questions, API access, billing, privacy or abuse reports. Typical reply within one business day. The guidance here is arranged around Ready to create your first code?, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
+ What this page covers: Contact Us · QRCode AI 
+ Contact the QRCode AI team about product questions, API access, billing, privacy or abuse reports. Typical reply within one business day. The guidance here is arranged around Ready to create your first code?, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
  The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform. 
  Section What it says here When to use it 
- Ready to create your first code? No account needed — design, download and print in under a minute. Read this part of Contact Us · __NAME__ before choosing a format for contact.html. 
+ Ready to create your first code? No account needed — design, download and print in under a minute. Read this part of Contact Us · QRCode AI before choosing a format for contact.html. 
  Browse the full set of content types from the QR code generator index or the barcode generator index . 
- While reading Contact Us · __NAME__, you may also want Template library · Licence · Platform features · Contact the team . 
+ While reading Contact Us · QRCode AI, you may also want Template library · Licence · Platform features · Contact the team . 
  Working notes 
- How Contact Us · __NAME__ is organised 
- The working notes for Contact Us · __NAME__ follow the subheadings on this page: Send us a message, Response time, Security & abuse, Business enquiries. Rather than repeating the introduction, each row below takes its first explanation straight from the section it describes, which makes it easy to see how the advice is organised. 
+ How Contact Us · QRCode AI is organised 
+ The working notes for Contact Us · QRCode AI follow the subheadings on this page: Send us a message, Response time, Security & abuse, Business enquiries. Rather than repeating the introduction, each row below takes its first explanation straight from the section it describes, which makes it easy to see how the advice is organised. 
  Subsection Explanation on this page Sequence 
  Send us a message Please enter your name. On contact.html, this follows the opening and leads into Response time. Response time Most messages receive a reply within one business day. For security reports, use the abuse channel below so the response is prioritised. On contact.html, this follows Send us a message and leads into Security & abuse. Security & abuse Found a QR code that redirects to a malicious destination? Report it and the code is reviewed within 24 hours. On contact.html, this follows Response time and leads into Business enquiries. Business enquiries For API access, white-label requirements and volume licensing, mention it in the message and it will be routed to the partnerships team. On contact.html, this follows Security & abuse and leads into the next step. 
- Contact the __NAME__ team about product questions, API access, billing, privacy or abuse reports. Typical reply within one business day. The notes above are drawn from the sections of this page itself; they are not a generic description copied from the rest of the site. 
+ Contact the QRCode AI team about product questions, API access, billing, privacy or abuse reports. Typical reply within one business day. The notes above are drawn from the sections of this page itself; they are not a generic description copied from the rest of the site. 
  Decisions 
- Section and question pairs on Contact Us · __NAME__ 
- The second table pairs contact.html with the questions asked most often about it. The first column names a section of the page, the second a question from the page itself, and the third says which one to resolve first when you put Contact Us · __NAME__ into use. 
+ Section and question pairs on Contact Us · QRCode AI 
+ The second table pairs contact.html with the questions asked most often about it. The first column names a section of the page, the second a question from the page itself, and the third says which one to resolve first when you put Contact Us · QRCode AI into use. 
  Section Question from this page Order of work 
  Ready to create your first code? Response time On contact.html, settle Response time before moving to Ready to create your first. Response time Security & abuse On contact.html, settle Security & abuse before moving to Response time. Security & abuse Business enquiries On contact.html, settle Business enquiries before moving to Security & abuse.
 
 
-===== __SITE_URL__/contextual-routing.html =====
-Contextual Routing QR Code Generator · __NAME__ 
+===== https://qrcode-ai-cxz.pages.dev/contextual-routing.html =====
+Contextual Routing QR Code Generator · QRCode AI 
  Skip to content 
  Platform tool 
  Contextual Routing 
@@ -280,7 +280,7 @@ Contextual Routing QR Code Generator · __NAME__
  Create a QR Code Free 
  See Pricing 
  Page summary 
- What this page covers: Contextual Routing QR Code Generator · __NAME__ 
+ What this page covers: Contextual Routing QR Code Generator · QRCode AI 
  Route a single QR code to different destinations based on device, platform, app installation or campaign. Update routing rules without reprinting. The guidance here is arranged around Which routing rule wins when two of them match?, Frequently Asked Questions, Create Your Custom QR Code with AI Art, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
  The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform. 
  Section What it says here When to use it 
@@ -288,7 +288,7 @@ Contextual Routing QR Code Generator · __NAME__
  Browse the full set of content types from the QR code generator index or the barcode generator index . 
  While reading Contextual Routing QR Code Generator · QR Code, you may also want Report abuse · Affiliate program · Terms of service · Sign in to your workspace . 
  Working notes 
- How Contextual Routing QR Code Generator · __NAME__ is organised 
+ How Contextual Routing QR Code Generator · QRCode AI is organised 
  Read contextual routing.html as a sequence rather than a list. The sections named Which routing rule wins when two of them match?, Frequently Asked Questions, Create Your Custom QR Code with AI Art each answer one part of the same job, and the extracts below are taken from those sections. The table keeps the order of the page so nothing is taken out of context. 
  Subsection Explanation on this page Sequence 
  Which routing rule wins when two of them match? A resolver can only choose one destination per scan. The order below is the one used when a code has more than On contextual routing.html, this follows the opening and leads into Frequently Asked Questions. Frequently Asked Questions Contextual routing decides where a QR code should send a scanner based on context — their device, platform, installed app, language or On contextual routing.html, this follows Which routing rule wins when and leads into Create Your Custom QR Code. Create Your Custom QR Code with AI Art Start free, no credit card required. Design, download and track your first branded QR code in under a minute. On contextual routing.html, this follows Frequently Asked Questions and leads into the next step. 
@@ -300,8 +300,8 @@ Contextual Routing QR Code Generator · __NAME__
  Which routing rule wins when two of them match? What is contextual routing? On contextual routing.html, settle What is contextual routing? before moving to Which routing rule wins when. Frequently Asked Questions Can I change routing after printing? On contextual routing.html, settle Can I change routing after before moving to Frequently Asked Questions. Create Your Custom QR Code with AI Art Does routing support A/B tests? On contextual routing.html, settle Does routing support A/B tests? before moving to Create Your Custom QR Code.
 
 
-===== __SITE_URL__/custom-domain-name.html =====
-Custom Domain for QR Code Short Links · __NAME__ 
+===== https://qrcode-ai-cxz.pages.dev/custom-domain-name.html =====
+Custom Domain for QR Code Short Links · QRCode AI 
  Skip to content 
  Platform tool 
  Custom Domain for Short Links 
@@ -348,8 +348,8 @@ Custom Domain for QR Code Short Links · __NAME__
  Frequently Asked Questions Why use a custom domain for QR codes? On custom domain name.html, settle Why use a custom domain before moving to Frequently Asked Questions. Create Your Custom QR Code with AI Art How long does domain verification take? On custom domain name.html, settle How long does domain verification before moving to Create Your Custom QR Code. Frequently Asked Questions Can I keep using existing printed codes? On custom domain name.html, settle Can I keep using existing before moving to Frequently Asked Questions.
 
 
-===== __SITE_URL__/custom-qr-code.html =====
-Custom QR Code Generator with Logo & Colors · __NAME__ 
+===== https://qrcode-ai-cxz.pages.dev/custom-qr-code.html =====
+Custom QR Code Generator with Logo & Colors · QRCode AI 
  Skip to content 
  Custom QR code generator 
  Create Custom QR Codes with Logos, Colors and Custom Shapes 
@@ -412,7 +412,7 @@ Custom QR Code Generator with Logo & Colors · __NAME__
  📲 App Download Link One smart link that detects the device and routes iOS users to the App Store, Android users to Google Play, and everyone else to your website. 🔗 Deep Link Generator Send app users straight into your native app while web visitors land on a fallback page. Supports custom URI schemes and universal links. 🎯 Contextual Routing Route by platform, location, language or campaign. The same code can open different destinations depending on who scans it and when. 🌐 Custom Domain Replace qr.example.com short links with links on your own domain so every scan reinforces your brand and stays yours. 👥 Team Workspaces Share template libraries, lock brand colors, and give designers, marketers and agencies separate roles in one workspace. 🏷️ UTM Builder Add utm_source, utm_medium, utm_campaign, utm_term and utm_content to any URL, then fold the tagged link into a QR code that feeds GA4 directly. 
  Support 
  Frequently Asked Questions About Custom QR Codes 
- Do QR codes have to be black and white? No. While high contrast is essential for reliable scanning, you can use any color combination as long as the foreground stays significantly darker than the background. __NAME__ lets you pick exact hex values and warns you when a pairing is too low-contrast to scan reliably. Can you customize a QR code? Yes. You can customize the content type, colors, module shape, finder eye shape, outer shape, logo overlay, logo size, quiet zone and error correction level. Every change renders instantly in the preview before you download. How do I include a QR code in my design work? Download the code as SVG or EPS to place it as a true vector object in Figma, Illustrator, InDesign or Canva. Both formats scale to any size without pixelation, which PNG cannot do at print resolutions. How to create QR code with a logo? Upload your logo in the Design panel, then keep it between 20% and 25% of the code width and raise the error correction level to H. This preserves enough redundancy for scanners to read through the logo area. Can I change the color of my QR code? Yes. Use the Foreground and Background color pickers, or click a brand preset. For best results keep a contrast ratio above 40% and avoid gradients across the data modules. Can I edit my QR code after it's been created? For static codes the content is baked into the pattern, so editing means generating a new code. For dynamic codes you can change the destination at any time without reprinting, because the pattern only points to a short link you control. What can I use custom QR codes for? Custom QR codes are used for restaurant menus, business cards, event signage, packaging, retail displays, museum exhibits and paid marketing campaigns. Anywhere a static black-and-white square would feel out of place is a good use case. What types of QR codes can I create with your tool? __NAME__ supports 60 content types: URLs, WiFi, vCard, MeCard, email, SMS, phone calls, location, events, PDFs, Google reviews, menus, payment requests for PayPal, Bitcoin, Ethereum and PIX, plus every major social platform. How does AI help in designing custom QR codes? QR Code Art turns a text prompt into an artistic QR background. The generator guarantees the code regions stay machine-readable while the surrounding artwork follows your description, giving you designs no template library offers. Can I create custom QR codes for free? Yes. Custom QR codes are free across all three modes: Custom QR Code, QR Code Art, and Image QR Code. No credit card is required, which makes it ideal for personal projects, small campaigns or testing before you scale. What file formats are available for downloading my QR code? You can download PNG at 512px or 1024px, scalable SVG for design tools, JPEG for direct upload, and EPS vector files for commercial printing. All formats respect your custom colors, shapes and logo. 
+ Do QR codes have to be black and white? No. While high contrast is essential for reliable scanning, you can use any color combination as long as the foreground stays significantly darker than the background. QRCode AI lets you pick exact hex values and warns you when a pairing is too low-contrast to scan reliably. Can you customize a QR code? Yes. You can customize the content type, colors, module shape, finder eye shape, outer shape, logo overlay, logo size, quiet zone and error correction level. Every change renders instantly in the preview before you download. How do I include a QR code in my design work? Download the code as SVG or EPS to place it as a true vector object in Figma, Illustrator, InDesign or Canva. Both formats scale to any size without pixelation, which PNG cannot do at print resolutions. How to create QR code with a logo? Upload your logo in the Design panel, then keep it between 20% and 25% of the code width and raise the error correction level to H. This preserves enough redundancy for scanners to read through the logo area. Can I change the color of my QR code? Yes. Use the Foreground and Background color pickers, or click a brand preset. For best results keep a contrast ratio above 40% and avoid gradients across the data modules. Can I edit my QR code after it's been created? For static codes the content is baked into the pattern, so editing means generating a new code. For dynamic codes you can change the destination at any time without reprinting, because the pattern only points to a short link you control. What can I use custom QR codes for? Custom QR codes are used for restaurant menus, business cards, event signage, packaging, retail displays, museum exhibits and paid marketing campaigns. Anywhere a static black-and-white square would feel out of place is a good use case. What types of QR codes can I create with your tool? QRCode AI supports 60 content types: URLs, WiFi, vCard, MeCard, email, SMS, phone calls, location, events, PDFs, Google reviews, menus, payment requests for PayPal, Bitcoin, Ethereum and PIX, plus every major social platform. How does AI help in designing custom QR codes? QR Code Art turns a text prompt into an artistic QR background. The generator guarantees the code regions stay machine-readable while the surrounding artwork follows your description, giving you designs no template library offers. Can I create custom QR codes for free? Yes. Custom QR codes are free across all three modes: Custom QR Code, QR Code Art, and Image QR Code. No credit card is required, which makes it ideal for personal projects, small campaigns or testing before you scale. What file formats are available for downloading my QR code? You can download PNG at 512px or 1024px, scalable SVG for design tools, JPEG for direct upload, and EPS vector files for commercial printing. All formats respect your custom colors, shapes and logo. 
  Transform Your QR Codes with Custom Designs 
  Pick a template, apply your brand kit, and export print-ready files in a couple of minutes. 
  Create a QR Code Free 
@@ -427,8 +427,8 @@ Custom QR Code Generator with Logo & Colors · __NAME__
  While reading Custom QR Code Generator with Logo & Colors, you may also want Pricing · Service levels · About the project · Privacy policy .
 
 
-===== __SITE_URL__/deep-link-generator.html =====
-Deep Link Generator: App Links with Web Fallback · __NAME__ 
+===== https://qrcode-ai-cxz.pages.dev/deep-link-generator.html =====
+Deep Link Generator: App Links with Web Fallback · QRCode AI 
  Skip to content 
  Platform tool 
  Deep Link Generator 
@@ -477,7 +477,7 @@ Deep Link Generator: App Links with Web Fallback · __NAME__
  Frequently Asked Questions What is a deep link? On deep link generator.html, settle What is a deep link? before moving to Frequently Asked Questions. Create Your Custom QR Code with AI Art URI scheme or universal link? On deep link generator.html, settle URI scheme or universal link? before moving to Create Your Custom QR Code. Frequently Asked Questions Do deep links count as scans? On deep link generator.html, settle Do deep links count as before moving to Frequently Asked Questions.
 
 
-===== __SITE_URL__/faq.html =====
+===== https://qrcode-ai-cxz.pages.dev/faq.html =====
 QR Code and Barcode FAQ — capacity, scanning, formats 
  Skip to content 
  FAQ 
@@ -517,7 +517,7 @@ QR Code and Barcode FAQ — capacity, scanning, formats
  Still stuck? 
  If a code you generated here will not scan, the fastest route to a fix is an
  email with the exact payload you entered and the phone model you tested with.
- Send it to __CONTACT_EMAIL__ . 
+ Send it to  . 
  Page summary 
  What this page covers: QR Code and Barcode FAQ — capacity, scanning, formats 
  Direct answers on QR code capacity, error-correction levels, why a code fails to scan, which barcode format to use, and what this tool stores. The guidance here is arranged around Still stuck?, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
@@ -528,17 +528,17 @@ QR Code and Barcode FAQ — capacity, scanning, formats
  While reading QR Code and Barcode FAQ — capacity, scanning,, you may also want Pricing · Service levels · About the project · Privacy policy .
 
 
-===== __SITE_URL__/features.html =====
-Features · __NAME__ 
+===== https://qrcode-ai-cxz.pages.dev/features.html =====
+Features · QRCode AI 
  Skip to content 
  Platform capabilities 
  Built to scale 
- __NAME__'s infrastructure processes hundreds of millions of QR codes and scans monthly, scaling with businesses of every size across 150+ countries. 
+ QRCode AI's infrastructure processes hundreds of millions of QR codes and scans monthly, scaling with businesses of every size across 150+ countries. 
  0 Content types 0 AI art templates 0 Scan uplift 0 Countries 
  COMPANIES OF ALL SIZES TRUST US 
  Feature breakdown 
- Why __NAME__ Beats Adobe, Canva, QRCode Monkey, and QR Tiger 
- __NAME__ is the only major free QR code generator with AI Art built in: Combine AI-powered designs, 50+ customization parameters, dynamic QR codes, scan intelligence, and 60 content types from WiFi to PDF. 
+ Why QRCode AI Beats Adobe, Canva, QRCode Monkey, and QR Tiger 
+ QRCode AI is the only major free QR code generator with AI Art built in: Combine AI-powered designs, 50+ customization parameters, dynamic QR codes, scan intelligence, and 60 content types from WiFi to PDF. 
  01 Generation without an account A static code is drawn in the browser from the payload you type, so the first export costs nothing and leaves no account behind. The generator keeps the content type, error level and style in the URL state while you work, which makes it easy to reproduce a test code later. 02 Art mode as a first-class editor The art tab paints a decorative field around a protected data core. A prompt describes the subject and palette, while the intensity control decides how much of the canvas the artwork may occupy. The QR modules themselves are never replaced by decoration. 03 Static and dynamic routes A static symbol stores the destination inside the pattern and cannot be changed after printing. A dynamic symbol stores a short redirect, which lets you change the target, pause a campaign or split traffic between two destinations after the physical piece has shipped. 04 Brand controls that survive export Foreground, background, module shape, finder shape and quiet zone are applied before any file is written. SVG and EPS keep those choices as vectors, and PNG is rendered at 512 or 1024 pixels so a printer can scale without interpolation blur. 05 Scan reporting in aggregate Dynamic codes report device class, country, hour and campaign parameters. Reports are aggregated rather than tied to a person, and the bot filter removes automated previews so a posted link does not inflate a campaign by itself. 06 Sixty content types The type picker covers links, WiFi, vCard and MeCard, email, SMS, phone, location, events, documents, payments and the major social platforms. Each type validates its own fields, so a payment address is not accepted where a phone number belongs. 07 Automation and bulk work The API applies templates and style presets to many codes in one job, with credits deducted per generated asset. Teams use it to produce shelf labels or event badges from a spreadsheet without opening the editor for every row. 08 Deliberate security defaults Destinations are checked before a dynamic route is published, and scan analytics carry no personal identifiers. A printed code can still be faked by anyone who sticks a new symbol over it, so the platform treats the physical placement as part of the security story. 
  Workflow 
  From one printed code to a measured campaign 
@@ -552,17 +552,17 @@ Features · __NAME__
  Create a QR Code Free 
  See Pricing 
  Page summary 
- What this page covers: Features · __NAME__ 
- Explore __NAME__ features: AI art, 60 content types, dynamic QR codes, custom branding, scan analytics, security and bulk API generation. The guidance here is arranged around Why __NAME__ Beats Adobe, Canva, QRCode Monkey, and QR Tiger, From one printed code to a measured campaign, Questions about running features in production, Start with one code, then scale the workflow, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
+ What this page covers: Features · QRCode AI 
+ Explore QRCode AI features: AI art, 60 content types, dynamic QR codes, custom branding, scan analytics, security and bulk API generation. The guidance here is arranged around Why QRCode AI Beats Adobe, Canva, QRCode Monkey, and QR Tiger, From one printed code to a measured campaign, Questions about running features in production, Start with one code, then scale the workflow, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
  The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform. 
  Section What it says here When to use it 
- Why __NAME__ Beats Adobe, Canva, QRCode Monkey, and QR Tiger __NAME__ is the only major free QR code generator with AI Art built in: Combine AI-powered designs, 50+ customization parameters, dynamic QR Read this part of Features · __NAME__ before choosing a format for features.html. From one printed code to a measured campaign A code only does useful work when the destination, the route and the report agree. These tools sit between the generator and the analytics Read this part of Features · __NAME__ before choosing a format for features.html. Questions about running features in production Static generation, the content picker and the basic style controls work without an account. An account is needed to save assets, use a dynamic Read this part of Features · __NAME__ before choosing a format for features.html. Start with one code, then scale the workflow Generate a static code for free, add a dynamic route only when you need to change it after print. Read this part of Features · __NAME__ before choosing a format for features.html. 
+ Why QRCode AI Beats Adobe, Canva, QRCode Monkey, and QR Tiger QRCode AI is the only major free QR code generator with AI Art built in: Combine AI-powered designs, 50+ customization parameters, dynamic QR Read this part of Features · QRCode AI before choosing a format for features.html. From one printed code to a measured campaign A code only does useful work when the destination, the route and the report agree. These tools sit between the generator and the analytics Read this part of Features · QRCode AI before choosing a format for features.html. Questions about running features in production Static generation, the content picker and the basic style controls work without an account. An account is needed to save assets, use a dynamic Read this part of Features · QRCode AI before choosing a format for features.html. Start with one code, then scale the workflow Generate a static code for free, add a dynamic route only when you need to change it after print. Read this part of Features · QRCode AI before choosing a format for features.html. 
  Browse the full set of content types from the QR code generator index or the barcode generator index . 
- While reading Features · __NAME__, you may also want Pricing · Service levels · About the project · Privacy policy .
+ While reading Features · QRCode AI, you may also want Pricing · Service levels · About the project · Privacy policy .
 
 
-===== __SITE_URL__/ =====
-Free QR Code Generator with AI-Powered Art · __NAME__ 
+===== https://qrcode-ai-cxz.pages.dev/ =====
+Free QR Code Generator with AI-Powered Art · QRCode AI 
  Free · No watermark 
  Free QR Code Generator with AI-Powered Art 
  Create QR codes for a link, WiFi network, PDF, contact card and more.
@@ -650,7 +650,7 @@ Free QR Code Generator with AI-Powered Art · __NAME__
  Export PNG for digital use, or SVG and EPS vectors for business cards, packaging and signage at any size. Connect a short link to keep editing the destination later. 
  How it compares 
  The only free generator combining AI art, 60 content types, dynamic links and scan analytics.
- Capability __NAME__ Adobe Express Canva QRCode Monkey 
+ Capability QRCode AI Adobe Express Canva QRCode Monkey 
  Price Free Paid tier Free + Pro Free + Paid 
  AI QR Art ✓ — — — 
  Content types 60 ~10 ~12 ~15 
@@ -661,7 +661,7 @@ Free QR Code Generator with AI-Powered Art · __NAME__
  No signup required ✓ — — — 
  Competitor capabilities were observed from public product pages in October 2026 and may change.
  Frequently asked questions 
- Is __NAME__ really free? 
+ Is QRCode AI really free? 
  Yes. Custom QR codes, all 60 content types, brand colours, logos and vector export are free with no account and no credit card. Paid plans add dynamic links, unlimited scan analytics and team workspaces. 
  How do I make sure my code still scans? 
  Keep the contrast between foreground and background strong, give the code a four-module quiet zone, and keep any logo under about 25% of the code. The live meter in the editor grades every change against those rules. 
@@ -679,8 +679,8 @@ Free QR Code Generator with AI-Powered Art · __NAME__
  See Pricing
 
 
-===== __SITE_URL__/pricing.html =====
-Pricing · __NAME__ 
+===== https://qrcode-ai-cxz.pages.dev/pricing.html =====
+Pricing · QRCode AI 
  Skip to content 
  Pricing 
  Free to use, priced per plan 
@@ -730,17 +730,17 @@ Pricing · __NAME__
  Create a QR Code Free 
  See Pricing 
  Page summary 
- What this page covers: Pricing · __NAME__ 
- __NAME__ pricing: 3 free QR codes and 5 AI credits to start. Paid plans run $14.99 monthly or $89.99 yearly, with unlimited scans and analytics. The guidance here is arranged around What you get without paying, Bulk generation credits, Frequently asked questions about plans, Create Your Custom QR Code with AI Art, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
+ What this page covers: Pricing · QRCode AI 
+ QRCode AI pricing: 3 free QR codes and 5 AI credits to start. Paid plans run $14.99 monthly or $89.99 yearly, with unlimited scans and analytics. The guidance here is arranged around What you get without paying, Bulk generation credits, Frequently asked questions about plans, Create Your Custom QR Code with AI Art, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
  The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform. 
  Section What it says here When to use it 
- What you get without paying A static QR code never expires — the trial applies to dynamic codes and smart links, which stop delivering after seven days unless the Read this part of Pricing · __NAME__ before choosing a format for pricing.html. Bulk generation credits Credits are prepaid at a flat $0.01 each. One AI art QR code costs 12 credits, an image QR code 7, and a custom Read this part of Pricing · __NAME__ before choosing a format for pricing.html. Frequently asked questions about plans No. The free allowance works with no card and no account for static codes. The seven-day trial on dynamic codes and smart links needs Read this part of Pricing · __NAME__ before choosing a format for pricing.html. Create Your Custom QR Code with AI Art Start on the free tier — design, download and track your first branded QR code in under a minute. Read this part of Pricing · __NAME__ before choosing a format for pricing.html. 
+ What you get without paying A static QR code never expires — the trial applies to dynamic codes and smart links, which stop delivering after seven days unless the Read this part of Pricing · QRCode AI before choosing a format for pricing.html. Bulk generation credits Credits are prepaid at a flat $0.01 each. One AI art QR code costs 12 credits, an image QR code 7, and a custom Read this part of Pricing · QRCode AI before choosing a format for pricing.html. Frequently asked questions about plans No. The free allowance works with no card and no account for static codes. The seven-day trial on dynamic codes and smart links needs Read this part of Pricing · QRCode AI before choosing a format for pricing.html. Create Your Custom QR Code with AI Art Start on the free tier — design, download and track your first branded QR code in under a minute. Read this part of Pricing · QRCode AI before choosing a format for pricing.html. 
  Browse the full set of content types from the QR code generator index or the barcode generator index . 
- While reading Pricing · __NAME__, you may also want Template library · Licence · Platform features · Contact the team .
+ While reading Pricing · QRCode AI, you may also want Template library · Licence · Platform features · Contact the team .
 
 
-===== __SITE_URL__/qr-code-art.html =====
-AI QR Code Art Generator · __NAME__ 
+===== https://qrcode-ai-cxz.pages.dev/qr-code-art.html =====
+AI QR Code Art Generator · QRCode AI 
  Skip to content 
  AI mode 
  Generate Artistic QR Codes from a Text Prompt 
@@ -783,7 +783,7 @@ AI QR Code Art Generator · __NAME__
  Create a QR Code Free 
  See Pricing 
  Page summary 
- What this page covers: AI QR Code Art Generator · __NAME__ 
+ What this page covers: AI QR Code Art Generator · QRCode AI 
  Generate artistic QR codes from a text prompt. AI-powered designs that stay machine-readable, plus image QR mode for photos and logos. The guidance here is arranged around Write a prompt, get a scannable artwork, How the generator keeps a prompt-driven design readable, Turn a description into a scannable poster, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
  The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform. 
  Section What it says here When to use it 
@@ -792,8 +792,8 @@ AI QR Code Art Generator · __NAME__
  While reading AI QR Code Art Generator · QR Code, you may also want Privacy policy · Affiliate terms · Workspace dashboard · Data processing agreement .
 
 
-===== __SITE_URL__/qr-code.html =====
-Free QR Code Generator Online · QR Maker · __NAME__ 
+===== https://qrcode-ai-cxz.pages.dev/qr-code.html =====
+Free QR Code Generator Online · QR Maker · QRCode AI 
  Skip to content 
  Free online QR code generator 
  Free QR Code Generator with AI-Powered Art 
@@ -850,7 +850,7 @@ Free QR Code Generator Online · QR Maker · __NAME__
  How it works 
  How to Create a Custom QR Code with the Free Online QR Code Generator 
  Choose Your QR Code Type from 60 Options 
- Select the type of content your QR code will link to: URL, WiFi, PDF, vCard, business card, Google Reviews, or social media profiles like Instagram, Facebook, WhatsApp, and TikTok. __NAME__ supports 60 content types, including barcode formats. 
+ Select the type of content your QR code will link to: URL, WiFi, PDF, vCard, business card, Google Reviews, or social media profiles like Instagram, Facebook, WhatsApp, and TikTok. QRCode AI supports 60 content types, including barcode formats. 
  Customize Your QR Code Design 
  Add your logo, choose brand colors, and select a shape: heart, circle, square, or custom. Enable a transparent background or add a frame. For artistic designs, use QR Code Art to generate AI-powered styles that transform your QR code. 
  Download, Print and Track Scans 
@@ -865,7 +865,7 @@ Free QR Code Generator Online · QR Maker · __NAME__
  Simulated feed for demonstration. Connect a dynamic code to receive real events. 
  Support 
  Frequently Asked Questions About QR Codes 
- What is a QR code, and how do you use it? A QR code (Quick Response) is a two-dimensional barcode that, when scanned by a smartphone or QR code reader, instantly links users to online content, websites, contact info, and more. Beyond simple links, QR codes can embed advanced data such as WiFi credentials, payment requests, contact cards and menu listings, turning a simple scan into an instant action on the user's device. Who is the father of QR code, and where did it originate? The father of the QR code is Masahiro Hara, an engineer at Denso Wave, who invented the QR code in 1994 in Japan to address limitations of barcodes, particularly in the automotive industry, by creating a two-dimensional code with high capacity and reliability. How is a QR code different from a barcode? A QR code is a two-dimensional matrix storing data both horizontally and vertically, allowing it to hold more information and be scanned from any angle. In contrast, a barcode is one dimensional, storing data only horizontally, which limits its capacity and requires a direct line of sight for scanning. Is there a free QR code generator that is safe to use? Yes. __NAME__ is a free QR code generator that is safe to use. It runs on GDPR-compliant encrypted servers, includes built-in anti-scam protection that blocks fake QR codes and phishing redirects, and never collects personal information about the people who scan them. Do people still use QR codes in 2026? Yes, people still use QR codes widely in 2026. According to recent data, the number of smartphone users in the U.S. who scan QR codes continues to grow significantly each year, with millions engaging for payments, marketing, and everyday transactions. What is the future of QR codes in marketing? The future of QR codes in marketing is promising, as they continue to evolve and adapt to new technologies like augmented reality and blockchain. QR codes enhance the customer journey by enabling immersive brand experiences, dynamic content delivery and measurable offline-to-online attribution. Which country uses QR codes the most? China leads global QR code adoption, with platforms like WeChat and Alipay embedding QR codes in daily transactions; over 50% of Chinese consumers regularly scan QR codes for payments. India follows closely, with nearly 40% of the population using them for money transfers. Do QR codes expire? A QR code is a printed pattern, so the pattern itself keeps working once generated. What matters is the destination it points to. Static types encode the destination directly into the pattern, while dynamic types route through a live short link that you can edit or retire at any time. How do I scan a QR code with my phone? To scan a QR code, just open your phone's Camera app: iPhones (iOS 11 and later) and Android phones (version 9 and later) detect QR codes automatically and show the link, with no separate QR code scanner app needed. On a computer, use a webcam-based QR reader. How can I make a QR code for free? To make a QR code for free, enter your content in a QR code generator like __NAME__, then customize it with features like color, logo, or artistic design for a personalized touch. You can download the code in high-quality PNG, SVG, or PDF formats and use it right away. Can I add a logo in the middle of my QR code? Yes. __NAME__ allows you to add a logo in the middle of your QR code. This feature is ideal for branding, as you can place your company's logo or icon within the code, making it both recognizable and professional. Keep the logo under 25% of the code and use ECC level H. How do I change the color or background of my QR Code? To change the color or background of your QR code on __NAME__, start by selecting your code type, then choose customization options. You can apply brand-specific colors, set transparent backgrounds, and even add logos to match your visual identity. What is a dynamic QR code generator and how does it work? A dynamic QR code generator creates QR codes whose destination URL can be edited after the code is printed, without changing the code itself. __NAME__'s dynamic QR code generator stores a short redirect on every code and lets you update the target, pause scanning or switch campaigns later. What are the different types of QR Codes supported by __NAME__? __NAME__ supports a wide range of QR code types to suit any need. From URLs, emails, and WiFi access to social media profiles like LinkedIn, Facebook, Instagram, and YouTube, the platform has options for every scenario. It also supports payment, event, vCard and file formats. What formats are available for downloading my QR Code? You can download your QR code in high-quality formats like PNG, SVG, PDF, and EPS on __NAME__. These formats ensure your QR code is sharp and versatile for use on digital platforms or printed materials like business cards, brochures, packaging and event materials. Does __NAME__ support API integration for bulk QR Code generation? Yes. __NAME__'s API supports bulk QR code generation with full customization options. Each code can be personalized using templates, allowing for custom logos, shapes, colors, and other design parameters across thousands of codes generated programmatically. Can I convert QR codes from other platforms? Yes. __NAME__ lets you convert QR codes from platforms like Linktree, QR Tiger, QR Monkey, Adobe, Canva, or even game codes from Mii, Pokemon, and Tomodachi Life. Once imported, these codes can be customized further with logos and colors. Does Google Chrome have a built-in QR code generator? Yes. The Google Chrome QR code generator is built in: right-click any page and choose "Create QR Code for this page". Microsoft Edge and Adobe Express offer a similar QR code generator too. But the Chrome QR code generator only makes plain black-and-white codes. What kind of analytics does __NAME__ provide? __NAME__ provides in-depth analytics, including scan locations, device types, times of scans, and user demographics. These insights allow you to monitor engagement, optimize your campaigns, and understand user behavior, making it easy to prove ROI for offline marketing. Are there any limitations on tracking data? __NAME__ provides comprehensive tracking data including real-time insights on scans, user demographics, and engagement trends. Analytics include device, browser, geo-location, UTM parameters, scan validation, and bot filtering to keep your reports accurate. Can I see who scans a QR code? No, __NAME__ does not collect personal information about individual users, so it cannot identify who scans a QR code specifically. However, it provides general analytics on scan locations, device types, and times to help you understand your audience at an aggregate level. Can I integrate QR Codes with Google Analytics? Yes. __NAME__ allows you to integrate QR codes with Google Analytics by using UTM parameters. This integration provides detailed tracking on user interactions, helping you monitor engagement, traffic sources, and campaign performance inside your existing GA4 property. Is __NAME__ safe? Are the QR codes generated secure? Yes. __NAME__ is safe to use. QR codes generated by __NAME__ are tamper-proof, GDPR-compliant, and run on encrypted servers with built-in anti-scam protection that blocks fake QR codes and phishing redirects, an increasing concern in 2026. What data does __NAME__ collect from scans? __NAME__ collects non-personal, anonymized data from scans, including scan locations, device types, times of scans, and total scan counts. This data is used to provide insights into engagement patterns without gathering personal identifiers. Can QR codes collect personal information? QR codes themselves don't collect personal information, but if they link to websites or forms, they may prompt users to share data, like contact details. __NAME__ only gathers non-identifiable analytics such as scan locations and device types. 
+ What is a QR code, and how do you use it? A QR code (Quick Response) is a two-dimensional barcode that, when scanned by a smartphone or QR code reader, instantly links users to online content, websites, contact info, and more. Beyond simple links, QR codes can embed advanced data such as WiFi credentials, payment requests, contact cards and menu listings, turning a simple scan into an instant action on the user's device. Who is the father of QR code, and where did it originate? The father of the QR code is Masahiro Hara, an engineer at Denso Wave, who invented the QR code in 1994 in Japan to address limitations of barcodes, particularly in the automotive industry, by creating a two-dimensional code with high capacity and reliability. How is a QR code different from a barcode? A QR code is a two-dimensional matrix storing data both horizontally and vertically, allowing it to hold more information and be scanned from any angle. In contrast, a barcode is one dimensional, storing data only horizontally, which limits its capacity and requires a direct line of sight for scanning. Is there a free QR code generator that is safe to use? Yes. QRCode AI is a free QR code generator that is safe to use. It runs on GDPR-compliant encrypted servers, includes built-in anti-scam protection that blocks fake QR codes and phishing redirects, and never collects personal information about the people who scan them. Do people still use QR codes in 2026? Yes, people still use QR codes widely in 2026. According to recent data, the number of smartphone users in the U.S. who scan QR codes continues to grow significantly each year, with millions engaging for payments, marketing, and everyday transactions. What is the future of QR codes in marketing? The future of QR codes in marketing is promising, as they continue to evolve and adapt to new technologies like augmented reality and blockchain. QR codes enhance the customer journey by enabling immersive brand experiences, dynamic content delivery and measurable offline-to-online attribution. Which country uses QR codes the most? China leads global QR code adoption, with platforms like WeChat and Alipay embedding QR codes in daily transactions; over 50% of Chinese consumers regularly scan QR codes for payments. India follows closely, with nearly 40% of the population using them for money transfers. Do QR codes expire? A QR code is a printed pattern, so the pattern itself keeps working once generated. What matters is the destination it points to. Static types encode the destination directly into the pattern, while dynamic types route through a live short link that you can edit or retire at any time. How do I scan a QR code with my phone? To scan a QR code, just open your phone's Camera app: iPhones (iOS 11 and later) and Android phones (version 9 and later) detect QR codes automatically and show the link, with no separate QR code scanner app needed. On a computer, use a webcam-based QR reader. How can I make a QR code for free? To make a QR code for free, enter your content in a QR code generator like QRCode AI, then customize it with features like color, logo, or artistic design for a personalized touch. You can download the code in high-quality PNG, SVG, or PDF formats and use it right away. Can I add a logo in the middle of my QR code? Yes. QRCode AI allows you to add a logo in the middle of your QR code. This feature is ideal for branding, as you can place your company's logo or icon within the code, making it both recognizable and professional. Keep the logo under 25% of the code and use ECC level H. How do I change the color or background of my QR Code? To change the color or background of your QR code on QRCode AI, start by selecting your code type, then choose customization options. You can apply brand-specific colors, set transparent backgrounds, and even add logos to match your visual identity. What is a dynamic QR code generator and how does it work? A dynamic QR code generator creates QR codes whose destination URL can be edited after the code is printed, without changing the code itself. QRCode AI's dynamic QR code generator stores a short redirect on every code and lets you update the target, pause scanning or switch campaigns later. What are the different types of QR Codes supported by QRCode AI? QRCode AI supports a wide range of QR code types to suit any need. From URLs, emails, and WiFi access to social media profiles like LinkedIn, Facebook, Instagram, and YouTube, the platform has options for every scenario. It also supports payment, event, vCard and file formats. What formats are available for downloading my QR Code? You can download your QR code in high-quality formats like PNG, SVG, PDF, and EPS on QRCode AI. These formats ensure your QR code is sharp and versatile for use on digital platforms or printed materials like business cards, brochures, packaging and event materials. Does QRCode AI support API integration for bulk QR Code generation? Yes. QRCode AI's API supports bulk QR code generation with full customization options. Each code can be personalized using templates, allowing for custom logos, shapes, colors, and other design parameters across thousands of codes generated programmatically. Can I convert QR codes from other platforms? Yes. QRCode AI lets you convert QR codes from platforms like Linktree, QR Tiger, QR Monkey, Adobe, Canva, or even game codes from Mii, Pokemon, and Tomodachi Life. Once imported, these codes can be customized further with logos and colors. Does Google Chrome have a built-in QR code generator? Yes. The Google Chrome QR code generator is built in: right-click any page and choose "Create QR Code for this page". Microsoft Edge and Adobe Express offer a similar QR code generator too. But the Chrome QR code generator only makes plain black-and-white codes. What kind of analytics does QRCode AI provide? QRCode AI provides in-depth analytics, including scan locations, device types, times of scans, and user demographics. These insights allow you to monitor engagement, optimize your campaigns, and understand user behavior, making it easy to prove ROI for offline marketing. Are there any limitations on tracking data? QRCode AI provides comprehensive tracking data including real-time insights on scans, user demographics, and engagement trends. Analytics include device, browser, geo-location, UTM parameters, scan validation, and bot filtering to keep your reports accurate. Can I see who scans a QR code? No, QRCode AI does not collect personal information about individual users, so it cannot identify who scans a QR code specifically. However, it provides general analytics on scan locations, device types, and times to help you understand your audience at an aggregate level. Can I integrate QR Codes with Google Analytics? Yes. QRCode AI allows you to integrate QR codes with Google Analytics by using UTM parameters. This integration provides detailed tracking on user interactions, helping you monitor engagement, traffic sources, and campaign performance inside your existing GA4 property. Is QRCode AI safe? Are the QR codes generated secure? Yes. QRCode AI is safe to use. QR codes generated by QRCode AI are tamper-proof, GDPR-compliant, and run on encrypted servers with built-in anti-scam protection that blocks fake QR codes and phishing redirects, an increasing concern in 2026. What data does QRCode AI collect from scans? QRCode AI collects non-personal, anonymized data from scans, including scan locations, device types, times of scans, and total scan counts. This data is used to provide insights into engagement patterns without gathering personal identifiers. Can QR codes collect personal information? QR codes themselves don't collect personal information, but if they link to websites or forms, they may prompt users to share data, like contact details. QRCode AI only gathers non-identifiable analytics such as scan locations and device types. 
  Create Your Custom QR Code with AI Art 
  Start free, no credit card required. Design, download and track your first branded QR code in under a minute. 
  Create a QR Code Free 
@@ -880,8 +880,8 @@ Free QR Code Generator Online · QR Maker · __NAME__
  While reading Free QR Code Generator Online · QR Maker, you may also want Sign in to your workspace · Help centre · Subprocessors · Missing page help .
 
 
-===== __SITE_URL__/team-workspaces.html =====
-Team Workspaces for QR Code Campaigns · __NAME__ 
+===== https://qrcode-ai-cxz.pages.dev/team-workspaces.html =====
+Team Workspaces for QR Code Campaigns · QRCode AI 
  Skip to content 
  Platform tool 
  Team Workspaces 
@@ -905,13 +905,13 @@ Team Workspaces for QR Code Campaigns · __NAME__
  Owner Full access, billing, domain and workspace deletion. Admin Manage members, brand presets and template library. Designer Create and edit codes and templates. Cannot change billing. Analyst Read-only access to scan analytics and exports. Viewer Preview shared templates and download approved assets. 
  Support 
  Frequently Asked Questions 
- Do teammates need their own __NAME__ account? Yes. Each teammate signs in with the email you invite so you can assign a role and revoke access later. Seats are counted per active member, so remove people who leave rather than leaving them invited. What does locking brand colors change? Locked presets restrict the palette and logo a designer can apply, which keeps codes on-brand across every team member's output. Designers still choose layout, but not the colors. Can I keep approval required only for print files? Yes. Mark high-resolution or vector exports as approval-gated while letting the team download web-sized PNGs freely. That keeps the fast path fast and protects the assets you print. 
+ Do teammates need their own QRCode AI account? Yes. Each teammate signs in with the email you invite so you can assign a role and revoke access later. Seats are counted per active member, so remove people who leave rather than leaving them invited. What does locking brand colors change? Locked presets restrict the palette and logo a designer can apply, which keeps codes on-brand across every team member's output. Designers still choose layout, but not the colors. Can I keep approval required only for print files? Yes. Mark high-resolution or vector exports as approval-gated while letting the team download web-sized PNGs freely. That keeps the fast path fast and protects the assets you print. 
  Create Your Custom QR Code with AI Art 
  Start free, no credit card required. Design, download and track your first branded QR code in under a minute. 
  Create a QR Code Free 
  See Pricing 
  Page summary 
- What this page covers: Team Workspaces for QR Code Campaigns · __NAME__ 
+ What this page covers: Team Workspaces for QR Code Campaigns · QRCode AI 
  Share QR code template libraries, lock brand colors, and give designers, marketers and agencies separate roles in one team workspace. The guidance here is arranged around Frequently Asked Questions, Create Your Custom QR Code with AI Art, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
  The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform. 
  Section What it says here When to use it 
@@ -920,7 +920,7 @@ Team Workspaces for QR Code Campaigns · __NAME__
  While reading Team Workspaces for QR Code Campaigns · QR, you may also want AI QR code art · Template library · Licence · Platform features . 
  Working notes 
  How Team Workspaces for QR Code Campaigns · QR Code is organised 
- The working notes for Team Workspaces for QR Code Campaigns · __NAME__ follow the subheadings on this page: Frequently Asked Questions, Create Your Custom QR Code with AI Art. Rather than repeating the introduction, each row below takes its first explanation straight from the section it describes, which makes it easy to see how the advice is organised. 
+ The working notes for Team Workspaces for QR Code Campaigns · QRCode AI follow the subheadings on this page: Frequently Asked Questions, Create Your Custom QR Code with AI Art. Rather than repeating the introduction, each row below takes its first explanation straight from the section it describes, which makes it easy to see how the advice is organised. 
  Subsection Explanation on this page Sequence 
  Frequently Asked Questions Yes. Each teammate signs in with the email you invite so you can assign a role and revoke access later. Seats are On team workspaces.html, this follows the opening and leads into Create Your Custom QR Code. Create Your Custom QR Code with AI Art Start free, no credit card required. Design, download and track your first branded QR code in under a minute. On team workspaces.html, this follows Frequently Asked Questions and leads into the next step. 
  Share QR code template libraries, lock brand colors, and give designers, marketers and agencies separate roles in one team workspace. The notes above are drawn from the sections of this page itself; they are not a generic description copied from the rest of the site. 
@@ -928,11 +928,11 @@ Team Workspaces for QR Code Campaigns · __NAME__
  Section and question pairs on Team Workspaces for QR Code Campaigns · QR 
  The second table pairs team workspaces.html with the questions asked most often about it. The first column names a section of the page, the second a question from the page itself, and the third says which one to resolve first when you put Team Workspaces for QR Code Campaigns into use. 
  Section Question from this page Order of work 
- Frequently Asked Questions Do teammates need their own __NAME__ account? On team workspaces.html, settle Do teammates need their own before moving to Frequently Asked Questions. Create Your Custom QR Code with AI Art What does locking brand colors change? On team workspaces.html, settle What does locking brand colors before moving to Create Your Custom QR Code. Frequently Asked Questions Can I keep approval required only for print files? On team workspaces.html, settle Can I keep approval required before moving to Frequently Asked Questions.
+ Frequently Asked Questions Do teammates need their own QRCode AI account? On team workspaces.html, settle Do teammates need their own before moving to Frequently Asked Questions. Create Your Custom QR Code with AI Art What does locking brand colors change? On team workspaces.html, settle What does locking brand colors before moving to Create Your Custom QR Code. Frequently Asked Questions Can I keep approval required only for print files? On team workspaces.html, settle Can I keep approval required before moving to Frequently Asked Questions.
 
 
-===== __SITE_URL__/templates.html =====
-Free QR Code Templates & Examples · __NAME__ 
+===== https://qrcode-ai-cxz.pages.dev/templates.html =====
+Free QR Code Templates & Examples · QRCode AI 
  Skip to content 
  Template library 
  Explore QR Code Examples 
@@ -952,7 +952,7 @@ Free QR Code Templates & Examples · __NAME__
  Create a QR Code Free 
  See Pricing 
  Page summary 
- What this page covers: Free QR Code Templates & Examples · __NAME__ 
+ What this page covers: Free QR Code Templates & Examples · QRCode AI 
  Browse free, fully editable QR code templates for menus, WiFi, vCards, social profiles, PDFs and events. Custom colors, logos and shapes included. The guidance here is arranged around Transform Your QR Codes with Custom Designs, Transform Your QR Codes with Custom Designs, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
  The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform. 
  Section What it says here When to use it 
@@ -972,8 +972,8 @@ Free QR Code Templates & Examples · __NAME__
  Transform Your QR Codes with Custom Designs Layout guides On templates.html, settle Layout guides before moving to Transform Your QR Codes with. Transform Your QR Codes with Custom Designs One-click remixing On templates.html, settle One-click remixing before moving to Transform Your QR Codes with. One-click remixing Export presets On templates.html, settle Export presets before moving to One-click remixing.
 
 
-===== __SITE_URL__/tracking.html =====
-QR Code Scan Analytics & Tracking · __NAME__ 
+===== https://qrcode-ai-cxz.pages.dev/tracking.html =====
+QR Code Scan Analytics & Tracking · QRCode AI 
  Skip to content 
  Platform tool 
  QR Code Scan Analytics 
@@ -1006,34 +1006,34 @@ QR Code Scan Analytics & Tracking · __NAME__
  All figures on this page are simulated for demonstration. The CSV button exports the table above. 
  Support 
  Frequently Asked Questions 
- What data does __NAME__ collect from scans? __NAME__ collects non-personal, anonymized data from scans, including scan locations, device types, times of scans, and total scan counts. This data provides engagement insights without gathering personal identifiers. Can I see who scans a QR code? No. The platform does not collect personal information about individual users, so it cannot identify a specific scanner. It reports aggregate data: scan locations, device types and times. How is this different from a UTM link? A UTM link tells GA4 about the campaign parameters you set yourself. Scan analytics are recorded server-side by the QR platform, so they keep working even for codes that point to a URL without UTMs. 
+ What data does QRCode AI collect from scans? QRCode AI collects non-personal, anonymized data from scans, including scan locations, device types, times of scans, and total scan counts. This data provides engagement insights without gathering personal identifiers. Can I see who scans a QR code? No. The platform does not collect personal information about individual users, so it cannot identify a specific scanner. It reports aggregate data: scan locations, device types and times. How is this different from a UTM link? A UTM link tells GA4 about the campaign parameters you set yourself. Scan analytics are recorded server-side by the QR platform, so they keep working even for codes that point to a URL without UTMs. 
  Create Your Custom QR Code with AI Art 
  Start free, no credit card required. Design, download and track your first branded QR code in under a minute. 
  Create a QR Code Free 
  See Pricing 
  Page summary 
- What this page covers: QR Code Scan Analytics & Tracking · __NAME__ 
+ What this page covers: QR Code Scan Analytics & Tracking · QRCode AI 
  Track QR code scans by country, device, time and campaign. See live scan events, top regions and device splits, and export reports as CSV. The guidance here is arranged around Scan analytics, Frequently Asked Questions, Create Your Custom QR Code with AI Art, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
  The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform. 
  Section What it says here When to use it 
- Scan analytics Aggregated, anonymized events for every dynamic code. Read this part of QR Code Scan Analytics & Tracking · before choosing a format for tracking.html. Frequently Asked Questions __NAME__ collects non-personal, anonymized data from scans, including scan locations, device types, times of scans, and total scan counts. This data provides Read this part of QR Code Scan Analytics & Tracking · before choosing a format for tracking.html. Create Your Custom QR Code with AI Art Start free, no credit card required. Design, download and track your first branded QR code in under a minute. Read this part of QR Code Scan Analytics & Tracking · before choosing a format for tracking.html. 
+ Scan analytics Aggregated, anonymized events for every dynamic code. Read this part of QR Code Scan Analytics & Tracking · before choosing a format for tracking.html. Frequently Asked Questions QRCode AI collects non-personal, anonymized data from scans, including scan locations, device types, times of scans, and total scan counts. This data provides Read this part of QR Code Scan Analytics & Tracking · before choosing a format for tracking.html. Create Your Custom QR Code with AI Art Start free, no credit card required. Design, download and track your first branded QR code in under a minute. Read this part of QR Code Scan Analytics & Tracking · before choosing a format for tracking.html. 
  Browse the full set of content types from the QR code generator index or the barcode generator index . 
  While reading QR Code Scan Analytics & Tracking · QR, you may also want Service levels · About the project · Privacy policy · Affiliate terms . 
  Working notes 
  How QR Code Scan Analytics & Tracking · QR Code is organised 
  Read tracking.html as a sequence rather than a list. The sections named Scan analytics, Frequently Asked Questions, Create Your Custom QR Code with AI Art each answer one part of the same job, and the extracts below are taken from those sections. The table keeps the order of the page so nothing is taken out of context. 
  Subsection Explanation on this page Sequence 
- Scan analytics Aggregated, anonymized events for every dynamic code. On tracking.html, this follows the opening and leads into Frequently Asked Questions. Frequently Asked Questions __NAME__ collects non-personal, anonymized data from scans, including scan locations, device types, times of scans, and total scan counts. This On tracking.html, this follows Scan analytics and leads into Create Your Custom QR Code. Create Your Custom QR Code with AI Art Start free, no credit card required. Design, download and track your first branded QR code in under a minute. On tracking.html, this follows Frequently Asked Questions and leads into the next step. 
+ Scan analytics Aggregated, anonymized events for every dynamic code. On tracking.html, this follows the opening and leads into Frequently Asked Questions. Frequently Asked Questions QRCode AI collects non-personal, anonymized data from scans, including scan locations, device types, times of scans, and total scan counts. This On tracking.html, this follows Scan analytics and leads into Create Your Custom QR Code. Create Your Custom QR Code with AI Art Start free, no credit card required. Design, download and track your first branded QR code in under a minute. On tracking.html, this follows Frequently Asked Questions and leads into the next step. 
  Track QR code scans by country, device, time and campaign. See live scan events, top regions and device splits, and export reports as CSV. The notes above are drawn from the sections of this page itself; they are not a generic description copied from the rest of the site. 
  Decisions 
  Section and question pairs on QR Code Scan Analytics & Tracking · QR 
  Choose the order of work on tracking.html by matching a section to a question. The pairs below come from this page: a heading on one side, a question the page answers on the other. Resolve the question first, then return to QR Code Scan Analytics & Tracking with that answer in hand. 
  Section Question from this page Order of work 
- Scan analytics What data does __NAME__ collect from scans? On tracking.html, settle What data does QR Code before moving to Scan analytics. Frequently Asked Questions Can I see who scans a QR code? On tracking.html, settle Can I see who scans before moving to Frequently Asked Questions. Create Your Custom QR Code with AI Art How is this different from a UTM link? On tracking.html, settle How is this different from before moving to Create Your Custom QR Code.
+ Scan analytics What data does QRCode AI collect from scans? On tracking.html, settle What data does QR Code before moving to Scan analytics. Frequently Asked Questions Can I see who scans a QR code? On tracking.html, settle Can I see who scans before moving to Frequently Asked Questions. Create Your Custom QR Code with AI Art How is this different from a UTM link? On tracking.html, settle How is this different from before moving to Create Your Custom QR Code.
 
 
-===== __SITE_URL__/url-shortener.html =====
-Free URL Shortener for QR Codes · __NAME__ 
+===== https://qrcode-ai-cxz.pages.dev/url-shortener.html =====
+Free URL Shortener for QR Codes · QRCode AI 
  Skip to content 
  Platform tool 
  URL Shortener for QR Codes 
@@ -1061,7 +1061,7 @@ Free URL Shortener for QR Codes · __NAME__
  Create a QR Code Free 
  See Pricing 
  Page summary 
- What this page covers: Free URL Shortener for QR Codes · __NAME__ 
+ What this page covers: Free URL Shortener for QR Codes · QRCode AI 
  Shorten long URLs for QR codes with custom slugs, editable destinations and scan tracking. Export the short link as a QR code instantly. The guidance here is arranged around Frequently Asked Questions, Create Your Custom QR Code with AI Art, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
  The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform. 
  Section What it says here When to use it 
@@ -1081,8 +1081,8 @@ Free URL Shortener for QR Codes · __NAME__
  Frequently Asked Questions Why use a short link inside a QR code? On url shortener.html, settle Why use a short link before moving to Frequently Asked Questions. Create Your Custom QR Code with AI Art Can I change the destination after printing? On url shortener.html, settle Can I change the destination before moving to Create Your Custom QR Code. Frequently Asked Questions Are short links safe for payments? On url shortener.html, settle Are short links safe for before moving to Frequently Asked Questions.
 
 
-===== __SITE_URL__/utm-builder.html =====
-UTM Builder — Add Campaign Parameters to Any URL · __NAME__ 
+===== https://qrcode-ai-cxz.pages.dev/utm-builder.html =====
+UTM Builder — Add Campaign Parameters to Any URL · QRCode AI 
  Skip to content 
  Platform tool 
  UTM Builder for QR Campaigns 
@@ -1137,8 +1137,8 @@ UTM Builder — Add Campaign Parameters to Any URL · __NAME__
  Frequently Asked Questions Which UTMs should a QR code carry? On utm builder.html, settle Which UTMs should a QR before moving to Frequently Asked Questions. Create Your Custom QR Code with AI Art Does a QR code break UTM parameters? On utm builder.html, settle Does a QR code break before moving to Create Your Custom QR Code. Frequently Asked Questions Can I track scans without UTM parameters? On utm builder.html, settle Can I track scans without before moving to Frequently Asked Questions.
 
 
-===== __SITE_URL__/barcode-generator/editor.html =====
-Barcode Generator: Code 128, EAN-13, Data Matrix · __NAME__ 
+===== https://qrcode-ai-cxz.pages.dev/barcode-generator/editor.html =====
+Barcode Generator: Code 128, EAN-13, Data Matrix · QRCode AI 
  Skip to content 
  Barcode generator 
  Barcode Generator 
@@ -1221,7 +1221,7 @@ Barcode Generator: Code 128, EAN-13, Data Matrix · __NAME__
  While reading Barcode Generator: Code 128, EAN-13, Data Matrix ·, you may also want Subprocessors · Missing page help · Pricing · Service levels .
 
 
-===== __SITE_URL__/barcode-generator/ =====
+===== https://qrcode-ai-cxz.pages.dev/barcode-generator/ =====
 Barcode Generators — All Formats 
  Skip to content 
  All formats 
@@ -1256,7 +1256,7 @@ Barcode Generators — All Formats
  All 10 barcode formats Which barcode format should I use? On barcode generator, settle Which barcode format should I before moving to All 10 barcode formats. Frequently asked questions Are check digits calculated for me? On barcode generator, settle Are check digits calculated for before moving to Frequently asked questions. All 10 barcode formats What size do barcodes need to be? On barcode generator, settle What size do barcodes need before moving to All 10 barcode formats.
 
 
-===== __SITE_URL__/barcode-generator/code-128/ =====
+===== https://qrcode-ai-cxz.pages.dev/barcode-generator/code-128/ =====
 Free Code 128 Barcode Generator 
  Skip to content 
  Code 128 Barcode 
@@ -1298,7 +1298,7 @@ Free Code 128 Barcode Generator
  While reading Free Code 128 Barcode Generator, you may also want Report abuse · Affiliate program · Terms of service · Sign in to your workspace .
 
 
-===== __SITE_URL__/barcode-generator/code-39/ =====
+===== https://qrcode-ai-cxz.pages.dev/barcode-generator/code-39/ =====
 Free Code 39 Barcode Generator 
  Skip to content 
  Code 39 Barcode 
@@ -1340,7 +1340,7 @@ Free Code 39 Barcode Generator
  While reading Free Code 39 Barcode Generator, you may also want Template library · Licence · Platform features · Contact the team .
 
 
-===== __SITE_URL__/barcode-generator/data-matrix/ =====
+===== https://qrcode-ai-cxz.pages.dev/barcode-generator/data-matrix/ =====
 Free Data Matrix Barcode Generator (ECC-200) 
  Skip to content 
  Data Matrix Barcode 
@@ -1382,7 +1382,7 @@ Free Data Matrix Barcode Generator (ECC-200)
  While reading Free Data Matrix Barcode Generator (ECC-200), you may also want Pricing · Service levels · About the project · Privacy policy .
 
 
-===== __SITE_URL__/barcode-generator/ean-13/ =====
+===== https://qrcode-ai-cxz.pages.dev/barcode-generator/ean-13/ =====
 Free EAN-13 Barcode Generator 
  Skip to content 
  EAN-13 Barcode 
@@ -1424,7 +1424,7 @@ Free EAN-13 Barcode Generator
  While reading Free EAN-13 Barcode Generator, you may also want Privacy policy · Affiliate terms · Workspace dashboard · Data processing agreement .
 
 
-===== __SITE_URL__/barcode-generator/ean-8/ =====
+===== https://qrcode-ai-cxz.pages.dev/barcode-generator/ean-8/ =====
 Free EAN-8 Barcode Generator 
  Skip to content 
  EAN-8 Barcode 
@@ -1466,7 +1466,7 @@ Free EAN-8 Barcode Generator
  While reading Free EAN-8 Barcode Generator, you may also want Affiliate program · Terms of service · Sign in to your workspace · Help centre .
 
 
-===== __SITE_URL__/barcode-generator/gs1-128/ =====
+===== https://qrcode-ai-cxz.pages.dev/barcode-generator/gs1-128/ =====
 Free GS1-128 Barcode Generator 
  Skip to content 
  GS1-128 Barcode 
@@ -1508,7 +1508,7 @@ Free GS1-128 Barcode Generator
  While reading Free GS1-128 Barcode Generator, you may also want Workspace dashboard · Data processing agreement · AI QR code art · Template library .
 
 
-===== __SITE_URL__/barcode-generator/isbn/ =====
+===== https://qrcode-ai-cxz.pages.dev/barcode-generator/isbn/ =====
 Free ISBN Barcode Generator 
  Skip to content 
  ISBN Barcode 
@@ -1550,7 +1550,7 @@ Free ISBN Barcode Generator
  While reading Free ISBN Barcode Generator, you may also want Affiliate program · Terms of service · Sign in to your workspace · Help centre .
 
 
-===== __SITE_URL__/barcode-generator/itf-14/ =====
+===== https://qrcode-ai-cxz.pages.dev/barcode-generator/itf-14/ =====
 Free ITF-14 Barcode Generator 
  Skip to content 
  ITF-14 Barcode 
@@ -1592,7 +1592,7 @@ Free ITF-14 Barcode Generator
  While reading Free ITF-14 Barcode Generator, you may also want Template library · Licence · Platform features · Contact the team .
 
 
-===== __SITE_URL__/barcode-generator/upc-a/ =====
+===== https://qrcode-ai-cxz.pages.dev/barcode-generator/upc-a/ =====
 Free UPC-A Barcode Generator 
  Skip to content 
  UPC-A Barcode 
@@ -1634,7 +1634,7 @@ Free UPC-A Barcode Generator
  While reading Free UPC-A Barcode Generator, you may also want Pricing · Service levels · About the project · Privacy policy .
 
 
-===== __SITE_URL__/barcode-generator/upc-e/ =====
+===== https://qrcode-ai-cxz.pages.dev/barcode-generator/upc-e/ =====
 Free UPC-E Barcode Generator 
  Skip to content 
  UPC-E Barcode 
@@ -1676,7 +1676,7 @@ Free UPC-E Barcode Generator
  While reading Free UPC-E Barcode Generator, you may also want Data processing agreement · AI QR code art · Template library · Licence .
 
 
-===== __SITE_URL__/legal/affiliate-program-terms.html =====
+===== https://qrcode-ai-cxz.pages.dev/legal/affiliate-program-terms.html =====
 Affiliate Program Terms 
  Skip to content 
  Affiliate Program Terms 
@@ -1684,7 +1684,7 @@ Affiliate Program Terms
  This document applies to this service and forms part of the agreement between you and the service operator. 
  Page summary 
  What this page covers: Affiliate Program Terms 
- Terms governing participation in the __NAME__ affiliate program, including eligibility, commission attribution, brand use and termination. The guidance here is arranged around 1. Eligibility, 2. Commissions, 3. Attribution, 4. Brand use, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
+ Terms governing participation in the QRCode AI affiliate program, including eligibility, commission attribution, brand use and termination. The guidance here is arranged around 1. Eligibility, 2. Commissions, 3. Attribution, 4. Brand use, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
  The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform. 
  Section What it says here When to use it 
  1. Eligibility The program is open to individuals and businesses with an established audience in digital media, education, software, retail or marketing. Applications are reviewed and Read this part of Affiliate Program Terms before choosing a format for legal/affiliate program terms.html. 2. Commissions Starter tier — 20% of net subscription revenue. Pro tier — 30%, with a 60-day cookie window. Studio tier — 40%, with a 90-day Read this part of Affiliate Program Terms before choosing a format for legal/affiliate program terms.html. 3. Attribution A conversion is attributed to the last qualifying affiliate link that the customer clicked within the cookie window. Self-referrals, incentivized clicks and purchases made Read this part of Affiliate Program Terms before choosing a format for legal/affiliate program terms.html. 4. Brand use You may use approved brand assets and copy the provided promotional templates. You may not make performance claims we have not made, bid on Read this part of Affiliate Program Terms before choosing a format for legal/affiliate program terms.html. 5. Disclosure Where your jurisdiction requires it, disclose your affiliate relationship clearly and conspicuously. FTC, ASA and comparable rules in other markets apply to your promotions. Read this part of Affiliate Program Terms before choosing a format for legal/affiliate program terms.html. 6. Prohibited promotion No spam, no incentivized traffic, no misleading claims of earnings, and no bidding on our brand name or close variants in search or social Read this part of Affiliate Program Terms before choosing a format for legal/affiliate program terms.html. 
@@ -1692,47 +1692,47 @@ Affiliate Program Terms
  While reading Affiliate Program Terms, you may also want Licence · Platform features · Contact the team · Report abuse .
 
 
-===== __SITE_URL__/legal/dpa.html =====
+===== https://qrcode-ai-cxz.pages.dev/legal/dpa.html =====
 Data Processing Agreement 
  Skip to content 
  Data Processing Agreement 
- Last updated: October 2026 1. Scope This Data Processing Agreement forms part of the agreement between you (the Controller) and __NAME__ (the Processor). It applies where we process personal data on your behalf in connection with the service. 2. Roles of the parties You are the controller of the personal data you upload and the data your end users generate. __NAME__ acts as processor and processes that data only on your documented instructions. 3. Processing details Subject matter and duration The subject matter is the operation of the QR code platform: account administration, code generation, short link resolution and scan analytics. Duration is the term of your subscription. Categories of data Account data: name, email, billing details. Customer content: the payloads you encode, including contact details or credentials such as WiFi passwords. End user data: anonymized scan events (time, coarse location, device class, referrer, UTM parameters). Nature of processing Collection, storage, retrieval, consultation, use, aggregation, restriction and erasure — all strictly to provide the service. 4. Subprocessors You authorize the use of the subprocessors listed in our public register. We give at least 30 days notice of intended additions, and you may object on reasonable data-protection grounds. 5. Security measures TLS 1.3 in transit and AES-256 at rest. Least-privilege production access with audited logging. Annual third-party penetration testing. Documented incident response with 72-hour breach notification. 6. Data subject requests We assist you in responding to data subject requests. Where we receive a request directly, we forward it to you within three business days. 7. Audit You may audit our compliance once per year, or after a material incident, on 30 days notice. We also offer a current SOC 2 Type II report under NDA. 8. International transfers Transfers outside the EEA rely on Standard Contractual Clauses, supplemented by the UK Addendum where the UK is concerned. 9. Deletion On termination we delete or irreversibly anonymize customer data within 90 days, except where retention is required by law. 10. Signatures Signing our order form or using the service in production constitutes acceptance of this DPA. 
+ Last updated: October 2026 1. Scope This Data Processing Agreement forms part of the agreement between you (the Controller) and QRCode AI (the Processor). It applies where we process personal data on your behalf in connection with the service. 2. Roles of the parties You are the controller of the personal data you upload and the data your end users generate. QRCode AI acts as processor and processes that data only on your documented instructions. 3. Processing details Subject matter and duration The subject matter is the operation of the QR code platform: account administration, code generation, short link resolution and scan analytics. Duration is the term of your subscription. Categories of data Account data: name, email, billing details. Customer content: the payloads you encode, including contact details or credentials such as WiFi passwords. End user data: anonymized scan events (time, coarse location, device class, referrer, UTM parameters). Nature of processing Collection, storage, retrieval, consultation, use, aggregation, restriction and erasure — all strictly to provide the service. 4. Subprocessors You authorize the use of the subprocessors listed in our public register. We give at least 30 days notice of intended additions, and you may object on reasonable data-protection grounds. 5. Security measures TLS 1.3 in transit and AES-256 at rest. Least-privilege production access with audited logging. Annual third-party penetration testing. Documented incident response with 72-hour breach notification. 6. Data subject requests We assist you in responding to data subject requests. Where we receive a request directly, we forward it to you within three business days. 7. Audit You may audit our compliance once per year, or after a material incident, on 30 days notice. We also offer a current SOC 2 Type II report under NDA. 8. International transfers Transfers outside the EEA rely on Standard Contractual Clauses, supplemented by the UK Addendum where the UK is concerned. 9. Deletion On termination we delete or irreversibly anonymize customer data within 90 days, except where retention is required by law. 10. Signatures Signing our order form or using the service in production constitutes acceptance of this DPA. 
  This document applies to this service and forms part of the agreement between you and the service operator. 
  Page summary 
  What this page covers: Data Processing Agreement 
- The DPA governing how __NAME__ processes personal data on behalf of customers, including processing instructions, security measures and audit rights. The guidance here is arranged around 1. Scope, 2. Roles of the parties, 3. Processing details, 4. Subprocessors, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
+ The DPA governing how QRCode AI processes personal data on behalf of customers, including processing instructions, security measures and audit rights. The guidance here is arranged around 1. Scope, 2. Roles of the parties, 3. Processing details, 4. Subprocessors, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
  The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform. 
  Section What it says here When to use it 
- 1. Scope This Data Processing Agreement forms part of the agreement between you (the Controller) and __NAME__ (the Processor). It applies where we process Read this part of Data Processing Agreement before choosing a format for legal/dpa.html. 2. Roles of the parties You are the controller of the personal data you upload and the data your end users generate. __NAME__ acts as processor and Read this part of Data Processing Agreement before choosing a format for legal/dpa.html. 3. Processing details The subject matter is the operation of the QR code platform: account administration, code generation, short link resolution and scan analytics. Duration is the Read this part of Data Processing Agreement before choosing a format for legal/dpa.html. 4. Subprocessors You authorize the use of the subprocessors listed in our public register. We give at least 30 days notice of intended additions, and you Read this part of Data Processing Agreement before choosing a format for legal/dpa.html. 5. Security measures TLS 1.3 in transit and AES-256 at rest. Least-privilege production access with audited logging. Annual third-party penetration testing. Documented incident response with 72-hour breach Read this part of Data Processing Agreement before choosing a format for legal/dpa.html. 6. Data subject requests We assist you in responding to data subject requests. Where we receive a request directly, we forward it to you within three business days. Read this part of Data Processing Agreement before choosing a format for legal/dpa.html. 
+ 1. Scope This Data Processing Agreement forms part of the agreement between you (the Controller) and QRCode AI (the Processor). It applies where we process Read this part of Data Processing Agreement before choosing a format for legal/dpa.html. 2. Roles of the parties You are the controller of the personal data you upload and the data your end users generate. QRCode AI acts as processor and Read this part of Data Processing Agreement before choosing a format for legal/dpa.html. 3. Processing details The subject matter is the operation of the QR code platform: account administration, code generation, short link resolution and scan analytics. Duration is the Read this part of Data Processing Agreement before choosing a format for legal/dpa.html. 4. Subprocessors You authorize the use of the subprocessors listed in our public register. We give at least 30 days notice of intended additions, and you Read this part of Data Processing Agreement before choosing a format for legal/dpa.html. 5. Security measures TLS 1.3 in transit and AES-256 at rest. Least-privilege production access with audited logging. Annual third-party penetration testing. Documented incident response with 72-hour breach Read this part of Data Processing Agreement before choosing a format for legal/dpa.html. 6. Data subject requests We assist you in responding to data subject requests. Where we receive a request directly, we forward it to you within three business days. Read this part of Data Processing Agreement before choosing a format for legal/dpa.html. 
  Browse the full set of content types from the QR code generator index or the barcode generator index . 
  While reading Data Processing Agreement, you may also want Sign in to your workspace · Help centre · Subprocessors · Missing page help .
 
 
-===== __SITE_URL__/legal/license.html =====
+===== https://qrcode-ai-cxz.pages.dev/legal/license.html =====
 License 
  Skip to content 
  License 
- Last updated: October 2026 1. Output license QR codes, QR code artwork and images you generate are yours. We claim no ownership of your generated output and impose no royalty or attribution requirement on it. 2. Commercial use You may use generated codes in commercial materials — packaging, print, signage, digital campaigns — on any plan, including the free tier. 3. Brand assets The __NAME__ name, logo, product screenshots and marketing copy are trademarks of their owner. You may not use them in a way that suggests endorsement, affiliation or partnership without written permission. This restriction does not apply to fair use references such as reviews or tutorials. 4. Fonts The interface is set in Gabarito and TWK Issey. Both are distributed under licenses that permit embedding in web pages and documents. Redistribution of the font binaries themselves is not permitted beyond the terms of their respective licenses. 5. Templates Template designs may be used freely in personal and commercial work. You may not resell templates as a competing product or include them in a template library you distribute. 6. Third-party content Content you upload remains subject to your own rights and obligations. You confirm you have the necessary rights to upload and encode it. 7. Reverse engineering You may not attempt to reverse engineer, decompile or extract source code from the service except where such restriction is prohibited by applicable law. 8. No warranty on output We do not warrant that a generated code will scan in every reader, at every size or under every condition. Test your code in the target environment before large-scale printing. 
+ Last updated: October 2026 1. Output license QR codes, QR code artwork and images you generate are yours. We claim no ownership of your generated output and impose no royalty or attribution requirement on it. 2. Commercial use You may use generated codes in commercial materials — packaging, print, signage, digital campaigns — on any plan, including the free tier. 3. Brand assets The QRCode AI name, logo, product screenshots and marketing copy are trademarks of their owner. You may not use them in a way that suggests endorsement, affiliation or partnership without written permission. This restriction does not apply to fair use references such as reviews or tutorials. 4. Fonts The interface is set in Gabarito and TWK Issey. Both are distributed under licenses that permit embedding in web pages and documents. Redistribution of the font binaries themselves is not permitted beyond the terms of their respective licenses. 5. Templates Template designs may be used freely in personal and commercial work. You may not resell templates as a competing product or include them in a template library you distribute. 6. Third-party content Content you upload remains subject to your own rights and obligations. You confirm you have the necessary rights to upload and encode it. 7. Reverse engineering You may not attempt to reverse engineer, decompile or extract source code from the service except where such restriction is prohibited by applicable law. 8. No warranty on output We do not warrant that a generated code will scan in every reader, at every size or under every condition. Test your code in the target environment before large-scale printing. 
  This document applies to this service and forms part of the agreement between you and the service operator. 
  Page summary 
  What this page covers: License 
- Terms governing use of __NAME__ output, brand assets, fonts and templates, including commercial rights and prohibited uses. The guidance here is arranged around 1. Output license, 2. Commercial use, 3. Brand assets, 4. Fonts, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
+ Terms governing use of QRCode AI output, brand assets, fonts and templates, including commercial rights and prohibited uses. The guidance here is arranged around 1. Output license, 2. Commercial use, 3. Brand assets, 4. Fonts, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
  The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform. 
  Section What it says here When to use it 
- 1. Output license QR codes, QR code artwork and images you generate are yours. We claim no ownership of your generated output and impose no royalty or Read this part of License before choosing a format for legal/license.html. 2. Commercial use You may use generated codes in commercial materials — packaging, print, signage, digital campaigns — on any plan, including the free tier. Read this part of License before choosing a format for legal/license.html. 3. Brand assets The __NAME__ name, logo, product screenshots and marketing copy are trademarks of their owner. You may not use them in a way Read this part of License before choosing a format for legal/license.html. 4. Fonts The interface is set in Gabarito and TWK Issey. Both are distributed under licenses that permit embedding in web pages and documents. Redistribution of Read this part of License before choosing a format for legal/license.html. 5. Templates Template designs may be used freely in personal and commercial work. You may not resell templates as a competing product or include them in Read this part of License before choosing a format for legal/license.html. 6. Third-party content Content you upload remains subject to your own rights and obligations. You confirm you have the necessary rights to upload and encode it. Read this part of License before choosing a format for legal/license.html. 
+ 1. Output license QR codes, QR code artwork and images you generate are yours. We claim no ownership of your generated output and impose no royalty or Read this part of License before choosing a format for legal/license.html. 2. Commercial use You may use generated codes in commercial materials — packaging, print, signage, digital campaigns — on any plan, including the free tier. Read this part of License before choosing a format for legal/license.html. 3. Brand assets The QRCode AI name, logo, product screenshots and marketing copy are trademarks of their owner. You may not use them in a way Read this part of License before choosing a format for legal/license.html. 4. Fonts The interface is set in Gabarito and TWK Issey. Both are distributed under licenses that permit embedding in web pages and documents. Redistribution of Read this part of License before choosing a format for legal/license.html. 5. Templates Template designs may be used freely in personal and commercial work. You may not resell templates as a competing product or include them in Read this part of License before choosing a format for legal/license.html. 6. Third-party content Content you upload remains subject to your own rights and obligations. You confirm you have the necessary rights to upload and encode it. Read this part of License before choosing a format for legal/license.html. 
  Browse the full set of content types from the QR code generator index or the barcode generator index . 
  While reading License, you may also want Terms of service · Sign in to your workspace · Help centre · Subprocessors .
 
 
-===== __SITE_URL__/legal/privacy-policy.html =====
+===== https://qrcode-ai-cxz.pages.dev/legal/privacy-policy.html =====
 Privacy Policy 
  Skip to content 
  Privacy Policy 
- Last updated: October 2026 1. Information we collect Information you provide When you create an account we collect your name, email address, billing details and workspace preferences. When you contact support we keep the message and our reply so we have a record of the resolution. Scan analytics __NAME__ collects non-personal, anonymized data from scans, including scan locations, device types, times of scans, and total scan counts. This data is used to provide insights into engagement patterns without gathering personal identifiers. Content you encode The content you place inside a QR code — a URL, a WiFi password, a contact card — is processed in memory to produce the QR pattern. Static codes are generated on your device or on our servers in an ephemeral buffer that is discarded after the response is returned. We do not build a searchable index of the contents you generate. 2. How we use information To provide, maintain and improve the service. To render scan analytics for codes you own. To detect and block fraudulent or abusive scans. To send service notices, billing receipts and security alerts. To comply with legal obligations and enforce our terms. 3. Legal bases (GDPR) We rely on contract performance for data needed to run your account, legitimate interests for security and service improvement, and consent for marketing email. You may withdraw consent at any time. 4. Sharing We do not sell personal information. We share data only with subprocessors listed in our subprocessor register, and where required to comply with law or respond to valid legal process. 5. Retention Account data: kept while your account is active, then deleted within 90 days. Scan analytics: retained for the period on your plan, then aggregated irreversibly. Support correspondence: retained for 24 months. Billing records: retained as required by tax law. 6. Your rights You may request access, correction, export, deletion, restriction or objection. If you are in the EU or UK you also have the right to lodge a complaint with your supervisory authority. 7. Security Data is encrypted in transit with TLS 1.3 and at rest with AES-256. Access to production data follows least-privilege rules and is logged. QR codes are tamper-proof, GDPR-compliant, and run on encrypted servers with built-in anti-scam protection. 8. International transfers Data may be processed outside your country of residence using Standard Contractual Clauses approved by the European Commission. 9. Children The service is not directed at children under 13 and we do not knowingly collect their information. 10. Changes to this policy Material changes are announced by email and in-product at least 14 days before they take effect. 
+ Last updated: October 2026 1. Information we collect Information you provide When you create an account we collect your name, email address, billing details and workspace preferences. When you contact support we keep the message and our reply so we have a record of the resolution. Scan analytics QRCode AI collects non-personal, anonymized data from scans, including scan locations, device types, times of scans, and total scan counts. This data is used to provide insights into engagement patterns without gathering personal identifiers. Content you encode The content you place inside a QR code — a URL, a WiFi password, a contact card — is processed in memory to produce the QR pattern. Static codes are generated on your device or on our servers in an ephemeral buffer that is discarded after the response is returned. We do not build a searchable index of the contents you generate. 2. How we use information To provide, maintain and improve the service. To render scan analytics for codes you own. To detect and block fraudulent or abusive scans. To send service notices, billing receipts and security alerts. To comply with legal obligations and enforce our terms. 3. Legal bases (GDPR) We rely on contract performance for data needed to run your account, legitimate interests for security and service improvement, and consent for marketing email. You may withdraw consent at any time. 4. Sharing We do not sell personal information. We share data only with subprocessors listed in our subprocessor register, and where required to comply with law or respond to valid legal process. 5. Retention Account data: kept while your account is active, then deleted within 90 days. Scan analytics: retained for the period on your plan, then aggregated irreversibly. Support correspondence: retained for 24 months. Billing records: retained as required by tax law. 6. Your rights You may request access, correction, export, deletion, restriction or objection. If you are in the EU or UK you also have the right to lodge a complaint with your supervisory authority. 7. Security Data is encrypted in transit with TLS 1.3 and at rest with AES-256. Access to production data follows least-privilege rules and is logged. QR codes are tamper-proof, GDPR-compliant, and run on encrypted servers with built-in anti-scam protection. 8. International transfers Data may be processed outside your country of residence using Standard Contractual Clauses approved by the European Commission. 9. Children The service is not directed at children under 13 and we do not knowingly collect their information. 10. Changes to this policy Material changes are announced by email and in-product at least 14 days before they take effect. 
  This document applies to this service and forms part of the agreement between you and the service operator. 
  Page summary 
  What this page covers: Privacy Policy 
- How __NAME__ collects, uses, stores and protects data, including scan analytics, account information and your rights under GDPR and CCPA. The guidance here is arranged around 1. Information we collect, 2. How we use information, 3. Legal bases (GDPR), 4. Sharing, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
+ How QRCode AI collects, uses, stores and protects data, including scan analytics, account information and your rights under GDPR and CCPA. The guidance here is arranged around 1. Information we collect, 2. How we use information, 3. Legal bases (GDPR), 4. Sharing, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
  The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform. 
  Section What it says here When to use it 
  1. Information we collect When you create an account we collect your name, email address, billing details and workspace preferences. When you contact support we keep the message Read this part of Privacy Policy before choosing a format for legal/privacy policy.html. 2. How we use information To provide, maintain and improve the service. To render scan analytics for codes you own. To detect and block fraudulent or abusive scans. To Read this part of Privacy Policy before choosing a format for legal/privacy policy.html. 3. Legal bases (GDPR) We rely on contract performance for data needed to run your account, legitimate interests for security and service improvement, and consent for marketing email. Read this part of Privacy Policy before choosing a format for legal/privacy policy.html. 4. Sharing We do not sell personal information. We share data only with subprocessors listed in our subprocessor register, and where required to comply with law Read this part of Privacy Policy before choosing a format for legal/privacy policy.html. 5. Retention Account data: kept while your account is active, then deleted within 90 days. Scan analytics: retained for the period on your plan, then aggregated Read this part of Privacy Policy before choosing a format for legal/privacy policy.html. 6. Your rights You may request access, correction, export, deletion, restriction or objection. If you are in the EU or UK you also have the right to Read this part of Privacy Policy before choosing a format for legal/privacy policy.html. 
@@ -1740,23 +1740,23 @@ Privacy Policy
  While reading Privacy Policy, you may also want Affiliate terms · Workspace dashboard · Data processing agreement · AI QR code art .
 
 
-===== __SITE_URL__/legal/report-abuse.html =====
+===== https://qrcode-ai-cxz.pages.dev/legal/report-abuse.html =====
 Report Abuse 
  Skip to content 
  Report Abuse 
- Last updated: October 2026 Report a QR code If you scanned a QR code that led to malware, a phishing page, an impersonation profile, or content that infringes your rights, report it here. Include the URL, when you scanned it, and a screenshot if you have one. What happens next Triage within 24 hours by the trust and safety team. If the code is confirmed malicious, the destination is blocked globally and existing short links are disabled. The creator is notified and, where the abuse is severe, the account is suspended. You are informed of the outcome when the review closes. Built-in protections __NAME__ already ships with anti-scam protection that flags newly registered domains, homograph characters and known phishing infrastructure before a code is distributed. Reporting complements these by covering content that passes automated checks. What we cannot do We cannot remove content hosted on third-party sites, take down an account on another platform, or investigate activity where the QR code was created outside our service. For those, report to the relevant hosting provider or platform. Legal process Subpoenas and court orders are handled by our legal team. Submit legal process to the address in your order form, including the case number and the requested scope. 
+ Last updated: October 2026 Report a QR code If you scanned a QR code that led to malware, a phishing page, an impersonation profile, or content that infringes your rights, report it here. Include the URL, when you scanned it, and a screenshot if you have one. What happens next Triage within 24 hours by the trust and safety team. If the code is confirmed malicious, the destination is blocked globally and existing short links are disabled. The creator is notified and, where the abuse is severe, the account is suspended. You are informed of the outcome when the review closes. Built-in protections QRCode AI already ships with anti-scam protection that flags newly registered domains, homograph characters and known phishing infrastructure before a code is distributed. Reporting complements these by covering content that passes automated checks. What we cannot do We cannot remove content hosted on third-party sites, take down an account on another platform, or investigate activity where the QR code was created outside our service. For those, report to the relevant hosting provider or platform. Legal process Subpoenas and court orders are handled by our legal team. Submit legal process to the address in your order form, including the case number and the requested scope. 
  This document applies to this service and forms part of the agreement between you and the service operator. 
  Page summary 
  What this page covers: Report Abuse 
- Report a malicious, misleading or infringing QR code created with __NAME__. Reviewed within 24 hours with enforcement action where warranted. The guidance here is arranged around Report a QR code, What happens next, Built-in protections, What we cannot do, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
+ Report a malicious, misleading or infringing QR code created with QRCode AI. Reviewed within 24 hours with enforcement action where warranted. The guidance here is arranged around Report a QR code, What happens next, Built-in protections, What we cannot do, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
  The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform. 
  Section What it says here When to use it 
- Report a QR code If you scanned a QR code that led to malware, a phishing page, an impersonation profile, or content that infringes your rights, report it Read this part of Report Abuse before choosing a format for legal/report abuse.html. What happens next Triage within 24 hours by the trust and safety team. If the code is confirmed malicious, the destination is blocked globally and existing short Read this part of Report Abuse before choosing a format for legal/report abuse.html. Built-in protections __NAME__ already ships with anti-scam protection that flags newly registered domains, homograph characters and known phishing infrastructure before a code is distributed. Read this part of Report Abuse before choosing a format for legal/report abuse.html. What we cannot do We cannot remove content hosted on third-party sites, take down an account on another platform, or investigate activity where the QR code was created Read this part of Report Abuse before choosing a format for legal/report abuse.html. Legal process Subpoenas and court orders are handled by our legal team. Submit legal process to the address in your order form, including the case number Read this part of Report Abuse before choosing a format for legal/report abuse.html. 
+ Report a QR code If you scanned a QR code that led to malware, a phishing page, an impersonation profile, or content that infringes your rights, report it Read this part of Report Abuse before choosing a format for legal/report abuse.html. What happens next Triage within 24 hours by the trust and safety team. If the code is confirmed malicious, the destination is blocked globally and existing short Read this part of Report Abuse before choosing a format for legal/report abuse.html. Built-in protections QRCode AI already ships with anti-scam protection that flags newly registered domains, homograph characters and known phishing infrastructure before a code is distributed. Read this part of Report Abuse before choosing a format for legal/report abuse.html. What we cannot do We cannot remove content hosted on third-party sites, take down an account on another platform, or investigate activity where the QR code was created Read this part of Report Abuse before choosing a format for legal/report abuse.html. Legal process Subpoenas and court orders are handled by our legal team. Submit legal process to the address in your order form, including the case number Read this part of Report Abuse before choosing a format for legal/report abuse.html. 
  Browse the full set of content types from the QR code generator index or the barcode generator index . 
  While reading Report Abuse, you may also want AI QR code art · Template library · Licence · Platform features .
 
 
-===== __SITE_URL__/legal/sla.html =====
+===== https://qrcode-ai-cxz.pages.dev/legal/sla.html =====
 Service Level Agreement 
  Skip to content 
  Service Level Agreement 
@@ -1764,7 +1764,7 @@ Service Level Agreement
  This document applies to this service and forms part of the agreement between you and the service operator. 
  Page summary 
  What this page covers: Service Level Agreement 
- __NAME__ uptime commitments, measurement methodology, service credits and planned maintenance terms for paid plans. The guidance here is arranged around 1. Commitment, 2. Targets, 3. Measurement, 4. Service credits, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
+ QRCode AI uptime commitments, measurement methodology, service credits and planned maintenance terms for paid plans. The guidance here is arranged around 1. Commitment, 2. Targets, 3. Measurement, 4. Service credits, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
  The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform. 
  Section What it says here When to use it 
  1. Commitment For paid plans we commit to a monthly uptime percentage, measured as the fraction of minutes in the month during which the generation and Read this part of Service Level Agreement before choosing a format for legal/sla.html. 2. Targets Pro plan — 99.9% monthly uptime. Team plan — 99.95% monthly uptime, with a 99.99% latency target on link resolution. Read this part of Service Level Agreement before choosing a format for legal/sla.html. 3. Measurement Uptime is measured from external probes at five-minute intervals. Planned maintenance announced at least 48 hours in advance is excluded from the calculation. Read this part of Service Level Agreement before choosing a format for legal/sla.html. 4. Service credits Credits are applied automatically to the next invoice; no claim submission is required for incidents we already detect. Read this part of Service Level Agreement before choosing a format for legal/sla.html. 5. Support response targets Pro — first response within 8 business hours. Team — first response within 4 business hours. Sev-1 incidents — acknowledgement within 1 hour, 24/7. Read this part of Service Level Agreement before choosing a format for legal/sla.html. 6. Exclusions Uptime commitments do not apply to beta features, third-party services you embed, or failures caused by your own configuration, such as DNS or firewall Read this part of Service Level Agreement before choosing a format for legal/sla.html. 
@@ -1772,7 +1772,7 @@ Service Level Agreement
  While reading Service Level Agreement, you may also want Privacy policy · Affiliate terms · Workspace dashboard · Data processing agreement .
 
 
-===== __SITE_URL__/legal/subprocessors.html =====
+===== https://qrcode-ai-cxz.pages.dev/legal/subprocessors.html =====
 Subprocessors 
  Skip to content 
  Subprocessors 
@@ -1780,7 +1780,7 @@ Subprocessors
  This document applies to this service and forms part of the agreement between you and the service operator. 
  Page summary 
  What this page covers: Subprocessors 
- The complete register of subprocessors __NAME__ relies on, with the purpose and data categories each one handles, and the notice period for changes. The guidance here is arranged around How we manage subprocessors, Register, Objection process, Subprocessor changes, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
+ The complete register of subprocessors QRCode AI relies on, with the purpose and data categories each one handles, and the notice period for changes. The guidance here is arranged around How we manage subprocessors, Register, Objection process, Subprocessor changes, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
  The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform. 
  Section What it says here When to use it 
  How we manage subprocessors We maintain a short, auditable list of vendors that process customer data on our instructions. Each is bound by contract to our data-protection terms Read this part of Subprocessors before choosing a format for legal/subprocessors.html. Register Cloud hosting — infrastructure, encryption and backups. Data: all service data. Object storage and CDN — static assets and user uploads. Data: uploaded files Read this part of Subprocessors before choosing a format for legal/subprocessors.html. Objection process If you have a data-protection reason to object to a new subprocessor, notify us within the notice window. We will work in good faith Read this part of Subprocessors before choosing a format for legal/subprocessors.html. Subprocessor changes Material updates are posted on this page with an effective date. Historical changes are listed below so you can audit the sequence over time. Read this part of Subprocessors before choosing a format for legal/subprocessors.html. 
@@ -1788,23 +1788,23 @@ Subprocessors
  While reading Subprocessors, you may also want Help centre · Subprocessors · Missing page help · Pricing .
 
 
-===== __SITE_URL__/legal/terms-of-service.html =====
+===== https://qrcode-ai-cxz.pages.dev/legal/terms-of-service.html =====
 Terms of Service 
  Skip to content 
  Terms of Service 
- Last updated: October 2026 1. Agreement By accessing or using __NAME__ you agree to these terms. If you are using the service on behalf of an organization, you confirm you have authority to bind that organization. 2. Accounts You must provide accurate registration information. You are responsible for activity under your account. Notify us promptly if you suspect unauthorized access. 3. Acceptable use You may not use the service to distribute malware, conduct phishing, impersonate another person or organization, evade technical restrictions, or generate content that is unlawful in your jurisdiction. 4. Your content You retain all rights to the content you encode. You grant us only the narrow license needed to store, process and display that content in order to operate the service and provide scan analytics. 5. Intellectual property The service, including its software, design, templates and generated artwork styles, is owned by __NAME__ and protected by intellectual property law. These terms grant a limited, revocable, non-exclusive license to use the service as intended. 6. Plans and payment Free plan: no charge, no credit card, unlimited static codes. Paid plans: billed monthly or annually in advance, cancellable at any time. Refunds are issued pro-rata for unused prepaid periods, except where required otherwise by law. Prices exclude applicable taxes. 7. Availability We target high availability but do not guarantee uninterrupted service. Planned maintenance is announced in advance where practical. 8. Termination You may stop using the service at any time. We may suspend or terminate an account that breaches these terms, with notice where the breach is curable. 9. Disclaimers The service is provided on an "as is" and "as available" basis. We do not warrant that a generated code will scan in every reader, under every lighting condition, or at every size and distance. 10. Limitation of liability To the maximum extent permitted by law, our aggregate liability is limited to the amount you paid us in the twelve months before the claim. We are not liable for indirect or consequential damages. 11. Governing law These terms are governed by the laws applicable at our principal place of business, without regard to conflict-of-law rules. 12. Contact Questions about these terms can be sent through the contact page. 
+ Last updated: October 2026 1. Agreement By accessing or using QRCode AI you agree to these terms. If you are using the service on behalf of an organization, you confirm you have authority to bind that organization. 2. Accounts You must provide accurate registration information. You are responsible for activity under your account. Notify us promptly if you suspect unauthorized access. 3. Acceptable use You may not use the service to distribute malware, conduct phishing, impersonate another person or organization, evade technical restrictions, or generate content that is unlawful in your jurisdiction. 4. Your content You retain all rights to the content you encode. You grant us only the narrow license needed to store, process and display that content in order to operate the service and provide scan analytics. 5. Intellectual property The service, including its software, design, templates and generated artwork styles, is owned by QRCode AI and protected by intellectual property law. These terms grant a limited, revocable, non-exclusive license to use the service as intended. 6. Plans and payment Free plan: no charge, no credit card, unlimited static codes. Paid plans: billed monthly or annually in advance, cancellable at any time. Refunds are issued pro-rata for unused prepaid periods, except where required otherwise by law. Prices exclude applicable taxes. 7. Availability We target high availability but do not guarantee uninterrupted service. Planned maintenance is announced in advance where practical. 8. Termination You may stop using the service at any time. We may suspend or terminate an account that breaches these terms, with notice where the breach is curable. 9. Disclaimers The service is provided on an "as is" and "as available" basis. We do not warrant that a generated code will scan in every reader, under every lighting condition, or at every size and distance. 10. Limitation of liability To the maximum extent permitted by law, our aggregate liability is limited to the amount you paid us in the twelve months before the claim. We are not liable for indirect or consequential damages. 11. Governing law These terms are governed by the laws applicable at our principal place of business, without regard to conflict-of-law rules. 12. Contact Questions about these terms can be sent through the contact page. 
  This document applies to this service and forms part of the agreement between you and the service operator. 
  Page summary 
  What this page covers: Terms of Service 
- The terms governing your use of __NAME__, including acceptable use, intellectual property, payment, disclaimers and liability limits. The guidance here is arranged around 1. Agreement, 2. Accounts, 3. Acceptable use, 4. Your content, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
+ The terms governing your use of QRCode AI, including acceptable use, intellectual property, payment, disclaimers and liability limits. The guidance here is arranged around 1. Agreement, 2. Accounts, 3. Acceptable use, 4. Your content, in the order you would actually work through them: understand the scope, choose the settings, then check the details that matter once the code is in use. 
  The table below keeps the wording from those sections so you can see at a glance whether this is the right page for your job. Each extract is taken from this page only, not from a shared description of the platform. 
  Section What it says here When to use it 
- 1. Agreement By accessing or using __NAME__ you agree to these terms. If you are using the service on behalf of an organization, you Read this part of Terms of Service before choosing a format for legal/terms of service.html. 2. Accounts You must provide accurate registration information. You are responsible for activity under your account. Notify us promptly if you suspect unauthorized access. Read this part of Terms of Service before choosing a format for legal/terms of service.html. 3. Acceptable use You may not use the service to distribute malware, conduct phishing, impersonate another person or organization, evade technical restrictions, or generate content that is Read this part of Terms of Service before choosing a format for legal/terms of service.html. 4. Your content You retain all rights to the content you encode. You grant us only the narrow license needed to store, process and display that content Read this part of Terms of Service before choosing a format for legal/terms of service.html. 5. Intellectual property The service, including its software, design, templates and generated artwork styles, is owned by __NAME__ and protected by intellectual property law. These Read this part of Terms of Service before choosing a format for legal/terms of service.html. 6. Plans and payment Free plan: no charge, no credit card, unlimited static codes. Paid plans: billed monthly or annually in advance, cancellable at any time. Refunds are Read this part of Terms of Service before choosing a format for legal/terms of service.html. 
+ 1. Agreement By accessing or using QRCode AI you agree to these terms. If you are using the service on behalf of an organization, you Read this part of Terms of Service before choosing a format for legal/terms of service.html. 2. Accounts You must provide accurate registration information. You are responsible for activity under your account. Notify us promptly if you suspect unauthorized access. Read this part of Terms of Service before choosing a format for legal/terms of service.html. 3. Acceptable use You may not use the service to distribute malware, conduct phishing, impersonate another person or organization, evade technical restrictions, or generate content that is Read this part of Terms of Service before choosing a format for legal/terms of service.html. 4. Your content You retain all rights to the content you encode. You grant us only the narrow license needed to store, process and display that content Read this part of Terms of Service before choosing a format for legal/terms of service.html. 5. Intellectual property The service, including its software, design, templates and generated artwork styles, is owned by QRCode AI and protected by intellectual property law. These Read this part of Terms of Service before choosing a format for legal/terms of service.html. 6. Plans and payment Free plan: no charge, no credit card, unlimited static codes. Paid plans: billed monthly or annually in advance, cancellable at any time. Refunds are Read this part of Terms of Service before choosing a format for legal/terms of service.html. 
  Browse the full set of content types from the QR code generator index or the barcode generator index . 
  While reading Terms of Service, you may also want Contact the team · Report abuse · Affiliate program · Terms of service .
 
 
-===== __SITE_URL__/qr-code-generator/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/ =====
 QR Code Generators — All Types 
  Skip to content 
  All types 
@@ -1839,7 +1839,7 @@ QR Code Generators — All Types
  All 93 QR code types How many QR code types are supported? On qr code generator, settle How many QR code types before moving to All 93 QR code types. Frequently asked questions Do I need an account to create a QR code? On qr code generator, settle Do I need an account before moving to Frequently asked questions. All 93 QR code types Which format should I print? On qr code generator, settle Which format should I print? before moving to All 93 QR code types.
 
 
-===== __SITE_URL__/qr-code-generator/airbnb/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/airbnb/ =====
 Free Hosting QR Code Generator for Guest Instructions 
  Skip to content 
  Hosting QR Code 
@@ -1881,7 +1881,7 @@ Free Hosting QR Code Generator for Guest Instructions
  While reading Free Hosting QR Code Generator for Guest Instructions, you may also want Contact the team · Report abuse · Affiliate program · Terms of service .
 
 
-===== __SITE_URL__/qr-code-generator/amazon/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/amazon/ =====
 Free E-commerce QR Code Generator for Products and Listings 
  Skip to content 
  E-commerce QR Code 
@@ -1923,7 +1923,7 @@ Free E-commerce QR Code Generator for Products and Listings
  While reading Free E-commerce QR Code Generator for Products and, you may also want Licence · Platform features · Contact the team · Report abuse .
 
 
-===== __SITE_URL__/qr-code-generator/app-download/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/app-download/ =====
 Free App Download QR Code Generator for One Link 
  Skip to content 
  App Download QR Code 
@@ -1965,7 +1965,7 @@ Free App Download QR Code Generator for One Link
  While reading Free App Download QR Code Generator for One, you may also want Missing page help · Pricing · Service levels · About the project .
 
 
-===== __SITE_URL__/qr-code-generator/app-store-play-store/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/app-store-play-store/ =====
 Free App Store QR Code Generator for iOS and Android 
  Skip to content 
  App Store QR Code 
@@ -2007,7 +2007,7 @@ Free App Store QR Code Generator for iOS and Android
  While reading Free App Store QR Code Generator for iOS, you may also want Pricing · Service levels · About the project · Privacy policy .
 
 
-===== __SITE_URL__/qr-code-generator/appointment/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/appointment/ =====
 Free Appointment QR Code Generator for Bookings and Check-In 
  Skip to content 
  Appointment QR Code 
@@ -2049,7 +2049,7 @@ Free Appointment QR Code Generator for Bookings and Check-In
  While reading Free Appointment QR Code Generator for Bookings and, you may also want Report abuse · Affiliate program · Terms of service · Sign in to your workspace .
 
 
-===== __SITE_URL__/qr-code-generator/asset/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/asset/ =====
 Free Asset Tag QR Code Generator for Equipment and Inventory 
  Skip to content 
  Asset Tag QR Code 
@@ -2091,7 +2091,7 @@ Free Asset Tag QR Code Generator for Equipment and Inventory
  While reading Free Asset Tag QR Code Generator for Equipment, you may also want Template library · Licence · Platform features · Contact the team .
 
 
-===== __SITE_URL__/qr-code-generator/bitcoin/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/bitcoin/ =====
 Free Bitcoin QR Code Generator for Wallet Addresses 
  Skip to content 
  Bitcoin QR Code 
@@ -2133,7 +2133,7 @@ Free Bitcoin QR Code Generator for Wallet Addresses
  While reading Free Bitcoin QR Code Generator for Wallet Addresses, you may also want Affiliate terms · Workspace dashboard · Data processing agreement · AI QR code art .
 
 
-===== __SITE_URL__/qr-code-generator/calendly/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/calendly/ =====
 Free Scheduling QR Code Generator for Bookings 
  Skip to content 
  Scheduling QR Code 
@@ -2175,7 +2175,7 @@ Free Scheduling QR Code Generator for Bookings
  While reading Free Scheduling QR Code Generator for Bookings, you may also want About the project · Privacy policy · Affiliate terms · Workspace dashboard .
 
 
-===== __SITE_URL__/qr-code-generator/canva/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/canva/ =====
 Free Canva QR Code Generator for Design Imports 
  Skip to content 
  Design Tool QR Code 
@@ -2217,7 +2217,7 @@ Free Canva QR Code Generator for Design Imports
  While reading Free Canva QR Code Generator for Design Imports, you may also want About the project · Privacy policy · Affiliate terms · Workspace dashboard .
 
 
-===== __SITE_URL__/qr-code-generator/certificate/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/certificate/ =====
 Free Certificate QR Code Generator for Badges 
  Skip to content 
  Certificate QR Code 
@@ -2259,7 +2259,7 @@ Free Certificate QR Code Generator for Badges
  While reading Free Certificate QR Code Generator for Badges, you may also want Privacy policy · Affiliate terms · Workspace dashboard · Data processing agreement .
 
 
-===== __SITE_URL__/qr-code-generator/coupon/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/coupon/ =====
 Free Coupon QR Code Generator for Offers and Discounts 
  Skip to content 
  Coupon QR Code 
@@ -2301,7 +2301,7 @@ Free Coupon QR Code Generator for Offers and Discounts
  While reading Free Coupon QR Code Generator for Offers and, you may also want Contact the team · Report abuse · Affiliate program · Terms of service .
 
 
-===== __SITE_URL__/qr-code-generator/crypto/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/crypto/ =====
 Free Crypto QR Code Generator for Wallet and Payment Links 
  Skip to content 
  Crypto QR Code 
@@ -2343,7 +2343,7 @@ Free Crypto QR Code Generator for Wallet and Payment Links
  While reading Free Crypto QR Code Generator for Wallet and, you may also want About the project · Privacy policy · Affiliate terms · Workspace dashboard .
 
 
-===== __SITE_URL__/qr-code-generator/deep-link/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/deep-link/ =====
 Free Deep Link QR Code Generator for App Links 
  Skip to content 
  Deep Link QR Code 
@@ -2385,7 +2385,7 @@ Free Deep Link QR Code Generator for App Links
  While reading Free Deep Link QR Code Generator for App, you may also want Privacy policy · Affiliate terms · Workspace dashboard · Data processing agreement .
 
 
-===== __SITE_URL__/qr-code-generator/digital-business-card/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/digital-business-card/ =====
 Free Digital Business Card QR Code Generator 
  Skip to content 
  Digital Business Card QR Code 
@@ -2427,7 +2427,7 @@ Free Digital Business Card QR Code Generator
  While reading Free Digital Business Card QR Code Generator, you may also want Service levels · About the project · Privacy policy · Affiliate terms .
 
 
-===== __SITE_URL__/qr-code-generator/directory/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/directory/ =====
 Free Directory QR Code Generator for Listings 
  Skip to content 
  Directory QR Code 
@@ -2469,7 +2469,7 @@ Free Directory QR Code Generator for Listings
  While reading Free Directory QR Code Generator for Listings, you may also want Template library · Licence · Platform features · Contact the team .
 
 
-===== __SITE_URL__/qr-code-generator/discord/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/discord/ =====
 Free Discord QR Code Generator for Server Invites 
  Skip to content 
  Discord QR Code 
@@ -2511,7 +2511,7 @@ Free Discord QR Code Generator for Server Invites
  While reading Free Discord QR Code Generator for Server Invites, you may also want Affiliate terms · Workspace dashboard · Data processing agreement · AI QR code art .
 
 
-===== __SITE_URL__/qr-code-generator/domain/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/domain/ =====
 Free Custom Domain QR Code Generator for Branded Short Links 
  Skip to content 
  Custom Domain QR Code 
@@ -2553,7 +2553,7 @@ Free Custom Domain QR Code Generator for Branded Short Links
  While reading Free Custom Domain QR Code Generator for Branded, you may also want AI QR code art · Template library · Licence · Platform features .
 
 
-===== __SITE_URL__/qr-code-generator/email/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/email/ =====
 Free Email QR Code Generator for Direct Contact 
  Skip to content 
  Email QR Code 
@@ -2595,7 +2595,7 @@ Free Email QR Code Generator for Direct Contact
  While reading Free Email QR Code Generator for Direct Contact, you may also want Platform features · Contact the team · Report abuse · Affiliate program .
 
 
-===== __SITE_URL__/qr-code-generator/etsy/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/etsy/ =====
 Free Marketplace QR Code Generator for Shops and Listings 
  Skip to content 
  Marketplace QR Code 
@@ -2637,7 +2637,7 @@ Free Marketplace QR Code Generator for Shops and Listings
  While reading Free Marketplace QR Code Generator for Shops and, you may also want Terms of service · Sign in to your workspace · Help centre · Subprocessors .
 
 
-===== __SITE_URL__/qr-code-generator/event/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/event/ =====
 Free Event QR Code Generator for Tickets and Check-In 
  Skip to content 
  Event QR Code 
@@ -2679,7 +2679,7 @@ Free Event QR Code Generator for Tickets and Check-In
  While reading Free Event QR Code Generator for Tickets and, you may also want Contact the team · Report abuse · Affiliate program · Terms of service .
 
 
-===== __SITE_URL__/qr-code-generator/facebook/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/facebook/ =====
 Free Facebook QR Code Generator for Pages and Groups 
  Skip to content 
  Facebook QR Code 
@@ -2721,7 +2721,7 @@ Free Facebook QR Code Generator for Pages and Groups
  While reading Free Facebook QR Code Generator for Pages and, you may also want Affiliate program · Terms of service · Sign in to your workspace · Help centre .
 
 
-===== __SITE_URL__/qr-code-generator/facetime/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/facetime/ =====
 Free Video Call QR Code Generator for Quick Contact 
  Skip to content 
  Video Call QR Code 
@@ -2763,7 +2763,7 @@ Free Video Call QR Code Generator for Quick Contact
  While reading Free Video Call QR Code Generator for Quick, you may also want Pricing · Service levels · About the project · Privacy policy .
 
 
-===== __SITE_URL__/qr-code-generator/feedback/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/feedback/ =====
 Free Feedback QR Code Generator for Reviews and Surveys 
  Skip to content 
  Feedback QR Code 
@@ -2805,7 +2805,7 @@ Free Feedback QR Code Generator for Reviews and Surveys
  While reading Free Feedback QR Code Generator for Reviews and, you may also want Platform features · Contact the team · Report abuse · Affiliate program .
 
 
-===== __SITE_URL__/qr-code-generator/feedback-card/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/feedback-card/ =====
 Free Feedback Card QR Code Generator for Reviews and Surveys 
  Skip to content 
  Feedback Card QR Code 
@@ -2847,7 +2847,7 @@ Free Feedback Card QR Code Generator for Reviews and Surveys
  While reading Free Feedback Card QR Code Generator for Reviews, you may also want Missing page help · Pricing · Service levels · About the project .
 
 
-===== __SITE_URL__/qr-code-generator/feedback-form/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/feedback-form/ =====
 Free Survey QR Code Generator for Feedback and Research 
  Skip to content 
  Survey QR Code 
@@ -2889,7 +2889,7 @@ Free Survey QR Code Generator for Feedback and Research
  While reading Free Survey QR Code Generator for Feedback and, you may also want Pricing · Service levels · About the project · Privacy policy .
 
 
-===== __SITE_URL__/qr-code-generator/form/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/form/ =====
 Free Form QR Code Generator for Surveys and Sign-ups 
  Skip to content 
  Form QR Code 
@@ -2931,7 +2931,7 @@ Free Form QR Code Generator for Surveys and Sign-ups
  While reading Free Form QR Code Generator for Surveys and, you may also want Subprocessors · Missing page help · Pricing · Service levels .
 
 
-===== __SITE_URL__/qr-code-generator/gallery/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/gallery/ =====
 Free Gallery QR Code Generator for Photo and Lookbooks 
  Skip to content 
  Gallery QR Code 
@@ -2973,7 +2973,7 @@ Free Gallery QR Code Generator for Photo and Lookbooks
  While reading Free Gallery QR Code Generator for Photo and, you may also want Help centre · Subprocessors · Missing page help · Pricing .
 
 
-===== __SITE_URL__/qr-code-generator/github/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/github/ =====
 Free Developer QR Code Generator for Repos, Docs and Demos 
  Skip to content 
  Developer QR Code 
@@ -3015,7 +3015,7 @@ Free Developer QR Code Generator for Repos, Docs and Demos
  While reading Free Developer QR Code Generator for Repos, Docs, you may also want Terms of service · Sign in to your workspace · Help centre · Subprocessors .
 
 
-===== __SITE_URL__/qr-code-generator/gmail/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/gmail/ =====
 Free Gmail QR Code Generator for a Click-to-Email Address 
  Skip to content 
  Email QR Code 
@@ -3057,7 +3057,7 @@ Free Gmail QR Code Generator for a Click-to-Email Address
  While reading Free Gmail QR Code Generator for a Click-to-Email, you may also want Affiliate program · Terms of service · Sign in to your workspace · Help centre .
 
 
-===== __SITE_URL__/qr-code-generator/google-docs/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/google-docs/ =====
 Free Google Docs QR Code Generator for Shared Documents 
  Skip to content 
  Google Docs QR Code 
@@ -3099,7 +3099,7 @@ Free Google Docs QR Code Generator for Shared Documents
  While reading Free Google Docs QR Code Generator for Shared, you may also want AI QR code art · Template library · Licence · Platform features .
 
 
-===== __SITE_URL__/qr-code-generator/google-drive/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/google-drive/ =====
 Free Google Drive QR Code Generator for File Links 
  Skip to content 
  Google Drive QR Code 
@@ -3141,7 +3141,7 @@ Free Google Drive QR Code Generator for File Links
  While reading Free Google Drive QR Code Generator for File, you may also want Sign in to your workspace · Help centre · Subprocessors · Missing page help .
 
 
-===== __SITE_URL__/qr-code-generator/google-forms/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/google-forms/ =====
 Free Google Forms QR Code Generator for Surveys and Sign-ups 
  Skip to content 
  Google Forms QR Code 
@@ -3183,7 +3183,7 @@ Free Google Forms QR Code Generator for Surveys and Sign-ups
  While reading Free Google Forms QR Code Generator for Surveys, you may also want Data processing agreement · AI QR code art · Template library · Licence .
 
 
-===== __SITE_URL__/qr-code-generator/google-maps/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/google-maps/ =====
 Free Google Maps QR Code Generator for Directions 
  Skip to content 
  Google Maps QR Code 
@@ -3225,7 +3225,7 @@ Free Google Maps QR Code Generator for Directions
  While reading Free Google Maps QR Code Generator for Directions, you may also want Pricing · Service levels · About the project · Privacy policy .
 
 
-===== __SITE_URL__/qr-code-generator/google-reviews/ =====
+===== https://qrcode-ai-cxz.pages.dev/qr-code-generator/google-reviews/ =====
 Free Google Reviews QR Code Generator for More Ratings 
  Skip to content 
  Google Reviews QR Code 
