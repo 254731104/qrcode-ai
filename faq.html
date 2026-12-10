@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ — Color Palette Questions Answered · Palette Studio</title>
+<meta name="description" content="Answers to common questions about generating palettes, locking colors, exporting HEX codes, WCAG contrast, image extraction, saved palettes and Pro billing.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e0e12">
+<link rel="canonical" href="https://coolors-studio.pages.dev/faq.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Palette Studio">
+<meta property="og:title" content="FAQ — Color Palette Questions Answered">
+<meta property="og:description" content="Everything you need to know about palettes, color formats, accessibility checks, privacy and billing on Palette Studio.">
+<meta property="og:url" content="https://coolors-studio.pages.dev/faq.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/tools.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Palette Studio","url":"https://coolors-studio.pages.dev/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I generate a new color palette?","acceptedAnswer":{"@type":"Answer","text":"Press the spacebar anywhere on the home page or click the Generate button. A fresh five-color scheme appears instantly. Colors you have locked stay exactly where they are."}},{"@type":"Question","name":"What does the padlock icon do?","acceptedAnswer":{"@type":"Answer","text":"The padlock locks a color so the next generation keeps that exact shade. Lock several colors and the generator fills only the remaining slots. Press L while a color is focused, or press keys 1 through 5, to toggle locks quickly."}},{"@type":"Question","name":"Which color formats can I copy?","acceptedAnswer":{"@type":"Answer","text":"Every color is available in HEX, RGB and HSL. Switch formats with the toggle above the palette. Click a single color to copy it, or use Copy CSS to take all five colors as custom properties."}},{"@type":"Question","name":"How do I know whether my colors are accessible?","acceptedAnswer":{"@type":"Answer","text":"Open the contrast checker and enter a foreground and background color. The tool computes the WCAG contrast ratio and reports AA and AAA results for both normal and large text, with a live preview."}},{"@type":"Question","name":"Can I extract colors from my own photos?","acceptedAnswer":{"@type":"Answer","text":"Yes. The image picker reads your file locally with the browser FileReader and Canvas APIs, scales it down for speed, and uses median-cut quantization to find five representative colors. Your image is never uploaded."}},{"@type":"Question","name":"Where are my saved palettes stored?","acceptedAnswer":{"@type":"Answer","text":"Saved palettes and recent history live in the local storage of the browser you are using. No account is created and nothing is sent to a server. Use Export JSON on the Saved page to keep a portable copy."}},{"@type":"Question","name":"Is Palette Studio really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Generating, locking, copying, checking contrast and extracting image colors are free for everyone. Pro adds unlimited saves, advanced exports and sharing links for 3 USD per month billed yearly or 5 USD monthly."}},{"@type":"Question","name":"What happens if I clear my browser data?","acceptedAnswer":{"@type":"Answer","text":"Clearing site data or browsing in private mode also clears locally saved palettes and preferences. Export your collection as JSON first if you want to keep it. Generated palettes can always be recreated."}}]}</script>
+<script>(function(){var t=null;try{t=localStorage.getItem("coolors-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})()</script>
+<script src="assets/js/theme.js" defer></script>
+<script src="assets/js/storage.js" defer></script>
+<script src="assets/js/color.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="brand" aria-label="Palette Studio home">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="8" cy="9" r="1.3" fill="currentColor"/><circle cx="14" cy="7" r="1.3" fill="currentColor"/><circle cx="17" cy="13" r="1.3" fill="currentColor"/><circle cx="10" cy="16" r="1.3" fill="currentColor"/></svg></span>
+      <span>Palette Studio</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="/palettes.html">Explore</a>
+      <a href="/image-picker.html">Image Picker</a>
+      <a href="/contrast-checker.html">Contrast Checker</a>
+      <a href="/saved.html">Saved</a>
+      <a href="/pricing.html">Pricing</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></button>
+      <a href="/pricing.html" class="btn btn-primary btn-sm">Go Pro</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <div class="text-center" style="margin-bottom:32px">
+        <span class="eyebrow">Help center</span>
+        <h1 class="section-title">Frequently asked questions</h1>
+        <p class="section-sub" style="margin-left:auto;margin-right:auto">Short answers about palettes, color formats, accessibility, privacy and billing. If something is still unclear, the contact page is always open.</p>
+      </div>
+
+      <div style="max-width:820px;margin:0 auto">
+        <details class="faq-item"><summary>How do I generate a new color palette?</summary><p>Press the spacebar anywhere on the <a href="/">home page</a>, or click the Generate button. A fresh five-color scheme appears instantly. Choose a harmony mode from the dropdown first if you want the result to follow a specific color theory rule: analogous, complementary, triadic, split complementary, tetradic or monochromatic. Each new palette is also added to your recent history, so nothing is lost if you want to come back to it later.</p></details>
+        <details class="faq-item"><summary>What does the padlock icon do?</summary><p>The padlock locks a color so that the next generation keeps that exact shade. Lock two or three colors and the generator fills only the remaining slots, which is the fastest way to explore variations around a brand color you already like. Click the padlock on a color card, press L while the card is focused, or use the number keys 1 through 5. If every color is locked, the generator will ask you to unlock at least one.</p></details>
+        <details class="faq-item"><summary>Which color formats can I copy?</summary><p>Every color is available in HEX, RGB and HSL. Switch between them with the segmented control above the palette, and click any color to copy that single value. The Copy CSS button takes all five colors at once as clean CSS custom properties named color-1 through color-5. Pro members can also export SCSS variables, a Tailwind configuration and a JSON file from the pricing plan's advanced export options.</p></details>
+        <details class="faq-item"><summary>How do I know whether my colors are accessible?</summary><p>Open the <a href="/contrast-checker.html">contrast checker</a> and enter a foreground and background color. The tool computes the WCAG 2.1 relative luminance ratio and reports four results: AA and AAA for normal text, and AA and AAA for large text. Normal text generally needs 4.5:1 for AA and 7:1 for AAA. A live preview shows your exact colors at three text sizes so you can judge the result visually as well as numerically.</p></details>
+        <details class="faq-item"><summary>Can I extract colors from my own photos?</summary><p>Yes. The <a href="/image-picker.html">image picker</a> reads your file locally using the browser FileReader and Canvas APIs, scales it down to a small working preview, and applies median-cut quantization to find five representative colors. Click any swatch to copy its HEX code, or press Open in generator to load the whole set. The image itself is never uploaded to a server and is discarded when you leave the page.</p></details>
+        <details class="faq-item"><summary>Where are my saved palettes stored?</summary><p>Saved palettes and recent history live in the local storage of the browser you are currently using. No account is created, no email is required and nothing is sent to a server. The <a href="/saved.html">Saved page</a> lets you load, copy, delete and export those palettes. Because storage belongs to the browser, the same library will not appear on a different device or in private browsing mode.</p></details>
+        <details class="faq-item"><summary>Is Palette Studio really free?</summary><p>Yes. Generating, locking, copying, checking contrast, browsing curated palettes and extracting colors from images are free for everyone, with no sign-up. Pro adds unlimited saved palettes, unlimited history, advanced exports and sharing links for three US dollars per month when billed yearly, or five dollars per month when billed monthly. Details are on the <a href="/pricing.html">pricing page</a>.</p></details>
+        <details class="faq-item"><summary>What happens if I clear my browser data?</summary><p>Clearing site data or browsing in private mode also clears locally saved palettes, history and preferences. Use the Export JSON button on the Saved page to keep a portable copy before clearing anything. Even without a backup, palettes are easy to recreate: generate a new one on the home page, reload one from the curated library, or extract colors from an image again.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-sm">
+    <div class="container prose">
+      <h2>Still need a hand?</h2>
+      <p>These answers cover the questions we hear most often, but color work has endless variations. If you are trying to solve a specific accessibility problem, the contrast checker and its preset combinations are usually the quickest route to an answer. If you are deciding whether to save a palette for long-term use, exporting the JSON file gives you a backup that no browser setting can remove. And if you simply want more inspiration, the curated library is organized by mood so you can browse by feeling rather than by color name.</p>
+      <p>We read every message sent through the <a href="/contact.html">contact page</a>. Questions about features, accessibility and billing all go to the same place, and suggestions for new tools are welcome. You can also learn more about the thinking behind the algorithms on the <a href="/about.html">about page</a>, or review the <a href="/privacy.html">privacy policy</a> for a full explanation of what is stored locally.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="8" cy="9" r="1.3" fill="currentColor"/><circle cx="14" cy="7" r="1.3" fill="currentColor"/><circle cx="17" cy="13" r="1.3" fill="currentColor"/><circle cx="10" cy="16" r="1.3" fill="currentColor"/></svg></span><span>Palette Studio</span></a>
+        <p>Free, fast and private color tools for designers and developers. Everything runs in your browser.</p>
+      </div>
+      <div class="footer-col"><h4>Tools</h4><a href="/">Palette Generator</a><a href="/image-picker.html">Image Picker</a><a href="/contrast-checker.html">Contrast Checker</a><a href="/palettes.html">Explore Palettes</a></div>
+      <div class="footer-col"><h4>Company</h4><a href="/about.html">About</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a><a href="/pricing.html">Pricing</a></div>
+      <div class="footer-col"><h4>Legal</h4><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Palette Studio. All rights reserved.</span><span>Made for color lovers everywhere.</span></div>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

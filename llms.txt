@@ -1,0 +1,20 @@
+# Palette Studio
+
+> Free browser-based color palette generator with harmony modes, color locking, HEX/RGB/HSL export, WCAG contrast checker and image color extraction.
+
+## Core tools
+- [Palette Generator](https://coolors-studio.pages.dev/): Press spacebar to generate a five-color scheme, lock favorite colors, copy HEX/RGB/HSL, export CSS variables.
+- [Image Picker](https://coolors-studio.pages.dev/image-picker.html): Extract a five-color palette from any uploaded image using median-cut quantization.
+- [Contrast Checker](https://coolors-studio.pages.dev/contrast-checker.html): Test foreground/background pairs against WCAG 2.1 AA and AAA thresholds.
+- [Explore Palettes](https://coolors-studio.pages.dev/palettes.html): Browse curated palettes by mood, season and color family.
+
+## Key facts
+- All processing happens locally in the browser. No uploads, no account, no server.
+- Six harmony algorithms: analogous, complementary, triadic, split complementary, tetradic, monochromatic.
+- Free plan: generate unlimited palettes, save up to 10. Pro: unlimited saves and advanced exports.
+- Color formats supported: HEX, RGB, HSL, CSS custom properties.
+
+## Documentation
+- [About](https://coolors-studio.pages.dev/about.html)
+- [FAQ](https://coolors-studio.pages.dev/faq.html)
+- [Pricing](https://coolors-studio.pages.dev/pricing.html)

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Color Picker — Extract Palettes from Photos · Palette Studio</title>
+<meta name="description" content="Upload a photo and extract a five-color palette instantly. Our image color picker runs locally in your browser with median-cut quantization — no upload, no account, no waiting.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e0e12">
+<link rel="canonical" href="https://coolors-studio.pages.dev/image-picker.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Palette Studio">
+<meta property="og:title" content="Image Color Picker — Extract Palettes from Photos">
+<meta property="og:description" content="Extract five representative colors from any photo, right in your browser. Click a swatch to copy its HEX code or open the palette in the generator.">
+<meta property="og:url" content="https://coolors-studio.pages.dev/image-picker.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/tools.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Palette Studio","url":"https://coolors-studio.pages.dev/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Image Color Picker","applicationCategory":"DesignApplication","operatingSystem":"Any","description":"Extract a five-color palette from any photograph locally in the browser using median-cut quantization.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script>(function(){var t=null;try{t=localStorage.getItem("coolors-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})()</script>
+<script src="assets/js/theme.js" defer></script>
+<script src="assets/js/storage.js" defer></script>
+<script src="assets/js/color.js" defer></script>
+<script src="assets/js/image-picker.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="brand" aria-label="Palette Studio home">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="8" cy="9" r="1.3" fill="currentColor"/><circle cx="14" cy="7" r="1.3" fill="currentColor"/><circle cx="17" cy="13" r="1.3" fill="currentColor"/><circle cx="10" cy="16" r="1.3" fill="currentColor"/></svg></span>
+      <span>Palette Studio</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="/palettes.html">Explore</a>
+      <a href="/image-picker.html" class="active">Image Picker</a>
+      <a href="/contrast-checker.html">Contrast Checker</a>
+      <a href="/saved.html">Saved</a>
+      <a href="/pricing.html">Pricing</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></button>
+      <a href="/pricing.html" class="btn btn-primary btn-sm">Go Pro</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <div class="text-center" style="margin-bottom:32px">
+        <span class="eyebrow">Image color picker</span>
+        <h1 class="section-title">Pull a palette straight out of any photo</h1>
+        <p class="section-sub" style="margin-left:auto;margin-right:auto">Upload a photograph and let Palette Studio find the five colors that define it. The image picker runs entirely in your browser using median-cut quantization, so your photos never leave your device. No upload, no account, no waiting — just instant, copyable color codes.</p>
+      </div>
+
+      <div id="dropzone" class="dropzone" role="button" tabindex="0" aria-label="Upload an image to extract colors">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><path d="M17 8l-5-5-5 5"/><path d="M12 3v12"/></svg>
+        <h3>Drop an image here, or click to browse</h3>
+        <p>JPG, PNG, WebP, GIF or SVG — processed locally in your browser</p>
+        <input type="file" id="file-input" accept="image/*" hidden>
+      </div>
+
+      <div id="picker-result" class="picker-result" hidden>
+        <div class="picker-preview">
+          <h3 style="font-size:15px;margin:0 0 12px">Your image</h3>
+          <img id="picker-preview" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16'%3E%3C/svg%3E" alt="Preview of the uploaded image">
+        </div>
+        <div>
+          <h3 style="font-size:15px;margin:0 0 12px">Extracted colors — click any swatch to copy</h3>
+          <div id="extracted-colors" class="extracted-colors"></div>
+          <div class="toolbar-group" style="margin-top:20px">
+            <button class="btn btn-primary" id="btn-open-generator">Open in generator</button>
+            <button class="btn btn-ghost" id="btn-copy-palette">Copy all HEX codes</button>
+          </div>
+          <p class="hint-text" style="margin-top:12px">Your palette is saved to this browser and opens ready to edit in the main generator.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-sm">
+    <div class="container prose">
+      <h2>How the image color picker works</h2>
+      <p>Every photograph contains thousands of distinct shades, far more than any designer can sensibly use in a single interface. The image color picker reduces that visual noise to a practical five-color palette. When you drop a file into the area above, the browser reads it with the FileReader API and draws it onto an off-screen canvas scaled to roughly 200 pixels on its longest side. That small preview preserves the overall balance of the original image while keeping the calculation fast, even on a phone.</p>
+      <p>Next, a median-cut quantization algorithm groups similar pixels into clusters. It repeatedly splits the color space along the channel with the widest range, then averages every pixel inside the final boxes. The result is five representative colors ordered roughly from the most visually dominant to the most subtle accent. Each swatch can be clicked to copy its HEX value to your clipboard, and the Open in generator button carries the whole set straight into the palette generator, where you can lock shades and explore harmonious variations.</p>
+
+      <h3>What makes a good source image</h3>
+      <p>The picker works best with images that have clear, flat areas of color: a product shot against a solid backdrop, a poster, a landscape with distinct bands of sky and land, or a piece of brand artwork. Photographs with heavy grain, strong filters, or complex textures still produce useful colors, but the extracted swatches may lean toward averages rather than the exact shades you noticed at first glance. Cropping tightly around the part of the image you care about before uploading usually gives a cleaner result.</p>
+      <p>Portraits, screenshots and interface mockups are excellent sources when you are building a design system around an existing asset. Pull the palette from a screenshot of your current website and you get an instant set of brand-adjacent colors for buttons, charts and illustrations. Because everything happens locally through the Canvas API, you can experiment with as many images as you like without worrying about file size limits, server queues or where your files end up.</p>
+
+      <h3>From extracted palette to finished design</h3>
+      <p>Once your five colors are extracted, treat them as a starting point rather than a finished answer. Copy a swatch with one click, open the full generator to lock your favorites and generate variations around them, or test the pairings in the <a href="/contrast-checker.html">contrast checker</a> before you commit to text colors. Very light swatches often work better as backgrounds than as accents, while the darkest color in a set is usually the safest choice for body copy. Small adjustments to saturation and lightness can turn a good extracted palette into one that truly fits your project.</p>
+      <p>If you want more starting points, browse the <a href="/palettes.html">curated palette collection</a> organized by mood, or <a href="/saved.html">review the palettes you have saved</a>. Every tool on Palette Studio shares the same local storage, so colors you extract here remain available across the whole site.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="8" cy="9" r="1.3" fill="currentColor"/><circle cx="14" cy="7" r="1.3" fill="currentColor"/><circle cx="17" cy="13" r="1.3" fill="currentColor"/><circle cx="10" cy="16" r="1.3" fill="currentColor"/></svg></span><span>Palette Studio</span></a>
+        <p>Free, fast and private color tools for designers and developers. Everything runs in your browser.</p>
+      </div>
+      <div class="footer-col"><h4>Tools</h4><a href="/">Palette Generator</a><a href="/image-picker.html">Image Picker</a><a href="/contrast-checker.html">Contrast Checker</a><a href="/palettes.html">Explore Palettes</a></div>
+      <div class="footer-col"><h4>Company</h4><a href="/about.html">About</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a><a href="/pricing.html">Pricing</a></div>
+      <div class="footer-col"><h4>Legal</h4><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Palette Studio. All rights reserved.</span><span>Made for color lovers everywhere.</span></div>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
