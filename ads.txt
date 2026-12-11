@@ -1,0 +1,2 @@
+# No advertising partner configured yet.
+# Ads are disabled in site.config.json; this file is a placeholder.

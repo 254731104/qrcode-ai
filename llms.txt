@@ -1,0 +1,11 @@
+# Photo Editor Studio
+
+> A free browser-local image editor. Open local pictures, manage layers, select regions, crop, rotate, flip, adjust tones, apply filters, add text, and export PNG or JPG.
+
+- Online editor: https://photopea-editor.pages.dev/
+- Features: https://photopea-editor.pages.dev/features.html
+- Shortcuts: https://photopea-editor.pages.dev/shortcuts.html
+- Tutorials: https://photopea-editor.pages.dev/tutorials.html
+- FAQ: https://photopea-editor.pages.dev/faq.html
+
+Key facts: no upload, Canvas 2D processing, localStorage preferences, static hosting, advertising-supported free tier.

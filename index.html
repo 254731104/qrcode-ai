@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Image Editor — Layers, Crop, Filters & Text · Photo Editor Studio</title>
+<meta name="description" content="Free browser image editor with layers, selections, cropping, rotation, brightness, contrast, filters, text and PNG or JPG export. No uploads.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e0e12">
+<link rel="canonical" href="https://photopea-editor.pages.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Photo Editor Studio">
+<meta property="og:title" content="Online Image Editor — Layers, Crop, Filters & Text · Photo Editor Studio">
+<meta property="og:description" content="Free browser image editor with layers, selections, cropping, rotation, brightness, contrast, filters, text and PNG or JPG export. No uploads.">
+<meta property="og:url" content="https://photopea-editor.pages.dev/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/tools.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Photo Editor Studio", "url": "https://photopea-editor.pages.dev/", "potentialAction": {"@type": "SearchAction", "target": "https://photopea-editor.pages.dev/features.html?q={search_term_string}", "query-input": "required name=search_term_string"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Photo Editor Studio", "applicationCategory": "DesignApplication", "operatingSystem": "Any modern browser", "url": "https://photopea-editor.pages.dev/", "description": "A free browser-based image editor with layers, selections, cropping, adjustments, filters, text and PNG or JPG export.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script>(function(){var t=null;try{t=localStorage.getItem("photopea-theme")}catch(e){}if(t!=="dark"&&t!=="light")t="dark";document.documentElement.setAttribute("data-theme",t)})()</script>
+<script src="assets/js/theme.js" defer></script>
+<script src="assets/js/storage.js" defer></script>
+<script src="assets/js/layers.js" defer></script>
+<script src="assets/js/selection.js" defer></script>
+<script src="assets/js/adjust.js" defer></script>
+<script src="assets/js/filters.js" defer></script>
+<script src="assets/js/text.js" defer></script>
+<script src="assets/js/editor.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="brand" aria-label="Photo Editor Studio home">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg></span>
+      <span>Photo Editor Studio</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="/" class="active">Editor</a>
+      <a href="/features.html">Features</a>
+      <a href="/shortcuts.html">Shortcuts</a>
+      <a href="/tutorials.html">Tutorials</a>
+      <a href="/about.html">About</a>
+      <a href="/faq.html">FAQ</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></button>
+      <a href="/pricing.html" class="btn btn-primary btn-sm">Go Pro</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="editor-shell">
+  <div class="container">
+    <div class="editor-topbar">
+      <span class="brand-mini">Photo Editor Studio</span>
+      <button class="btn" id="open-btn">Open image</button>
+      <button class="btn" id="psd-btn">Open PSD</button>
+      <button class="btn" id="undo-btn" title="Undo (Ctrl+Z)">Undo</button>
+      <button class="btn" id="redo-btn" title="Redo (Ctrl+Shift+Z)">Redo</button>
+      <span class="spacer"></span>
+      <span id="pro-state" class="hint-text">Free plan</span>
+      <button class="btn" id="pro-toggle">Try Pro demo</button>
+      <button class="btn btn-primary" id="save-png">Export PNG</button>
+      <button class="btn" id="save-jpg">Export JPG</button>
+      <input type="file" id="file-input" accept="image/png,image/jpeg,image/webp,image/gif" hidden>
+    </div>
+
+    <div class="editor-layout">
+      <div class="tool-rail" role="toolbar" aria-label="Editor tools">
+        <button data-tool="move" class="active" title="Move (V)" aria-label="Move"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20M12 2l-3 3M12 2l3 3M12 22l-3-3M12 22l3-3M2 12l3-3M2 12l3 3M22 12l-3-3M22 12l-3 3"/></svg></button>
+        <button data-tool="rect" title="Rectangle select (R)" aria-label="Rectangle select"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="6" width="16" height="12" rx="1" stroke-dasharray="3 2"/></svg></button>
+        <button data-tool="ellipse" title="Ellipse select (O)" aria-label="Ellipse select"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="12" rx="9" ry="6" stroke-dasharray="3 2"/></svg></button>
+        <button data-tool="wand" title="Magic wand (W)" aria-label="Magic wand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 19L18 6M15 3l1 2 2 1-2 1-1 2-1-2-2-1 2-1zM4 10l1 2 2 1-2 1-1 2-1-2-2-1 2-1z"/></svg></button>
+        <div class="tool-sep"></div>
+        <button data-tool="crop" title="Crop (C)" aria-label="Crop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2v14a2 2 0 002 2h14M2 6h14a2 2 0 012 2v14"/></svg></button>
+        <button data-tool="text" title="Text (T)" aria-label="Text"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M12 6v13"/></svg></button>
+      </div>
+
+      <div class="canvas-column">
+        <div class="canvas-toolbar">
+          <button class="btn" id="clear-selection-btn">Deselect</button>
+          <button class="btn" id="rotate-cw">Rotate 90° CW</button>
+          <button class="btn" id="rotate-ccw">Rotate 90° CCW</button>
+          <button class="btn" id="flip-h">Flip H</button>
+          <button class="btn" id="flip-v">Flip V</button>
+          <span class="spacer"></span>
+          <button class="btn" id="zoom-out">−</button><span id="status-bar" class="hint-text">960 × 640 px</span><button class="btn" id="zoom-in">+</button>
+        </div>
+        <div class="canvas-stage" id="canvas-stage">
+          <canvas id="editor-canvas" width="960" height="640" aria-label="Image editing canvas"></canvas>
+          <div class="canvas-empty" id="canvas-empty"><div><strong>Start with a picture</strong>Open a PNG, JPG or WebP, drag a file here, or paste from your clipboard.<br>Press <span class="kbd">Ctrl</span> + <span class="kbd">O</span> to browse.</div></div>
+        </div>
+        <div class="status-bar"><span id="canvas-info">No image opened</span><span>Tips: <code>R</code> rectangle · <code>O</code> ellipse · <code>W</code> wand · <code>C</code> crop · <code>T</code> text · <code>Ctrl+Z</code> undo</span></div>
+      </div>
+
+      <aside class="right-panel" aria-label="Editor panels">
+        <section class="editor-panel"><h3>Layers</h3><div class="panel-body">
+          <div class="panel-row">
+            <button class="btn" id="add-layer">+ Add</button>
+            <button class="btn" id="layer-up">↑</button>
+            <button class="btn" id="layer-down">↓</button>
+            <button class="btn" id="delete-layer">Delete</button>
+          </div>
+          <ol class="layer-list" id="layer-list"></ol>
+          <div class="panel-row"><label for="layer-opacity">Opacity</label><input type="range" id="layer-opacity" min="0" max="100" value="100"><span class="panel-value" id="opacity-label">100%</span></div>
+        </div></section>
+
+        <section class="editor-panel"><h3>Adjustments</h3><div class="panel-body">
+          <div class="panel-row"><label for="brightness">Brightness</label><input type="range" id="brightness" min="0" max="2" step="0.01" value="1"><span class="panel-value" id="brightness-label">1.00</span></div>
+          <div class="panel-row"><label for="contrast">Contrast</label><input type="range" id="contrast" min="0" max="2" step="0.01" value="1"><span class="panel-value" id="contrast-label">1.00</span></div>
+          <div class="panel-row"><label for="saturation">Saturation</label><input type="range" id="saturation" min="0" max="2" step="0.01" value="1"><span class="panel-value" id="saturation-label">1.00</span></div>
+          <div class="panel-row"><button class="btn" id="apply-adjust">Apply to layer</button><button class="btn" id="reset-adjust">Reset</button></div>
+          <p class="hint-text">Sliders preview with CSS filters; Apply writes real pixels into the selected layer.</p>
+        </div></section>
+
+        <section class="editor-panel"><h3>Filters</h3><div class="panel-body">
+          <div class="filter-grid">
+            <button data-filter="grayscale">Black &amp; white</button>
+            <button data-filter="vintage">Vintage sepia</button>
+            <button data-filter="sharpen">Sharpen</button>
+            <button data-filter="invert">Invert colors</button>
+          </div>
+          <div class="panel-row" style="margin-top:10px"><label for="tolerance">Wand tolerance</label><input type="range" id="tolerance" min="0" max="128" value="32"><span class="panel-value" id="tolerance-label">32</span></div>
+        </div></section>
+
+        <section class="editor-panel"><h3>Text</h3><div class="panel-body">
+          <div class="panel-row"><textarea id="text-input" placeholder="Type your text">Your text</textarea></div>
+          <div class="panel-row">
+            <select id="text-font" aria-label="Font"><option value="system-ui, sans-serif">System UI</option><option value="Georgia, serif">Georgia</option><option value="monospace">Monospace</option></select>
+            <input type="number" id="text-size" min="8" max="200" value="36" aria-label="Font size">
+            <input type="color" id="text-color" value="#ffffff" aria-label="Text color">
+          </div>
+          <div class="panel-row"><label><input type="checkbox" id="text-bold"> Bold</label><label><input type="checkbox" id="text-italic"> Italic</label><button class="btn" id="text-apply">Update text</button></div>
+          <p class="hint-text">Choose the Text tool, then click the canvas to place a new text layer.</p>
+        </div></section>
+
+        <section class="editor-panel"><h3>Crop &amp; export</h3><div class="panel-body">
+          <div class="panel-row"><label for="crop-ratio">Ratio</label><select id="crop-ratio"><option value="free">Free</option><option value="1:1">1:1</option><option value="4:3">4:3</option><option value="16:9">16:9</option></select></div>
+          <div class="panel-row"><button class="btn" id="crop-apply">Apply crop</button><button class="btn" id="crop-cancel">Cancel crop</button></div>
+          <div class="panel-row"><label for="export-name">File name</label><input type="text" id="export-name" placeholder="edited-image"></div>
+          <div class="panel-row"><label for="jpg-quality">JPG quality</label><input type="range" id="jpg-quality" min="0.5" max="1" step="0.01" value="0.92"><span class="panel-value" id="quality-label">0.92</span></div>
+          <div class="panel-row"><label><input type="checkbox" id="export-selection"> Export selection only</label></div>
+        </div></section>
+
+        <section class="editor-panel"><h3>Recent previews</h3><div class="panel-body"><div class="recent-list" id="recent-list"></div><div class="ad-slot" data-ad-slot="editor-below" aria-label="Advertisement placeholder">Advertisement area · hidden until ads are enabled</div></div></section>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="container prose">
+    <span class="eyebrow">A lightweight browser image editor</span>
+    <h2 style="color:var(--text);font-size:clamp(28px,4vw,40px);letter-spacing:-.03em">Edit pictures in your browser without uploading them</h2>
+    <p class="lead">Photo Editor Studio is a compact, practical image editor for the jobs people actually do every day: open a picture, remove the parts you do not need, fix the light and color, add a caption, and save a clean file. It runs on Canvas 2D inside your browser, so the image never leaves your device. There is no account wall, no upload queue and no server waiting to process your work.</p>
+    <p>The editor keeps a real layer stack. Every picture you open becomes an independent layer, and you can add transparent layers, rename them, reorder them with the arrow buttons or by dragging, toggle visibility, and dial in opacity. Adjustments and filter presets are written into the selected layer with pixel operations, while brightness, contrast and saturation sliders give instant CSS-filter feedback before you commit. Rectangular and elliptical selections draw animated marching-ants guides; the simplified magic wand uses a tolerance-based flood fill to grab connected areas of similar color.</p>
+    <p>Geometry tools are equally direct. Crop the canvas to a free-form or fixed-ratio area, rotate the whole layer stack by ninety degrees in either direction, or flip it horizontally and vertically. Text layers support three safe system font stacks, size, color, bold and italic settings, multi-line input and direct dragging on the canvas. Up to ten undo snapshots protect recent changes, and export produces a transparent PNG or a white-backed JPG with adjustable quality. A selection can also be exported by itself.</p>
+    <p>This is deliberately a light subset of a professional desktop-style editor, not a complete Photoshop replacement. Full PSD binary parsing, smart objects, vector paths, masks, channels, a filter library and cloud collaboration are not included. The Open PSD button explains this clearly instead of pretending otherwise. The site is supported by display advertising and an optional advanced-account demo that removes ads; none of those choices blocks the free editing workflow. If you need a fast, private and honest tool for everyday image work, this editor is built for you. Visit the <a href="/features.html">features page</a> for the full capability list and the <a href="/tutorials.html">tutorials</a> for guided examples.</p>
+  </div>
+</section>
+
+<div class="modal-backdrop" id="psd-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="psd-title">
+    <h2 id="psd-title">PSD opening is a premium feature</h2>
+    <p>Full PSD parsing requires a complex binary reader. Photo Editor Studio is a lightweight, browser-local subset, so it does not decode layered PSD files in this version.</p>
+    <div class="psd-mock" aria-hidden="true"><div class="mock-layers"><div>Layer 1 · Text</div><div>Layer 2 · Photo</div><div>Background · Locked</div></div><div class="mock-canvas"></div></div>
+    <p>You can still open a PNG, JPG or WebP and build a similar layer stack manually in a few seconds.</p>
+    <div class="modal-actions"><button class="btn btn-primary" id="psd-upload">Upload layered image instead</button><button class="btn" id="psd-close">Close</button><a class="btn" id="psd-pro" href="/pricing.html">See Pro options</a></div>
+  </div>
+</div>
+<div class="modal-backdrop" id="onboarding" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="onboard-title">
+    <h2 id="onboard-title">Three steps to your first edit</h2>
+    <div class="onboard-steps"><div><b>1</b><span>Open a local PNG, JPG or WebP with the button above.</span></div><div><b>2</b><span>Pick a tool from the left rail and drag on the canvas.</span></div><div><b>3</b><span>Export a PNG or JPG when the result looks right.</span></div></div>
+    <div class="modal-actions"><button class="btn btn-primary" id="onboard-close">Got it, start editing</button></div>
+  </div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg></span><span>Photo Editor Studio</span></a>
+        <p>A lightweight, private image editor that runs entirely in your browser. Open, edit and export without uploading anything.</p>
+      </div>
+      <div class="footer-col"><h4>Editor</h4><a href="/">Online Editor</a><a href="/features.html">Features</a><a href="/shortcuts.html">Shortcuts</a><a href="/tutorials.html">Tutorials</a></div>
+      <div class="footer-col"><h4>Company</h4><a href="/about.html">About</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a><a href="/pricing.html">Pricing</a></div>
+      <div class="footer-col"><h4>Legal</h4><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Photo Editor Studio. All rights reserved.</span><span>Browser-local editing, by design.</span></div>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

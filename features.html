@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Editor Features — What You Can Do · Photo Editor Studio</title>
+<meta name="description" content="Explore the real tools in Photo Editor Studio: layers, rectangle and ellipse selections, magic wand, crop, rotate, flip, adjustments, filters, text and export.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e0e12">
+<link rel="canonical" href="https://photopea-editor.pages.dev/features.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Photo Editor Studio">
+<meta property="og:title" content="Editor Features — What You Can Do · Photo Editor Studio">
+<meta property="og:description" content="Explore the real tools in Photo Editor Studio: layers, rectangle and ellipse selections, magic wand, crop, rotate, flip, adjustments, filters, text and export.">
+<meta property="og:url" content="https://photopea-editor.pages.dev/features.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/tools.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Photo Editor Studio", "url": "https://photopea-editor.pages.dev/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Photo Editor Studio feature guide", "url": "https://photopea-editor.pages.dev/features.html", "description": "Step-by-step instructions for completing common image editing tasks in Photo Editor Studio.", "step": [{"@type": "HowToStep", "name": "Open a local image", "text": "Choose a PNG, JPG or WebP file from your device."}, {"@type": "HowToStep", "name": "Edit with layers", "text": "Add, reorder, hide and fade independent canvas layers."}, {"@type": "HowToStep", "name": "Apply adjustments", "text": "Preview brightness, contrast and saturation, then write pixels."}, {"@type": "HowToStep", "name": "Export the result", "text": "Download a transparent PNG or a white-backed JPG."}]}</script>
+<script>(function(){var t=null;try{t=localStorage.getItem("photopea-theme")}catch(e){}if(t!=="dark"&&t!=="light")t="dark";document.documentElement.setAttribute("data-theme",t)})()</script>
+<script src="assets/js/theme.js" defer></script>
+<script src="assets/js/storage.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="brand" aria-label="Photo Editor Studio home">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg></span>
+      <span>Photo Editor Studio</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="/">Editor</a>
+      <a href="/features.html" class="active">Features</a>
+      <a href="/shortcuts.html">Shortcuts</a>
+      <a href="/tutorials.html">Tutorials</a>
+      <a href="/about.html">About</a>
+      <a href="/faq.html">FAQ</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></button>
+      <a href="/pricing.html" class="btn btn-primary btn-sm">Go Pro</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="section"><div class="container prose">
+  <span class="eyebrow">What is included</span>
+  <h1 style="color:var(--text);font-size:clamp(30px,4vw,42px)">Everyday editing tools, honestly described</h1>
+  <p class="lead">Photo Editor Studio focuses on the tools most people reach for first. The editor opens PNG, JPG, WebP and the first frame of a GIF directly from your device, then gives you a working layer stack rather than a single flattened bitmap. Each layer can be hidden, renamed, reordered, deleted or faded with an opacity slider, and the canvas is redrawn from the bottom of the stack upward after every change. Dragging a layer row is enough to change the z-order.</p>
+  <p>Selection tools include a rectangle, an ellipse and a simplified magic wand. Hold Shift while dragging to force a square or circle. The wand samples the color under your pointer and performs a four-neighbor flood fill with an adjustable tolerance from zero to one hundred twenty eight; large images are sampled on a smaller canvas first so the operation stays responsive. Every later adjustment or filter respects the current selection, which means you can repair one region without touching the rest of the picture.</p>
+  <p>Transformation tools crop the canvas to a hand-drawn or fixed-ratio frame, rotate all layers ninety degrees clockwise or counter-clockwise, and flip the stack horizontally or vertically. Color controls cover brightness, contrast and saturation. Their sliders preview with CSS filters, then the Apply button performs real per-pixel arithmetic and writes the result into the active layer. Filter presets include grayscale, vintage sepia with a subtle vignette, a three-by-three sharpen convolution and full color inversion. Text layers support multi-line content, three system font stacks, size, color, bold and italic options, plus direct dragging on the canvas.</p>
+  <p>Export flattens the visible layers into a temporary canvas. PNG keeps transparency, while JPG paints a white background first and exposes a quality slider from 0.5 to 1.0. If a selection exists, the selection-only switch exports just that area. Undo and redo keep up to ten snapshots in memory, and recent export previews are stored locally as small thumbnails so the site can respect browser storage quotas.</p>
+  <h2>What is intentionally not included</h2>
+  <p>This is a lightweight subset, not a full desktop editor. Full PSD binary parsing, smart objects, pen paths, vector shapes, masks, channels, camera raw processing, a plugin filter library, batch automation and cloud collaboration are outside the scope of this static browser tool. The Open PSD button explains the boundary rather than misrepresenting it. If your workflow depends on those advanced structures, a professional application is the right choice; if you need quick, private edits that start instantly, this editor is designed for that.</p>
+  <h2>How the free and advanced tiers fit together</h2>
+  <p>The complete editing workflow above stays free. Display advertising supports hosting and maintenance, and an optional advanced-account demo illustrates an ad-free experience. The demo only writes a small preference flag to local storage; it does not create a real account, charge a card or unlock hidden core functions. This keeps the site simple to audit and makes the value exchange easy to understand.</p>
+  <div class="ad-slot" data-ad-slot="features-side">Advertisement area · hidden until ads are enabled</div>
+</div></section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg></span><span>Photo Editor Studio</span></a>
+        <p>A lightweight, private image editor that runs entirely in your browser. Open, edit and export without uploading anything.</p>
+      </div>
+      <div class="footer-col"><h4>Editor</h4><a href="/">Online Editor</a><a href="/features.html">Features</a><a href="/shortcuts.html">Shortcuts</a><a href="/tutorials.html">Tutorials</a></div>
+      <div class="footer-col"><h4>Company</h4><a href="/about.html">About</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a><a href="/pricing.html">Pricing</a></div>
+      <div class="footer-col"><h4>Legal</h4><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Photo Editor Studio. All rights reserved.</span><span>Browser-local editing, by design.</span></div>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

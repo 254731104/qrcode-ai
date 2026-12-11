@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://photopea-editor.pages.dev/sitemap.xml

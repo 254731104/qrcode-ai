@@ -1,0 +1,19 @@
+{
+  "brand": "Photo Editor Studio",
+  "domain": "https://photopea-editor.pages.dev",
+  "description": "Free browser-local image editor with layers, selections, crop, adjustments, filters, text and PNG/JPG export.",
+  "themeKey": "photopea-theme",
+  "storagePrefix": "photopea-",
+  "adsense": {
+    "enabled": false,
+    "publisherId": "",
+    "slots": ["editor-below", "features-side", "tutorials-side", "faq-bottom"]
+  },
+  "monetization": "display advertising plus an optional ad-free advanced account demo",
+  "limits": {
+    "maxHistory": 10,
+    "maxImagePixels": 12000000,
+    "maxSide": 4000,
+    "maxFileBytes": 20971520
+  }
+}

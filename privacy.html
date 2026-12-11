@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Local Image Processing · Photo Editor Studio</title>
+<meta name="description" content="Photo Editor Studio never uploads your images. Read how local storage, thumbnails, advertising placeholders and browser memory are handled.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e0e12">
+<link rel="canonical" href="https://photopea-editor.pages.dev/privacy.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Photo Editor Studio">
+<meta property="og:title" content="Privacy Policy — Local Image Processing · Photo Editor Studio">
+<meta property="og:description" content="Photo Editor Studio never uploads your images. Read how local storage, thumbnails, advertising placeholders and browser memory are handled.">
+<meta property="og:url" content="https://photopea-editor.pages.dev/privacy.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/tools.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Photo Editor Studio", "url": "https://photopea-editor.pages.dev/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Privacy Policy", "url": "https://photopea-editor.pages.dev/privacy.html", "description": "How Photo Editor Studio protects images and handles local preferences."}</script>
+<script>(function(){var t=null;try{t=localStorage.getItem("photopea-theme")}catch(e){}if(t!=="dark"&&t!=="light")t="dark";document.documentElement.setAttribute("data-theme",t)})()</script>
+<script src="assets/js/theme.js" defer></script>
+<script src="assets/js/storage.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="brand" aria-label="Photo Editor Studio home">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg></span>
+      <span>Photo Editor Studio</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="/">Editor</a>
+      <a href="/features.html">Features</a>
+      <a href="/shortcuts.html">Shortcuts</a>
+      <a href="/tutorials.html">Tutorials</a>
+      <a href="/about.html">About</a>
+      <a href="/faq.html">FAQ</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></button>
+      <a href="/pricing.html" class="btn btn-primary btn-sm">Go Pro</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="section"><div class="container prose">
+  <span class="eyebrow">Your data</span>
+  <h1 style="color:var(--text);font-size:clamp(30px,4vw,42px)">Privacy policy</h1>
+  <p class="lead">Photo Editor Studio is designed around a simple promise: image editing happens in your browser, and your pictures are not uploaded. This policy explains what that means in practice and which small pieces of information the site keeps locally.</p>
+  <h2>Images and files</h2>
+  <p>When you open a file, the browser reads it with FileReader and decodes it into memory for Canvas 2D processing. The file is never posted to a server, and the site has no endpoint designed to receive image data. In-memory layers disappear when the tab or window is closed. If you paste an image from the clipboard, the same local path is used. Drag and drop behaves identically. The only image-like data retained between visits is a small export thumbnail described below.</p>
+  <h2>Local storage</h2>
+  <p>The site writes a small set of preferences to browser local storage: the theme choice under photopea-theme, a recent-project list under photopea-recent, an advanced-account demo flag under photopea-pro-demo, an onboarding flag under photopea-onboarded, canvas preferences under photopea-canvas-pref and the last export name under photopea-last-name. Recent projects contain a name, timestamp, layer count and a thumbnail scaled to at most one hundred sixty pixels. Full-resolution images are never written to local storage because browser quotas are small and inconsistent.</p>
+  <p>Every storage operation is wrapped in error handling. If local storage is unavailable, for example in strict private browsing, the editor continues to work with in-memory fallback values and does not display errors. If a quota error occurs while saving recent projects, the oldest entry is dropped and the write is retried once.</p>
+  <h2>Advertising and analytics</h2>
+  <p>Content pages contain reserved advertising containers, but the current site configuration does not inject ad scripts and does not load third-party analytics. No advertising cookie is set by the editor. If advertising is enabled in the future, this policy will be updated before any script is included, and the editor will still operate without sending image pixels off the device.</p>
+  <h2>Links and external resources</h2>
+  <p>The site uses no content delivery networks and no remote fonts. Icons are inline SVG and fonts fall back to system families. Links to other pages on this domain are ordinary navigation. The contact page uses a mailto link, which opens your own email application; anything you type there is governed by that provider, not by this site.</p>
+  <h2>Children and sensitive material</h2>
+  <p>The editor is a general-purpose tool and is not directed at children. Because processing is local, people may be tempted to edit confidential material. Keep in mind that browser history, screenshots, extensions and other software on your device can still observe local activity. Use an appropriate environment for sensitive work.</p>
+  <h2>Changes and contact</h2>
+  <p>Material changes to this policy will be published on this page with a new date. Questions about local data can be sent through the <a href="/contact.html">contact page</a>. For the rules governing use of the software, see the <a href="/terms.html">terms of service</a>.</p>
+  <p>Last updated: December 10, 2026.</p>
+</div></section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg></span><span>Photo Editor Studio</span></a>
+        <p>A lightweight, private image editor that runs entirely in your browser. Open, edit and export without uploading anything.</p>
+      </div>
+      <div class="footer-col"><h4>Editor</h4><a href="/">Online Editor</a><a href="/features.html">Features</a><a href="/shortcuts.html">Shortcuts</a><a href="/tutorials.html">Tutorials</a></div>
+      <div class="footer-col"><h4>Company</h4><a href="/about.html">About</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a><a href="/pricing.html">Pricing</a></div>
+      <div class="footer-col"><h4>Legal</h4><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Photo Editor Studio. All rights reserved.</span><span>Browser-local editing, by design.</span></div>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

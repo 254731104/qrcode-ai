@@ -1,0 +1,8 @@
+# Photo Editor Studio — full summary
+
+Photo Editor Studio is a static, zero-backend image editor delivered through Cloudflare Pages. It opens PNG, JPG, WebP and GIF files locally with FileReader, draws them to Canvas 2D layers, and composites visible layers using opacity and z-order. Tools include rectangle, ellipse and tolerance-based magic wand selections, crop with aspect ratios, ninety-degree rotation, horizontal and vertical flips, brightness/contrast/saturation adjustments, grayscale, vintage, sharpen and invert filters, editable text layers, ten undo snapshots and PNG or JPG export with optional selection-only output.
+
+The project deliberately excludes full PSD parsing, smart objects, paths, masks, channels, plugin filters and cloud collaboration. The Open PSD control shows an upgrade explanation instead of a fake feature. The site is supported by reserved advertising containers and an optional ad-free advanced-account demo flag stored locally.
+
+Pages: index.html, features.html, shortcuts.html, tutorials.html, about.html, faq.html, contact.html, pricing.html, privacy.html, terms.html, 404.html.
+Domain: https://photopea-editor.pages.dev
