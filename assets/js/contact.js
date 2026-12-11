@@ -11,7 +11,7 @@
       var message = form.elements.message.value.trim();
       var subject = 'JSON Formatter Tool feedback from ' + (name || 'a visitor');
       var body = 'Name: ' + name + '\nReply email: ' + email + '\n\n' + message;
-      window.location.href = 'mailto:support@jsonformatter-tool.pages.dev' +
+      window.location.href = 'mailto:support@jsonformatter-tool-6ic.pages.dev' +
         '?subject=' + encodeURIComponent(subject) +
         '&body=' + encodeURIComponent(body);
       if (window.JsonToast) { window.JsonToast('Opening your email client'); }
