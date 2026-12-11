@@ -3,11 +3,11 @@
 > A free, private, browser-based favicon maker. Turn text or emoji into a complete icon set and export PNG, ICO, SVG and Apple Touch Icon files.
 
 ## Key pages
-- Generator: https://favicon-generator.pages.dev/
-- Emoji favicons: https://favicon-generator.pages.dev/emoji-favicon.html
-- Text favicons: https://favicon-generator.pages.dev/text-favicon.html
-- How to install a favicon: https://favicon-generator.pages.dev/how-to.html
-- FAQ: https://favicon-generator.pages.dev/faq.html
+- Generator: https://favicon-generator-alv.pages.dev/
+- Emoji favicons: https://favicon-generator-alv.pages.dev/emoji-favicon.html
+- Text favicons: https://favicon-generator-alv.pages.dev/text-favicon.html
+- How to install a favicon: https://favicon-generator-alv.pages.dev/how-to.html
+- FAQ: https://favicon-generator-alv.pages.dev/faq.html
 
 ## Facts
 - Everything runs locally in the browser with Canvas; no account, upload or server.
