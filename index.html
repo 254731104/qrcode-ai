@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Compress PNG &amp; JPG Images Online — Free Local Image Compressor · TinyPNG Tool</title>
+<meta name="description" content="Compress PNG, JPG and WebP images directly in your browser. Real color-quantization compression, side-by-side previews, batch queue and bulk ZIP download. No uploads, no account, no waiting.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1418">
+<link rel="canonical" href="https://tinypng-tool.pages.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TinyPNG Tool">
+<meta property="og:title" content="Compress PNG &amp; JPG Images Online — Free Local Image Compressor">
+<meta property="og:description" content="Real browser-based lossy compression for PNG, JPG and WebP. Compare sizes, download images one by one or as a ZIP, and keep every file on your device.">
+<meta property="og:url" content="https://tinypng-tool.pages.dev/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/tools.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"TinyPNG Tool","url":"https://tinypng-tool.pages.dev/","description":"Free browser-local image compression for PNG, JPG and WebP files."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"TinyPNG Tool — Image Compressor","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","url":"https://tinypng-tool.pages.dev/","description":"Drag and drop PNG, JPG or WebP images and compress them locally with median-cut color quantization. Compare before and after sizes, download single images or a ZIP archive, and keep a private history.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are my images uploaded to a server?","acceptedAnswer":{"@type":"Answer","text":"No. Every image is decoded and compressed inside your browser using Canvas and ImageData. Only small metadata records are kept in local storage; no image bytes ever leave your device."}},{"@type":"Question","name":"Which image formats are supported?","acceptedAnswer":{"@type":"Answer","text":"PNG, JPG and WebP files up to 5 MB each can be added to the free batch. The Pro demo raises the per-file limit to 20 MB and the batch limit to 100 images."}},{"@type":"Question","name":"How is the saving percentage calculated?","acceptedAnswer":{"@type":"Answer","text":"The tool compares the real byte size of the re-encoded image with the original file size and reports the rounded percentage difference. If a file cannot be made smaller, the original is kept and the saving is shown as zero."}},{"@type":"Question","name":"Can I download all compressed images at once?","acceptedAnswer":{"@type":"Answer","text":"Yes. Download all builds a standard ZIP archive locally using a small store-only writer, so no extra server round-trip is needed. You can switch to one-by-one downloads at any time."}}]}</script>
+<script>(function(){var t=null;try{t=localStorage.getItem("tinypng-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})()</script>
+<script src="assets/js/theme.js" defer></script>
+<script src="assets/js/storage.js" defer></script>
+<script src="assets/js/compressor.js" defer></script>
+<script src="assets/js/download.js" defer></script>
+<script src="assets/js/history.js" defer></script>
+<script src="assets/js/upload.js" defer></script>
+<script src="assets/js/queue.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="brand" aria-label="TinyPNG Tool home">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="2" width="18" height="16" rx="3"/><path d="M5 15l4.5-5 3.5 4 2.5-3 3.5 4"/><circle cx="9" cy="7" r="1.2" fill="currentColor" stroke="none"/><path d="M12 21v-3m0 0l-2-2m2 2l2-2"/></svg></span>
+      <span>TinyPNG Tool</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="/how-it-works.html">How it works</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/faq.html">FAQ</a>
+      <a href="/about.html">About</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></button>
+      <a href="/pricing.html" class="btn btn-primary btn-sm">Go Pro</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="compress-shell">
+    <div class="container">
+      <div class="compress-intro">
+        <span class="eyebrow">Free local image compressor</span>
+        <h1>Make images smaller, right in your browser</h1>
+        <p>Drop PNG, JPG or WebP files below. Real color quantization reduces file size — no upload, no account, no wait.</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="toolbar-group">
+          <div class="segmented" role="group" aria-label="Compression quality">
+            <button type="button" data-quality="high">256 colors</button>
+            <button type="button" data-quality="balanced">128 colors</button>
+            <button type="button" data-quality="smaller">64 colors</button>
+          </div>
+          <div class="segmented" role="group" aria-label="Download mode">
+            <button type="button" data-download-mode="zip">ZIP</button>
+            <button type="button" data-download-mode="sequential">One by one</button>
+          </div>
+        </div>
+        <div class="toolbar-group">
+          <span class="count-strip" id="count-strip">Added 0 / 20 · Compressed 0 · Saved 0 B</span>
+          <button type="button" class="btn btn-primary btn-sm" id="btn-download-all" disabled aria-disabled="true">Download all</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-clear" disabled>Clear queue</button>
+        </div>
+      </div>
+
+      <div class="mobile-tabs">
+        <div class="segmented" role="group" aria-label="Switch panel">
+          <button type="button" data-mobile-tab="queue" aria-pressed="false">Queue</button>
+          <button type="button" data-mobile-tab="results" aria-pressed="true">Results</button>
+        </div>
+      </div>
+
+      <div class="compress-grid">
+        <section class="panel" id="queue-panel" aria-labelledby="queue-title">
+          <div class="panel-head"><h2 id="queue-title">Upload queue</h2><span class="hint-text">PNG · JPG · WebP · 5 MB</span></div>
+          <div class="panel-body">
+            <div class="dropzone" id="dropzone" role="button" tabindex="0" aria-label="Choose images or drop them here">
+              <div>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5"/><path d="M4 15v3a2 2 0 002 2h12a2 2 0 002-2v-3"/></svg>
+                <h3>Drop your images here</h3>
+                <p>or click to browse · up to 20 images per batch<br>Press <span class="kbd">Ctrl/⌘ + U</span> or <span class="kbd">/</span> to choose files</p>
+              </div>
+            </div>
+            <input type="file" id="file-input" accept="image/png,image/jpeg,image/webp" multiple hidden>
+            <div class="empty-state" id="queue-empty"><p>Your queue is empty. Add an image to get started.</p></div>
+            <div class="queue-list" id="queue-list" aria-live="polite"></div>
+          </div>
+        </section>
+
+        <section class="panel" id="results-panel" aria-labelledby="results-title">
+          <div class="panel-head"><h2 id="results-title">Compression results</h2><span class="hint-text">Before / after</span></div>
+          <div class="panel-body">
+            <div class="empty-state" id="result-empty"><p>Compressed images and their exact byte-size comparison will appear here.</p></div>
+            <div class="result-list" id="result-list"></div>
+          </div>
+        </section>
+      </div>
+
+      <div class="notice" style="margin-top:var(--space-5)">This tool runs entirely in your browser: images are decoded, quantized and downloaded on your device. Nothing is uploaded to a server, and only small history metadata is stored locally.</div>
+    </div>
+  </section>
+
+  <section class="section-sm">
+    <div class="container prose">
+      <h2>A real image compressor that respects your privacy</h2>
+      <p>TinyPNG Tool is a free, browser-based image compressor for PNG, JPG and WebP files. You drag your pictures into the upload area, choose a compression quality, and the page immediately starts working. Unlike a simple file-renaming trick, this compressor actually changes the pixels: it maps the original RGB values into a smaller palette through median-cut color quantization, then re-encodes the result with the browser Canvas encoder. The number you see next to each result is calculated from the real byte length of the generated file, not from an estimate. If an image is already highly optimized and cannot be reduced, the tool keeps the original file and reports zero saving instead of inventing a number.</p>
+      <p>Everything happens locally. There is no account, no upload queue on a remote server, and no third-party script watching your files. The file you select stays in memory only for as long as this tab is open, and the history panel stores just the name, type, sizes and saving percentage of each job. That design makes the compressor useful for screenshots, product photos, blog illustrations and any other picture you would rather not send to an unknown service. It also means the tool keeps working offline once the page has loaded.</p>
+      <h3>Batch compression and honest size comparison</h3>
+      <p>The free tier accepts up to twenty images in a single batch, with a five megabyte limit per file. Each image moves through a small state machine — queued, compressing, then done — so you can watch progress one file at a time without freezing the interface. A smooth gradient or a photograph with thousands of colors will usually shrink dramatically when you move from 256 colors to 128 or 64 colors. A flat icon with only a handful of colors may already be as small as it can be, and the honest fallback keeps it unchanged. You can switch quality at any point and press Recompress on a single result to compare the options side by side.</p>
+      <p>Downloading is just as flexible. Save an individual compressed image with one click, or build a standard ZIP archive of the whole finished batch. The ZIP writer is included in the page itself, so the archive is assembled locally without another network request. If your browser blocks several automatic downloads in a row, switch to the one-by-one mode and approve each file. The theme toggle follows the same local-first philosophy: light, dark and system-auto modes are remembered under a browser key, and nothing about your image content is ever written there. For a deeper explanation of the algorithm, read the <a href="/how-it-works.html">how it works</a> page, or check the <a href="/pricing.html">pricing</a> details if you want to raise the local demo limits.</p>
+    </div>
+  </section>
+
+  <section class="section-sm">
+    <div class="container">
+      <div class="panel">
+        <div class="panel-head"><h2 style="font-size:15px;margin:0">Recent compression history</h2><button type="button" class="btn btn-ghost btn-sm" id="btn-clear-history">Clear history</button></div>
+        <div class="panel-body">
+          <div class="empty-state" id="history-empty" style="padding:var(--space-5)"><p>No compression jobs recorded yet.</p></div>
+          <div id="history-list"></div>
+          <p class="hint-text" style="margin:var(--space-4) 0 0">Only metadata is kept — up to 30 records — and no image data is ever saved in local storage.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="2" width="18" height="16" rx="3"/><path d="M5 15l4.5-5 3.5 4 2.5-3 3.5 4"/><path d="M12 21v-3m0 0l-2-2m2 2l2-2"/></svg></span><span>TinyPNG Tool</span></a>
+        <p>Fast, private image compression in your browser. Your pictures never leave your device.</p>
+      </div>
+      <div class="footer-col"><h4>Product</h4><a href="/">Image Compressor</a><a href="/how-it-works.html">How it works</a><a href="/pricing.html">Pricing</a></div>
+      <div class="footer-col"><h4>Company</h4><a href="/about.html">About</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></div>
+      <div class="footer-col"><h4>Legal</h4><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 TinyPNG Tool. All rights reserved.</span><span>Compress locally. Share confidently.</span></div>
+  </div>
+</footer>
+
+<div class="modal-backdrop" id="compress-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden aria-hidden="true">
+  <div class="modal">
+    <h2 id="modal-title">Upgrade to TinyPNG Tool Pro to continue</h2>
+    <p id="modal-text">The free batch allows 20 images at 5 MB each.</p>
+    <div class="modal-actions">
+      <button type="button" class="btn btn-ghost" id="modal-close">Continue free experience</button>
+      <button type="button" class="btn btn-primary" id="modal-pro">Enable Pro demo</button>
+    </div>
+  </div>
+</div>
+<div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

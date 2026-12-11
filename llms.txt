@@ -1,0 +1,16 @@
+# TinyPNG Tool
+
+> Free browser-local image compressor for PNG, JPG and WebP. Real median-cut color quantization, honest byte-size comparison, batch queue and bulk ZIP download.
+
+- Home / compressor: https://tinypng-tool.pages.dev/
+- How it works: https://tinypng-tool.pages.dev/how-it-works.html
+- Pricing: https://tinypng-tool.pages.dev/pricing.html
+- FAQ: https://tinypng-tool.pages.dev/faq.html
+- About: https://tinypng-tool.pages.dev/about.html
+
+Key facts:
+- Compression runs entirely in the browser with Canvas and ImageData; images are never uploaded.
+- Quality tiers use 256, 128 or 64 colors; the saving is measured from the real output Blob.
+- Free batch: 20 images, 5 MB each. Local Pro demo: 100 images, 20 MB each.
+- Web Pro is 25 USD per year; API credits are 500 images for 25 USD (illustrative, no payment is collected).
+- Themes, history and demo state are stored locally under the tinypng storage prefix.

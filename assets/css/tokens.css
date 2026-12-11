@@ -1,0 +1,77 @@
+/* Design tokens - TinyPNG Tool replica (shared 9-site design system) */
+:root {
+  --font-sans: "Geist", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Geist Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+
+  --bg: #ffffff;
+  --bg-subtle: #f7f8fa;
+  --surface: #ffffff;
+  --surface-2: #f1f3f5;
+  --surface-3: #e6eaee;
+  --text: #17212b;
+  --text-muted: #64717d;
+  --text-faint: #97a2ad;
+  --border: #e3e8ed;
+  --border-strong: #cdd6de;
+  --accent: #0b7ea8;
+  --accent-hover: #09698c;
+  --accent-soft: #e4f4fb;
+  --success: #0f9d58;
+  --danger: #e5484d;
+  --shadow-sm: 0 1px 2px rgba(16, 16, 24, .06);
+  --shadow-md: 0 8px 24px rgba(16, 16, 24, .10);
+  --shadow-lg: 0 20px 48px rgba(16, 16, 24, .16);
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --header-h: 64px;
+  --maxw: 1280px;
+  --ease: cubic-bezier(.4, 0, .2, 1);
+}
+
+[data-theme="dark"] {
+  --bg: #0e1418;
+  --bg-subtle: #141c22;
+  --surface: #1a242b;
+  --surface-2: #232f38;
+  --surface-3: #2e3b45;
+  --text: #f2f6f8;
+  --text-muted: #9dabb5;
+  --text-faint: #6b7a85;
+  --border: #2e3b45;
+  --border-strong: #43525e;
+  --accent: #4cc7f0;
+  --accent-hover: #7ad8f5;
+  --accent-soft: #173943;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, .4);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, .5);
+  --shadow-lg: 0 20px 48px rgba(0, 0, 0, .6);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  transition: background .2s var(--ease), color .2s var(--ease);
+}
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; border: none; background: none; }
+img { max-width: 100%; display: block; }
+::selection { background: var(--accent-soft); color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }

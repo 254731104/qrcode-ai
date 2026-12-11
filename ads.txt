@@ -1,0 +1,3 @@
+# TinyPNG Tool advertising placeholder.
+# No ad network is authorised because adsense.enabled is false in site.config.json.
+# When advertising is enabled, replace this file with the network's official lines.

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tinypng-tool.pages.dev/sitemap.xml
