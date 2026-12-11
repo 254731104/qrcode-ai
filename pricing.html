@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing — Free Invoice Generator and Pro Demo</title>
+<meta name="description" content="Invoicing is free: unlimited invoices, A4 preview, PDF export and local drafts. Try the Pro demo for a custom logo and a watermark-free invoice. No payment, no account.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e0e12">
+<link rel="canonical" href="https://invoice-generator-tool.pages.dev/pricing.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Invoice Generator Tool">
+<meta property="og:title" content="Pricing — Free Invoice Generator and Pro Demo">
+<meta property="og:description" content="Create, calculate and print invoices for free. Activate the local Pro demo to add a logo and remove the footer credit.">
+<meta property="og:url" content="https://invoice-generator-tool.pages.dev/pricing.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/invoice.css">
+<link rel="stylesheet" href="assets/css/print.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Invoice Generator Tool Pro demo","description":"Local preview mode that unlocks a custom logo and hides the footer credit on generated invoices.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
+<script>(function(){var t=null;try{t=localStorage.getItem("invoice-theme")}catch(e){}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("invoicegen-theme")}catch(e){}}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})()</script>
+<script src="assets/js/theme.js" defer></script>
+<script src="assets/js/storage.js" defer></script>
+<script src="assets/js/templates.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="brand" aria-label="Invoice Generator Tool home">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 2h9l4 4v16H6z"/><path d="M15 2v5h4"/><path d="M9 12h7M9 16h7"/></svg></span>
+      <span>Invoice Generator Tool</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="/">Generator</a>
+      <a href="/templates.html">Templates</a>
+      <a href="/pricing.html" class="active">Pricing</a>
+      <a href="/faq.html">FAQ</a>
+      <a href="/about.html">About</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></button>
+      <a href="/pricing.html" class="btn btn-primary btn-sm">Go Pro</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <div class="text-center" style="margin-bottom:36px">
+        <span class="eyebrow">Simple, honest pricing</span>
+        <h1 class="section-title">Everything you need to bill is free</h1>
+        <p class="section-sub" style="margin-left:auto;margin-right:auto">There is no paywall on the essentials. Generate as many invoices as you like, preview them on A4 and save them as PDF. The optional Pro demo only adds presentation extras.</p>
+      </div>
+
+      <div class="price-grid">
+        <div class="price-card">
+          <div class="price-name">Free</div>
+          <div class="price-amount">$0 <span>/ forever</span></div>
+          <p style="color:var(--text-muted);font-size:14px;margin:0">For freelancers, contractors and small businesses.</p>
+          <ul class="price-list">
+            <li>Unlimited invoices and line items</li>
+            <li>Four A4 design templates</li>
+            <li>Live preview with automatic totals</li>
+            <li>Tax, discount and four currencies</li>
+            <li>Up to 20 local drafts</li>
+            <li>Print or save as PDF</li>
+            <li>Small footer credit on the invoice</li>
+          </ul>
+          <a href="/" class="btn btn-primary" style="width:100%">Start a free invoice</a>
+        </div>
+        <div class="price-card featured">
+          <div class="price-name">Pro demo</div>
+          <div class="price-amount">$0 <span>/ preview state</span></div>
+          <p style="color:var(--text-muted);font-size:14px;margin:0">A local demonstration of the presentation extras. No checkout, no account.</p>
+          <ul class="price-list">
+            <li>Everything in Free</li>
+            <li>Upload a custom company logo</li>
+            <li>Remove the footer credit</li>
+            <li>Visible Pro demo badge for transparency</li>
+            <li>Logo and state kept in this browser</li>
+          </ul>
+          <button type="button" class="btn btn-primary" data-pro-toggle style="width:100%">Activate Pro demo</button>
+          <p class="demo-note" data-pro-status aria-live="polite">Pro demo inactive</p>
+        </div>
+      </div>
+
+      <div class="text-center" style="margin-top:var(--space-6)">
+        <span class="badge badge-success">No sign-up</span>
+        <span class="badge badge-success">No usage limits</span>
+        <span class="badge badge-success">All data stays local</span>
+      </div>
+
+      <div class="pro-callout">
+        <h3>How the Pro demo works</h3>
+        <p>The button above changes a setting in your browser's local storage. Once active, the generator accepts a logo image up to 1 MB, hides the free-version credit in the invoice footer and shows a small Pro demo mark. You can deactivate it at any time with the same button. This is a feature demonstration rather than a paid subscription, so no payment details are collected anywhere on the site.</p>
+        <a href="/" class="btn btn-ghost">Open the generator</a>
+      </div>
+
+      <div class="card" style="margin-top:var(--space-5)">
+        <h3>Recommended tools for bookkeeping</h3>
+        <p>When your invoicing volume grows, a dedicated accounting tool can help with reconciliation, expense tracking and tax reporting. We do not sell or recommend a specific provider here; the generator simply produces a clean PDF you can attach to your own records. Read the <a href="/faq.html" style="color:var(--accent)">FAQ</a> for tips on numbering and record keeping.</p>
+      </div>
+      <div class="ad-slot no-print">Advertisement space</div>
+    </div>
+  </section>
+
+  <section class="section-sm">
+    <div class="container prose">
+      <h2>Why the core tool stays free</h2>
+      <p>Invoicing is a routine task, not a luxury. A freelancer sending one bill a month and a studio sending twenty deserve the same reliable calculation, a clean document and the ability to print without friction. That is why the generator has no usage wall, no account requirement and no forced upgrade before export. The entire tool runs in a browser tab: your company details, client address, line items and totals are assembled into an A4 page on your own device. The only reason to mention a paid tier is the small set of presentation options some people want once their invoices become part of a wider brand.</p>
+      <h3>What is included at no cost</h3>
+      <p>The free version includes every function that affects the correctness of a bill. You can add as many rows as you need, edit quantities and prices with decimal values, apply a percentage tax rate and subtract a fixed discount. Amounts are computed in whole cents, which keeps results stable for fractions such as three units at ten cents each. Four currencies are available and the chosen symbol appears everywhere, from the totals panel to the printed PDF. Drafts are saved locally, the next invoice number is remembered, and your company details can be reused instead of retyped. All four templates are unlocked from the start.</p>
+      <h3>The honest difference with Pro demo</h3>
+      <p>A free invoice carries a small credit in its footer. Some businesses prefer a document with no third-party text and with their own logo in the header, so the Pro demo makes those two changes available as a local preview. Activating it does not send data anywhere and does not start a subscription; it simply flips a flag named pro-demo in local storage. The visible badge keeps that distinction clear for anyone reviewing the invoice. If you later clear your browser storage, the flag returns to inactive and the credit comes back. There is no trial countdown and no hidden charge.</p>
+      <h3>PDF export without a service fee</h3>
+      <p>Exporting uses your browser's own print engine. Click the download button, choose Save as PDF in the dialog, and keep the default A4 portrait setting. The stylesheet hides navigation, form fields and buttons, so the result contains only the invoice sheet. Because nothing is rendered on a remote server, there is no per-document fee and no queue. If your browser asks about background graphics, leave them enabled so template colours appear in the file. For black-and-white printing, the Minimal layout is the safest choice.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 2h9l4 4v16H6z"/><path d="M15 2v5h4"/><path d="M9 12h7M9 16h7"/></svg></span><span>Invoice Generator Tool</span></a>
+        <p>A free, private invoice generator for freelancers and small teams. Every calculation runs locally in your browser.</p>
+      </div>
+      <div class="footer-col"><h4>Tools</h4><a href="/">Invoice Generator</a><a href="/templates.html">Templates</a><a href="/pricing.html">Pricing</a><a href="/faq.html">FAQ</a></div>
+      <div class="footer-col"><h4>Company</h4><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/privacy.html">Privacy</a></div>
+      <div class="footer-col"><h4>Legal</h4><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><a href="/404.html">404 Page</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Invoice Generator Tool. All rights reserved.</span><span>Made for people who bill by the hour.</span></div>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

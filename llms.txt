@@ -1,0 +1,27 @@
+# Invoice Generator Tool
+
+> Free invoice generator that runs in the browser. Fill in a form, preview an A4 invoice, and print or save it as a PDF. No account, no upload, no server-side data.
+
+Canonical site: https://invoice-generator-tool.pages.dev
+
+## Key pages
+- Generator: https://invoice-generator-tool.pages.dev/
+- Templates: https://invoice-generator-tool.pages.dev/templates.html
+- Pricing: https://invoice-generator-tool.pages.dev/pricing.html
+- FAQ: https://invoice-generator-tool.pages.dev/faq.html
+- About: https://invoice-generator-tool.pages.dev/about.html
+- Contact: https://invoice-generator-tool.pages.dev/contact.html
+- Privacy: https://invoice-generator-tool.pages.dev/privacy.html
+- Terms: https://invoice-generator-tool.pages.dev/terms.html
+
+## Capabilities
+- Business and client details, invoice number, issue date and due date
+- Multiple line items with description, quantity and unit price
+- Percentage tax on the pre-discount subtotal, fixed discount, four currencies
+- Live A4 preview with Classic, Modern, Minimal and Bold layouts
+- Print or save as PDF through the browser print dialog
+- Local drafts, reusable company defaults and automatic invoice numbering
+- Pro demo: custom logo upload and watermark-free footer, stored locally
+
+## Data handling
+All invoice data stays in the browser. Storage keys use the invoice- prefix, with the theme stored as invoice-theme. No analytics or advertising scripts are loaded while advertising is disabled.

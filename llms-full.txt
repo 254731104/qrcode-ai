@@ -1,0 +1,42 @@
+# Invoice Generator Tool — full feature reference
+
+## Overview
+Invoice Generator Tool is a static, zero-backend website at https://invoice-generator-tool.pages.dev. It creates professional invoices entirely in the user's browser. The generator page shows a form on the left and a true A4 (210 x 297 mm) preview on the right. Every keystroke updates the preview and the totals.
+
+## Form fields
+- From: company name, email, phone, address, tax identifier
+- Bill to: client name, email, address
+- Invoice details: invoice number, currency (USD, EUR, GBP, CNY), issue date, due date
+- Items: any number of rows with description, quantity and unit price
+- Totals: tax rate as a percentage and a fixed discount amount
+- Notes and payment terms, plus a Pro demo logo upload
+
+## Calculation rules
+Amounts are computed in integer cents. Line amount equals round(quantity * 100) * round(price * 100) / 100, rounded back to whole cents. Subtotal is the sum of line amounts. Tax equals subtotal * taxRate / 100, using the pre-discount subtotal. Discount is clamped between zero and the subtotal. Total due equals subtotal + tax - discount. Example: quantity 2 at unit price 50 gives subtotal 100; tax at 10 percent is 10; a discount of 5 gives a total of 105.
+
+## Templates
+Classic uses a deep blue table header and conventional spacing. Modern adds an indigo gradient header and a coloured totals column. Minimal uses monochrome typography and hairline rules. Bold uses a dark header, amber title and tinted totals panel. All layouts share the same DOM structure, so switching templates never loses content. The chosen layout is remembered in local storage.
+
+## PDF export
+Download PDF validates the form, saves a draft silently, then calls window.print(). The print stylesheet sets @page to A4 portrait with zero margin, hides the header, footer, form, navigation and buttons, and renders only the invoice sheet. Background graphics should be enabled in the print dialog to preserve template colours.
+
+## Local storage
+- invoice-theme: light or dark interface theme (mirrored to invoicegen-theme)
+- invoice-drafts: up to twenty saved invoices with number, client, total and update time
+- invoice-counter: monotonically increasing invoice number counter
+- invoice-defaults: reusable company details, currency and notes
+- invoice-pro-demo: active or inactive Pro demonstration state
+- invoice-current: the invoice currently being edited, restored after a reload
+All reads and writes are wrapped in try/catch so private browsing degrades gracefully.
+
+## Keyboard shortcuts
+Ctrl+S saves a draft, Ctrl+P prints, Ctrl+N starts a new invoice, Alt+I adds an item row, Escape closes the drafts panel.
+
+## Pro demo
+Activated from pricing.html. It enables logo upload (PNG, JPG or SVG up to 1 MB via FileReader to a data URL), hides the free footer credit and displays a visible Pro demo badge. It is a local demonstration only: no payment, account or network request is involved.
+
+## Validation
+Company name, client name and invoice number are required. At least one item needs a description. Email fields are optional but must be valid when filled. Invalid fields receive a visible error message and PDF export stays disabled until they are corrected.
+
+## Accessibility and responsive layout
+Above 1200 px the form occupies 42 percent and the preview 58 percent; between 900 and 1199 px the columns are equal. Below 900 px the panes stack and the preview becomes collapsible. Below 768 px the form becomes a three-step wizard with large touch targets. All controls are keyboard reachable with visible focus outlines, and dark mode affects the interface only, never the printed invoice.

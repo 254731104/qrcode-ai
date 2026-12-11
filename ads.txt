@@ -1,0 +1,3 @@
+# ads.txt placeholder — advertising is disabled in site.config.json.
+# No publisher account is configured and no ad script is loaded.
+# Add real entries here only after an advertising account is approved.

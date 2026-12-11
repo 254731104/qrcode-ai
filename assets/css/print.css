@@ -1,0 +1,35 @@
+/* PDF export: A4 portrait, invoice sheet only. JS moves .invoice-sheet into #print-root. */
+@page { size: A4 portrait; margin: 0; }
+
+@media print {
+  html, body {
+    margin: 0 !important; padding: 0 !important;
+    width: 210mm !important; background: #fff !important;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .site-header, .site-footer, main, .toast, .draft-drawer,
+  .ad-slot, .no-print, .generator-toolbar, .form-panel, .preview-toolbar,
+  .sheet-viewport { display: none !important; }
+  #print-root { display: block !important; position: static !important; }
+  #print-root .invoice-sheet {
+    width: 210mm !important;
+    min-height: 297mm !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 15mm 16mm !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background: #fff !important;
+    color: #111827 !important;
+    transform: none !important;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+  #print-root .invoice-sheet * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  #print-root .invoice-sheet[data-template="modern"],
+  #print-root .invoice-sheet[data-template="bold"] { padding: 0 !important; }
+  #print-root .invoice-sheet[data-template="minimal"] { padding: 18mm !important; font-family: Georgia, serif !important; }
+  #print-root .sheet-items tr { page-break-inside: avoid; break-inside: avoid; }
+  #print-root .sheet-footer { margin-top: auto; }
+}

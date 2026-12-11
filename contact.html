@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Invoice Generator Tool Support</title>
+<meta name="description" content="Get in touch about the free invoice generator: report a bug, suggest a template or ask a question about printing and local drafts.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e0e12">
+<link rel="canonical" href="https://invoice-generator-tool.pages.dev/contact.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Invoice Generator Tool">
+<meta property="og:title" content="Contact — Invoice Generator Tool Support">
+<meta property="og:description" content="Send feedback, report a printing issue or suggest an invoice template improvement.">
+<meta property="og:url" content="https://invoice-generator-tool.pages.dev/contact.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/invoice.css">
+<link rel="stylesheet" href="assets/css/print.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ContactPage","name":"Contact Invoice Generator Tool","url":"https://invoice-generator-tool.pages.dev/contact.html","description":"Feedback and support contact page for a free browser-based invoice generator."}</script>
+<script>(function(){var t=null;try{t=localStorage.getItem("invoice-theme")}catch(e){}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("invoicegen-theme")}catch(e){}}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})()</script>
+<script src="assets/js/theme.js" defer></script>
+<script src="assets/js/storage.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="brand" aria-label="Invoice Generator Tool home">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 2h9l4 4v16H6z"/><path d="M15 2v5h4"/><path d="M9 12h7M9 16h7"/></svg></span>
+      <span>Invoice Generator Tool</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="/">Generator</a>
+      <a href="/templates.html">Templates</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/faq.html">FAQ</a>
+      <a href="/about.html">About</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></button>
+      <a href="/pricing.html" class="btn btn-primary btn-sm">Go Pro</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <div class="text-center" style="margin-bottom:36px">
+        <span class="eyebrow">We are listening</span>
+        <h1 class="section-title">Contact us</h1>
+        <p class="section-sub" style="margin-left:auto;margin-right:auto">Tell us what worked, what looked confusing or what you would like to see next. Messages open in your mail application; nothing is stored by this website.</p>
+      </div>
+      <div class="grid grid-2" style="max-width:900px;margin:0 auto">
+        <div class="card">
+          <h3>Send a message</h3>
+          <p>The form below prepares an email in your own mail app. Add as much detail as you like before sending.</p>
+          <form action="mailto:support@invoice-generator-tool.pages.dev" method="post" enctype="text/plain" style="display:grid;gap:14px;margin-top:20px">
+            <div class="field"><label for="c-name">Your name</label><input id="c-name" name="name" type="text" required placeholder="Your name"></div>
+            <div class="field"><label for="c-email">Reply email</label><input id="c-email" name="email" type="email" required placeholder="you@company.com"></div>
+            <div class="field"><label for="c-topic">Topic</label><select id="c-topic" name="topic"><option value="bug">Bug report</option><option value="feature">Feature idea</option><option value="template">Template feedback</option><option value="other">Other question</option></select></div>
+            <div class="field"><label for="c-message">Message</label><textarea id="c-message" name="message" required placeholder="Describe the issue or idea"></textarea></div>
+            <button type="submit" class="btn btn-primary">Open email app</button>
+          </form>
+        </div>
+        <div class="card">
+          <h3>What helps us answer</h3>
+          <p>For a printing problem, include your browser name and version and whether background graphics were enabled. For a calculation question, list the quantity, unit price, tax rate and discount you entered. A screenshot of the preview is useful, but please remove client details before sharing it.</p>
+          <h3 style="margin-top:24px">Direct email</h3>
+          <p><a href="mailto:support@invoice-generator-tool.pages.dev" style="color:var(--accent)">support@invoice-generator-tool.pages.dev</a></p>
+          <h3 style="margin-top:24px">Before writing</h3>
+          <p>The <a href="/faq.html" style="color:var(--accent)">FAQ</a> covers PDF export, currency selection, local drafts and the Pro demo. Many questions are answered there immediately.</p>
+          <p class="demo-note">We cannot view or restore drafts stored in your browser. Keep an exported PDF of every invoice you need for your records.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-sm">
+    <div class="container prose">
+      <h2>How feedback makes the generator better</h2>
+      <p>Every useful tool improves in small increments. A missing field, a confusing label or a template that breaks on a long client name can make an otherwise quick job feel slow. When you describe what you were trying to do and what happened instead, we can reproduce the situation and decide whether it belongs in the form, in the preview or in the print stylesheet. Reports about accessibility and keyboard navigation are especially welcome, because the generator is meant to work for people who never touch a mouse.</p>
+      <h3>Feature requests</h3>
+      <p>We keep the core deliberately small, but there is room for thoughtful additions. Ideas that help many people — a new currency, a clearer payment-terms prompt or a better way to number repeat invoices — are more likely to ship than niche workflows that need a backend. Remember that anything requiring account storage, email delivery or payment collection is outside the scope of a purely local tool. If your request needs one of those, say so and we can suggest a different kind of service.</p>
+      <h3>Privacy when contacting us</h3>
+      <p>Because the contact form opens your mail application, the message leaves your device only when you choose to send it. Do not include invoice data you are not comfortable sharing. We use replies solely to answer your question and improve the site; there is no mailing list and no tracking pixel attached to these messages. If you would rather not write at all, the FAQ and the legal pages explain how data is handled in detail.</p>
+      <p>Thank you for using Invoice Generator Tool. Whether you are sending your first invoice or your five hundredth, we hope the page saves you a little time.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 2h9l4 4v16H6z"/><path d="M15 2v5h4"/><path d="M9 12h7M9 16h7"/></svg></span><span>Invoice Generator Tool</span></a>
+        <p>A free, private invoice generator for freelancers and small teams. Every calculation runs locally in your browser.</p>
+      </div>
+      <div class="footer-col"><h4>Tools</h4><a href="/">Invoice Generator</a><a href="/templates.html">Templates</a><a href="/pricing.html">Pricing</a><a href="/faq.html">FAQ</a></div>
+      <div class="footer-col"><h4>Company</h4><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/privacy.html">Privacy</a></div>
+      <div class="footer-col"><h4>Legal</h4><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><a href="/404.html">404 Page</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Invoice Generator Tool. All rights reserved.</span><span>Made for people who bill by the hour.</span></div>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

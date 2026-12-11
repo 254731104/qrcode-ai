@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Invoice Generator — Create and Print Invoices Online</title>
+<meta name="description" content="Create a professional invoice in seconds. Fill in your details, add items, set tax and discount, preview on A4, and print or save as PDF. Free, private, no sign-up.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e0e12">
+<link rel="canonical" href="https://invoice-generator-tool.pages.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Invoice Generator Tool">
+<meta property="og:title" content="Free Invoice Generator — Create and Print Invoices Online">
+<meta property="og:description" content="Build a professional invoice in your browser, preview it on A4 and print or save it as a PDF. No account, no upload, no waiting.">
+<meta property="og:url" content="https://invoice-generator-tool.pages.dev/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/invoice.css">
+<link rel="stylesheet" href="assets/css/print.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Invoice Generator Tool","url":"https://invoice-generator-tool.pages.dev/","description":"Free browser-based invoice generator with live A4 preview and PDF export."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Free Invoice Generator","applicationCategory":"BusinessApplication","operatingSystem":"Any","description":"Create invoices with multiple line items, tax, discount and four design templates. Preview on A4 and print or save as PDF locally in your browser.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this invoice generator really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Creating, calculating, previewing, printing and saving invoices is free and works without an account. Pro demo only adds a custom logo and removes the footer watermark."}},{"@type":"Question","name":"How do I save an invoice as a PDF?","acceptedAnswer":{"@type":"Answer","text":"Complete the form, click Download PDF, then choose Save as PDF in your browser print dialog. The print stylesheet outputs a single A4 page with no buttons or navigation."}},{"@type":"Question","name":"Where are my invoices stored?","acceptedAnswer":{"@type":"Answer","text":"Drafts and settings are stored only in your own browser with localStorage. Nothing is uploaded to a server."}}]}</script>
+<script>(function(){var t=null;try{t=localStorage.getItem("invoice-theme")}catch(e){}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("invoicegen-theme")}catch(e){}}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})()</script>
+<script src="assets/js/theme.js" defer></script>
+<script src="assets/js/storage.js" defer></script>
+<script src="assets/js/invoice.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="brand" aria-label="Invoice Generator Tool home">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h9l4 4v16H6z"/><path d="M15 2v5h4"/><path d="M9 12h7M9 16h7M9 20h4"/></svg></span>
+      <span>Invoice Generator Tool</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="/" class="active">Generator</a>
+      <a href="/templates.html">Templates</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/faq.html">FAQ</a>
+      <a href="/about.html">About</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></button>
+      <a href="/pricing.html" class="btn btn-primary btn-sm">Go Pro</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="generator-shell">
+    <div class="container">
+      <div class="gen-head">
+        <span class="eyebrow">Free online invoice generator</span>
+        <h1>Make a professional invoice in minutes</h1>
+        <p>Fill in the form, watch the A4 preview update, then print or save as PDF. Everything happens in your browser.</p>
+      </div>
+
+      <div class="generator-toolbar no-print">
+        <div class="toolbar-group">
+          <button type="button" class="btn btn-ghost" id="btn-new">New invoice</button>
+          <button type="button" class="btn btn-ghost" id="btn-save">Save draft</button>
+          <button type="button" class="btn btn-ghost" id="btn-drafts">My drafts <span id="draft-count">0</span></button>
+        </div>
+        <div class="toolbar-group">
+          <button type="button" class="btn btn-outline btn-sm mobile-only" id="btn-toggle-preview">Hide invoice preview</button>
+          <button type="button" class="btn btn-primary" id="btn-pdf">Download PDF</button>
+        </div>
+      </div>
+
+      <div class="generator-grid">
+        <div class="form-panel">
+          <form id="invoice-form" novalidate>
+            <div class="form-card">
+              <div class="step-pane active" data-step="1">
+                <fieldset>
+                  <legend>From — your business</legend>
+                  <div class="field-grid">
+                    <div class="field full"><label for="f-from-name">Company name</label><input id="f-from-name" data-field="from.name" type="text" autocomplete="organization" placeholder="Your Company"><span class="error-text"></span></div>
+                    <div class="field"><label for="f-from-email">Email (optional)</label><input id="f-from-email" data-field="from.email" type="email" autocomplete="email" placeholder="hello@yourcompany.com"><span class="error-text"></span></div>
+                    <div class="field"><label for="f-from-phone">Phone (optional)</label><input id="f-from-phone" data-field="from.phone" type="tel" placeholder="+1 555 010 2030"><span class="error-text"></span></div>
+                    <div class="field full"><label for="f-from-address">Address</label><textarea id="f-from-address" data-field="from.address" placeholder="Street, city, state and ZIP"></textarea></div>
+                    <div class="field"><label for="f-from-taxid">Tax ID (optional)</label><input id="f-from-taxid" data-field="from.taxId" type="text" placeholder="EIN or VAT number"></div>
+                  </div>
+                </fieldset>
+                <fieldset>
+                  <legend>Bill to — your client</legend>
+                  <div class="field-grid">
+                    <div class="field full"><label for="f-to-name">Client name</label><input id="f-to-name" data-field="to.name" type="text" placeholder="Client Name"><span class="error-text"></span></div>
+                    <div class="field full"><label for="f-to-email">Client email (optional)</label><input id="f-to-email" data-field="to.email" type="email" placeholder="billing@client.com"><span class="error-text"></span></div>
+                    <div class="field full"><label for="f-to-address">Client address</label><textarea id="f-to-address" data-field="to.address" placeholder="Street, city, state and ZIP"></textarea></div>
+                  </div>
+                </fieldset>
+                <fieldset>
+                  <legend>Invoice details</legend>
+                  <div class="field-grid">
+                    <div class="field"><label for="f-id">Invoice number</label><input id="f-id" data-field="id" type="text" placeholder="INV-0001"><span class="error-text"></span></div>
+                    <div class="field"><label for="f-currency">Currency</label><select id="f-currency" data-field="currency"><option value="USD">USD — US Dollar</option><option value="EUR">EUR — Euro</option><option value="GBP">GBP — British Pound</option><option value="CNY">CNY — Chinese Yuan</option></select></div>
+                    <div class="field"><label for="f-issued">Invoice date</label><input id="f-issued" data-field="issuedAt" type="date"></div>
+                    <div class="field"><label for="f-due">Due date</label><input id="f-due" data-field="dueAt" type="date"></div>
+                  </div>
+                </fieldset>
+              </div>
+
+              <div class="step-pane" data-step="2">
+                <fieldset>
+                  <legend>Items</legend>
+                  <table class="items-table">
+                    <thead><tr><th>Description</th><th>Qty</th><th>Unit price</th><th class="num">Amount</th><th><span class="sr-only">Remove</span></th></tr></thead>
+                    <tbody id="items-body"></tbody>
+                  </table>
+                  <p class="error-text" id="items-error"></p>
+                  <button type="button" class="btn btn-ghost btn-sm add-item" id="btn-add-item">+ Add item</button>
+                </fieldset>
+              </div>
+
+              <div class="step-pane" data-step="3">
+                <fieldset>
+                  <legend>Totals</legend>
+                  <div class="field-grid">
+                    <div class="field"><label for="f-tax">Tax rate (%)</label><input id="f-tax" data-field="taxRate" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0"></div>
+                    <div class="field"><label for="f-discount">Discount (amount)</label><input id="f-discount" data-field="discount" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0"></div>
+                  </div>
+                  <div class="totals-box">
+                    <div class="total-line"><span>Subtotal</span><strong id="form-subtotal">$0.00</strong></div>
+                    <div class="total-line"><span>Tax</span><strong id="form-tax">$0.00</strong></div>
+                    <div class="total-line"><span>Discount</span><strong id="form-discount">$0.00</strong></div>
+                    <div class="total-line grand"><span>Total due</span><strong id="form-total">$0.00</strong></div>
+                  </div>
+                </fieldset>
+                <fieldset>
+                  <legend>Notes & payment terms</legend>
+                  <div class="field"><textarea id="f-notes" data-field="notes" placeholder="Payment terms, bank details or a thank-you message"></textarea></div>
+                </fieldset>
+                <fieldset>
+                  <legend>Custom logo</legend>
+                  <div class="logo-row">
+                    <div class="logo-preview" id="logo-preview">No logo</div>
+                    <div>
+                      <label class="btn btn-ghost btn-sm" for="logo-input" data-pro-only hidden>Upload logo</label>
+                      <input id="logo-input" type="file" accept="image/png,image/jpeg,image/svg+xml" hidden disabled>
+                      <button type="button" class="btn btn-outline btn-sm" id="btn-clear-logo" data-pro-only hidden>Remove logo</button>
+                      <div class="logo-lock" data-free-only>Unlocked with Pro demo. <a href="/pricing.html">See pricing</a>.</div>
+                      <div class="demo-note">PNG, JPG or SVG up to 1 MB. Stored locally in your browser.</div>
+                    </div>
+                  </div>
+                </fieldset>
+              </div>
+
+              <div class="wizard-bar no-print">
+                <button type="button" class="btn btn-ghost" data-step-prev="1">Back</button>
+                <span id="step-indicator" class="hint-text">Step 1 of 3</span>
+                <button type="button" class="btn btn-primary" data-step-next="2">Next</button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <aside class="preview-panel" id="preview-panel">
+          <div class="preview-toolbar no-print">
+            <div class="toolbar-group"><h2>Live A4 preview</h2><span class="badge pro-badge" id="pro-badge" hidden>Pro demo</span></div>
+            <label class="hint-text" for="template-select">Template
+              <select id="template-select"><option value="classic">Classic</option><option value="modern">Modern</option><option value="minimal">Minimal</option><option value="bold">Bold</option></select>
+            </label>
+          </div>
+          <div class="sheet-viewport" id="sheet-viewport">
+            <div class="sheet-scaler" id="sheet-scaler">
+              <article class="invoice-sheet" id="invoice-sheet" data-template="classic" aria-label="Invoice preview">
+                <div class="sheet-pro-stamp" id="pv-pro-stamp" hidden>Pro demo</div>
+                <header class="sheet-head">
+                  <div>
+                    <img class="sheet-logo" id="pv-logo" alt="Company logo" hidden>
+                    <div class="sheet-company" id="pv-company"></div>
+                    <div id="pv-company-detail" class="party-detail"></div>
+                  </div>
+                  <div class="sheet-title-block">
+                    <h2 class="sheet-title">INVOICE</h2>
+                    <div class="sheet-meta">No. <b id="pv-id"></b><br>Issued <span id="pv-issued"></span></div>
+                  </div>
+                </header>
+                <div class="sheet-body">
+                  <section class="sheet-parties">
+                    <div class="party"><div class="party-label">From</div><div class="party-name" id="pv-from-name"></div><div class="party-detail" id="pv-from-detail"></div></div>
+                    <div class="party"><div class="party-label">Bill to</div><div class="party-name" id="pv-to-name"></div><div class="party-detail" id="pv-to-detail"></div></div>
+                  </section>
+                  <section class="sheet-dates">
+                    <div><span>Invoice date</span><b id="pv-issued-date"></b></div>
+                    <div><span>Due date</span><b id="pv-due"></b></div>
+                  </section>
+                  <table class="sheet-items">
+                    <thead><tr><th>Description</th><th class="num">Qty</th><th class="num">Unit price</th><th class="num">Amount</th></tr></thead>
+                    <tbody id="pv-items"></tbody>
+                  </table>
+                  <section class="sheet-totals">
+                    <div class="sheet-total-row"><span>Subtotal</span><span id="pv-subtotal">$0.00</span></div>
+                    <div class="sheet-total-row"><span id="pv-tax-label">Tax (0%)</span><span id="pv-tax">$0.00</span></div>
+                    <div class="sheet-total-row"><span>Discount</span><span id="pv-discount">$0.00</span></div>
+                    <div class="sheet-total-row grand"><span>Total due</span><span id="pv-total">$0.00</span></div>
+                  </section>
+                  <section class="sheet-notes" id="pv-notes-wrap"><h4>Notes & payment terms</h4><div id="pv-notes"></div></section>
+                </div>
+                <footer class="sheet-footer">
+                  <span>Thank you for your business.</span>
+                  <span class="sheet-watermark" id="pv-watermark">Created with Invoice Generator</span>
+                </footer>
+              </article>
+            </div>
+          </div>
+          <div class="ad-slot no-print">Advertisement space</div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-sm">
+    <div class="container prose">
+      <h2>A free invoice generator that works entirely in your browser</h2>
+      <p>Invoice Generator Tool turns the repetitive job of billing into a short, predictable routine. Start with your business details, add the client, give the invoice a number and a date, then list the work you did. Each row multiplies quantity by unit price, and the totals area updates as soon as you type. The on-screen sheet uses true A4 proportions, so what you see is what your client will see when you print or save a PDF. No account, upload or server round trip is involved: your information stays on the device you are using.</p>
+      <h3>What to include on a professional invoice</h3>
+      <p>A clear invoice answers a handful of questions at a glance. It names the business sending the bill and the client receiving it, shows a unique invoice number, states the issue date and the due date, and breaks the charge into separate lines with descriptions, quantities and unit prices. A short note about payment terms, bank details or late fees removes ambiguity. If you are registered for sales tax or VAT, add your tax identifier and apply the correct rate. Our form includes fields for every one of those items, and the preview places them in a tidy hierarchy.</p>
+      <h3>How the math works</h3>
+      <p>Amounts are calculated in whole cents to avoid the small rounding errors that ordinary floating-point arithmetic can create. For each line, quantity multiplied by unit price becomes the line amount. The subtotal is the sum of all lines. Tax is applied to that pre-discount subtotal, and then the fixed discount you entered is subtracted, giving the total due. For example, two items at $50.00 produce a $100.00 subtotal; a ten percent rate adds $10.00, and a $5.00 discount brings the final total to $105.00. Currency can be switched between USD, EUR, GBP and CNY at any time, and the same symbol appears in the form, preview and printed document.</p>
+      <h3>Templates, drafts and PDF export</h3>
+      <p>Four layouts — Classic, Modern, Minimal and Bold — change typography, colour and table styling without changing your content. Choose one from the preview toolbar or from the templates page. Save a draft whenever you want to return to a bill later; the last twenty drafts stay in local storage, along with your company defaults and the next invoice number. When the invoice is ready, click Download PDF and choose Save as PDF in your browser print dialog. The print stylesheet hides every button, menu and form field, leaving a single clean A4 page. Keyboard shortcuts make the workflow faster: Ctrl+S saves, Ctrl+P prints, Ctrl+N starts a new invoice and Alt+I adds an item.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 2h9l4 4v16H6z"/><path d="M15 2v5h4"/><path d="M9 12h7M9 16h7"/></svg></span><span>Invoice Generator Tool</span></a>
+        <p>A free, private invoice generator for freelancers and small teams. Every calculation runs locally in your browser.</p>
+      </div>
+      <div class="footer-col"><h4>Tools</h4><a href="/">Invoice Generator</a><a href="/templates.html">Templates</a><a href="/pricing.html">Pricing</a><a href="/faq.html">FAQ</a></div>
+      <div class="footer-col"><h4>Company</h4><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/privacy.html">Privacy</a></div>
+      <div class="footer-col"><h4>Legal</h4><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><a href="/404.html">404 Page</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Invoice Generator Tool. All rights reserved.</span><span>Made for people who bill by the hour.</span></div>
+  </div>
+</footer>
+
+<div class="draft-drawer" id="draft-drawer" aria-label="Saved drafts">
+  <div class="draft-drawer-head"><h2>My drafts</h2><button type="button" class="icon-btn" id="btn-close-drafts" aria-label="Close drafts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></button></div>
+  <div class="draft-list" id="draft-list"></div>
+  <div class="draft-drawer-head"><button type="button" class="btn btn-outline btn-sm" id="btn-clear-drafts">Clear all drafts</button></div>
+</div>
+<div class="toast" role="status" aria-live="polite"></div>
+<div id="print-root"></div>
+</body>
+</html>
