@@ -1,0 +1,21 @@
+/* Photo editor page styles - brightness / contrast / sharpen */
+
+.editor-layout { display: grid; grid-template-columns: 1fr 320px; gap: var(--space-5); align-items: start; }
+.editor-stage {
+  border: 1px solid var(--border); border-radius: var(--radius-lg);
+  background: var(--surface-2); min-height: 420px; display: grid; place-items: center;
+  overflow: hidden; padding: var(--space-4);
+}
+.editor-stage canvas { max-width: 100%; max-height: 62vh; height: auto; border-radius: var(--radius-sm); box-shadow: var(--shadow-md); }
+.editor-empty { text-align: center; color: var(--text-muted); }
+.editor-empty svg { width: 48px; height: 48px; opacity: .4; margin: 0 auto 12px; }
+.editor-panel { display: grid; gap: var(--space-4); }
+.editor-panel .panel { margin: 0; }
+.sharpen-note { font-size: 12px; color: var(--text-faint); line-height: 1.6; margin-top: 8px; }
+.editor-actions { display: grid; gap: 8px; }
+.editor-actions .btn { width: 100%; }
+
+@media (max-width: 899px) {
+  .editor-layout { grid-template-columns: 1fr; }
+  .editor-stage { min-height: 300px; }
+}

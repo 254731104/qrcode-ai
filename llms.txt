@@ -1,0 +1,18 @@
+# Background Remover Tool
+
+> A browser-local background removal demo. Images are processed on your device with a chroma key or simplified GrabCut algorithm; no upload, no account, no server.
+
+Domain: https://removebg-tool.pages.dev
+
+## Key pages
+- Tool: https://removebg-tool.pages.dev/
+- Dedicated remover: https://removebg-tool.pages.dev/background-remover.html
+- How it works: https://removebg-tool.pages.dev/how-it-works.html
+- Pricing: https://removebg-tool.pages.dev/pricing.html
+- FAQ: https://removebg-tool.pages.dev/faq.html
+
+## Important disclosure
+This site is a LOCAL DEMO. It does not run a production AI segmentation model. It samples corner/edge pixels to estimate the background color, then removes pixels within a configurable color distance, with alpha feathering and noise cleanup. A simplified GrabCut mode uses Lab color clustering. Solid backgrounds work well; complex backgrounds produce approximate results. For production AI removal, use a dedicated service.
+
+## Free plan
+Three successful images per day, enforced in localStorage with a cross-day reset. Activating the Pro demo removes the limit locally; no payment is taken.

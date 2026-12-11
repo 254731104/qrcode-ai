@@ -1,0 +1,17 @@
+# Background Remover Tool — full context
+
+## What this site is
+Background Remover Tool is a static, zero-backend demonstration site that removes image backgrounds entirely inside the browser using Canvas 2D and JavaScript. It is an educational replica of the popular remove.bg workflow, not a replacement for a production AI segmentation service. Every page prominently states "Local demo mode - for production AI removal, upgrade".
+
+## Algorithms
+1. Chroma key (default). The tool samples the four corners and a 5% edge band, converts sampled pixels to HSL, and buckets them into 12 hue bins by 4 saturation bins. The dominant bucket's weighted average is blended with the corner average to estimate the background color. Each pixel is converted to HSL and assigned a normalized distance from that color. Pixels closer than the slider threshold become fully transparent; pixels beyond threshold + 0.1 stay opaque; the band between receives a linear alpha ramp. A 3x3 alpha smoothing pass feathers edges, and a 4-connected component pass removes isolated specks smaller than 0.5% of the image.
+2. Simplified GrabCut (optional). The image is downsampled to 300px, pixels are converted to CIE Lab, and a four-cluster K-Means runs for ten iterations. The cluster nearest the border average is treated as background. A soft score comparing distance to background versus foreground clusters drives alpha through a sigmoid, with a Sobel gradient protecting object outlines, a morphological closing pass, and bilinear upscaling of the alpha mask. This is explicitly labelled as not the full GrabCut algorithm.
+
+## Features
+Upload PNG, JPG or WebP up to 10MB by clicking, dragging, or pasting. Images larger than 1600px on the long edge are downscaled for performance and the interface says so. Output is a transparent PNG exported from canvas.toDataURL('image/png'). Backgrounds can be transparent, one of eight solid colors, a custom color, or one of three CSS-drawn scenes (sky, studio, desk) that use the same Canvas drawing code in preview and export. A queue processes up to ten files serially with status cards, cancel, and per-file downloads. A refine mode offers Keep and Remove brushes at 8, 16 and 32px.
+
+## Limits and privacy
+Free usage is three successful images per day, stored under removebg-usage in localStorage and reset when the UTC date changes. The Pro demo flag removebg-pro-demo lifts the limit locally with no payment. History stores only metadata and a small thumbnail, never the original image. No image data is transmitted anywhere.
+
+## Contact and legal
+See /contact.html, /privacy.html and /terms.html. This is an independent educational demo and is not affiliated with the company behind remove.bg.

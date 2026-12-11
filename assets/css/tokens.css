@@ -1,0 +1,78 @@
+/* Design tokens - Background Remover Tool replica (aligned with 02-coolors baseline) */
+:root {
+  --font-sans: "Geist", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Geist Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+
+  --bg: #ffffff;
+  --bg-subtle: #f7f8fa;
+  --surface: #ffffff;
+  --surface-2: #f1f3f6;
+  --surface-3: #e6e9ef;
+  --text: #16191f;
+  --text-muted: #656d7a;
+  --text-faint: #969eaa;
+  --border: #e5e8ee;
+  --border-strong: #cdd3dd;
+  --accent: #2563eb;
+  --accent-hover: #1d4fd7;
+  --accent-soft: #e8f0ff;
+  --success: #0f9d58;
+  --danger: #e5484d;
+  --warning: #b45309;
+  --shadow-sm: 0 1px 2px rgba(16, 16, 24, .06);
+  --shadow-md: 0 8px 24px rgba(16, 16, 24, .10);
+  --shadow-lg: 0 20px 48px rgba(16, 16, 24, .16);
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --header-h: 64px;
+  --maxw: 1280px;
+  --ease: cubic-bezier(.4, 0, .2, 1);
+}
+
+[data-theme="dark"] {
+  --bg: #0e0e12;
+  --bg-subtle: #141418;
+  --surface: #1a1a20;
+  --surface-2: #232329;
+  --surface-3: #2e2e36;
+  --text: #f2f2f5;
+  --text-muted: #a0a0ac;
+  --text-faint: #6e6e7a;
+  --border: #2e2e36;
+  --border-strong: #41414c;
+  --accent: #6ba2ff;
+  --accent-hover: #8ab6ff;
+  --accent-soft: #1c2a45;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, .4);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, .5);
+  --shadow-lg: 0 20px 48px rgba(0, 0, 0, .6);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  transition: background .2s var(--ease), color .2s var(--ease);
+}
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; border: none; background: none; }
+img { max-width: 100%; display: block; }
+::selection { background: var(--accent-soft); color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Background Remover Tool</title>
+<meta name="description" content="Images stay in your browser. Learn which localStorage keys are used, what thumbnails are kept, and why no image data is uploaded or shared.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e0e12">
+<link rel="canonical" href="https://removebg-tool.pages.dev/privacy.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Background Remover Tool">
+<meta property="og:title" content="Privacy Policy — Background Remover Tool">
+<meta property="og:description" content="Images stay in your browser. Learn which localStorage keys are used, what thumbnails are kept, and why no image data is uploaded or shared.">
+<meta property="og:url" content="https://removebg-tool.pages.dev/privacy.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/tools.css">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Background Remover Tool","url":"https://removebg-tool.pages.dev/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Privacy Policy","description":"How the site handles local image data and storage.","url":"https://removebg-tool.pages.dev/privacy.html"}</script>
+<script>(function(){var t=null;try{t=localStorage.getItem("removebg-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})()</script>
+<script src="assets/js/theme.js" defer></script>
+<script src="assets/js/storage.js" defer></script>
+
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="brand" aria-label="Background Remover Tool home">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 12h18"/><path d="M9 3v18"/></svg></span>
+      <span>Background Remover Tool</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="/">Home</a><a href="/how-it-works.html">How it works</a><a href="/background-remover.html">Remover</a><a href="/photo-editor.html">Photo editor</a><a href="/pricing.html">Pricing</a><a href="/faq.html">FAQ</a></nav>
+    <div class="header-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></button>
+      <a href="/pricing.html" class="btn btn-primary btn-sm">Go Pro</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="section-sm">
+  <div class="container prose">
+    <h2>Privacy policy</h2>
+    <p>Last updated 10 December 2026. This policy explains what Background Remover Tool stores when you use the site. The short answer is that image processing happens locally and your photographs are not uploaded. The site is a static bundle of HTML, CSS, and JavaScript served from Cloudflare Pages. There is no application server, no database that receives your files, and no analytics script that inspects image content.</p>
+    <h3>Images and files</h3>
+    <p>When you choose a file, the browser reads it with FileReader and decodes it into an Image object. The pixels are drawn into a Canvas, copied into an ImageData buffer, processed by the chroma key or simplified GrabCut algorithm, and finally encoded as a PNG for download. At no point does the site send the file or its pixel data over the network. If the browser is closed before you export, the image is simply discarded. Images longer than 1600 pixels on one edge are resized in memory for performance; this does not create a server copy.</p>
+    <h3>Local storage</h3>
+    <p>The site uses localStorage for a small set of preferences. The key removebg-theme records your light or dark theme choice. removebg-usage records the UTC date and the number of successful images processed today so the free limit can be enforced. removebg-history holds up to twenty entries, each containing a name, a thumbnail of at most 160 pixels, an algorithm label, a timestamp, and the output dimensions. removebg-pro-demo records whether you activated the demonstration upgrade. removebg-algo, removebg-bg, and removebg-brush remember your last tool settings. None of these values contain the original image.</p>
+    <h3>Cookies and advertising</h3>
+    <p>We do not set cookies for identification, and no advertising network is active. The advertisement areas on the site are labeled placeholders; no third-party script is injected into them while advertising is disabled. If that changes in the future, this policy will be updated before any such script is added.</p>
+    <h3>Your controls</h3>
+    <p>You can clear the export history with the button in the tool panel, remove individual site data through your browser's storage settings, or block storage entirely. When storage is unavailable, the tool falls back to in-memory values and continues to work for the current session. Because there is no account, there is no profile to delete on a server.</p>
+    <h3>Children and contact</h3>
+    <p>The site is not directed at children under thirteen and does not knowingly collect personal information from them. If you have a question about this policy, use the <a href="/contact.html">contact page</a>. This independent demo is not affiliated with the company behind remove.bg.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 12h18"/><path d="M9 3v18"/></svg></span><span>Background Remover Tool</span></a>
+        <p>Browser-local image tools with a clear demo disclaimer. Your pictures never leave your device.</p>
+      </div>
+      <div class="footer-col"><h4>Tools</h4><a href="/">Background Remover</a><a href="/background-remover.html">Dedicated Remover</a><a href="/photo-editor.html">Photo Editor</a><a href="/how-it-works.html">How it works</a></div>
+      <div class="footer-col"><h4>Company</h4><a href="/about.html">About</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a><a href="/pricing.html">Pricing</a></div>
+      <div class="footer-col"><h4>Legal</h4><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Background Remover Tool. All rights reserved.</span><span>Local demo mode - for production AI removal, upgrade.</span></div>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>

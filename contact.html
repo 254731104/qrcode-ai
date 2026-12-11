@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Background Remover Tool</title>
+<meta name="description" content="Send feedback, bug reports, and questions about the local background remover. A simple mail-based form with no server-side inbox and no stored messages.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e0e12">
+<link rel="canonical" href="https://removebg-tool.pages.dev/contact.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Background Remover Tool">
+<meta property="og:title" content="Contact — Background Remover Tool">
+<meta property="og:description" content="Send feedback, bug reports, and questions about the local background remover. A simple mail-based form with no server-side inbox and no stored messages.">
+<meta property="og:url" content="https://removebg-tool.pages.dev/contact.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/tools.css">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Background Remover Tool","url":"https://removebg-tool.pages.dev/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Contact","description":"How to reach the project with feedback and questions.","url":"https://removebg-tool.pages.dev/contact.html"}</script>
+<script>(function(){var t=null;try{t=localStorage.getItem("removebg-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})()</script>
+<script src="assets/js/theme.js" defer></script>
+<script src="assets/js/storage.js" defer></script>
+
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="brand" aria-label="Background Remover Tool home">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 12h18"/><path d="M9 3v18"/></svg></span>
+      <span>Background Remover Tool</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="/">Home</a><a href="/how-it-works.html">How it works</a><a href="/background-remover.html">Remover</a><a href="/photo-editor.html">Photo editor</a><a href="/pricing.html">Pricing</a><a href="/faq.html">FAQ</a></nav>
+    <div class="header-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></button>
+      <a href="/pricing.html" class="btn btn-primary btn-sm">Go Pro</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="section">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:32px">
+      <span class="eyebrow">Get in touch</span>
+      <h1 class="section-title">Questions and feedback</h1>
+      <p class="section-sub" style="margin-left:auto;margin-right:auto">The form opens your mail client. Nothing is stored by this site.</p>
+    </div>
+    <div class="card" style="max-width:680px;margin:0 auto">
+      <form action="mailto:hello@removebg-tool.pages.dev" method="post" enctype="text/plain">
+        <div class="control-row"><label class="control-label" for="c-name">Your name</label><input class="field" type="text" id="c-name" name="name" placeholder="How should we address you?" required></div>
+        <div class="control-row"><label class="control-label" for="c-email">Your email</label><input class="field" type="email" id="c-email" name="email" placeholder="you@yourdomain.com" required></div>
+        <div class="control-row"><label class="control-label" for="c-topic">Topic</label><select class="field" id="c-topic" name="topic"><option>Algorithm result</option><option>Bug report</option><option>Page feedback</option><option>General question</option></select></div>
+        <div class="control-row"><label class="control-label" for="c-message">Message</label><textarea class="field" id="c-message" name="message" rows="6" style="height:auto;padding:12px" placeholder="Tell us what you were trying to do..." required></textarea></div>
+        <button class="btn btn-primary" type="submit">Open mail client</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="container prose">
+    <h2>Contact the project</h2>
+    <p>Questions, bug reports, and suggestions are welcome. This is a small independent demonstration project, so please keep messages focused on the site itself: an algorithm result that surprised you, a page that behaved strangely on your device, or a suggestion for a clearer explanation. The form below opens your mail client with the message already addressed; nothing is stored by the site and there is no server-side inbox. If your mail client does not open, you can write to the same address directly.</p>
+    <h3>What to include</h3>
+    <p>For a processing problem, tell us the browser and operating system, the approximate image dimensions, whether the background was solid or complex, which algorithm you selected, and the threshold value you used. A description of what you expected versus what you saw is more useful than a screenshot of the result alone. For a layout problem, include the screen width. Because the tool is a local demo, many surprising results are explained by the algorithm's assumptions: it estimates one background color from the image edges and cannot interpret scene semantics. Reading the <a href="/how-it-works.html">how it works</a> page may answer the question immediately.</p>
+    <h3>What we cannot help with</h3>
+    <p>We cannot provide production AI removal, process images on your behalf, or restore files you have deleted from your device. We cannot give legal advice about using a person's photograph. For a difficult cutout, a dedicated AI service is the right destination. For anything about this demonstration — the chroma key implementation, the simplified GrabCut approximation, the freemium wall, or the explanation pages — send a note and we will respond when time allows.</p>
+    <h3>Response times and scope</h3>
+    <p>This is a small project maintained in spare time, so replies may take a few days. We prioritise messages that help improve the demonstration itself: a reproducible bug in the chroma key or GrabCut code, a confusing sentence in an explanation, or a layout issue at a specific viewport width. Feature requests for production AI segmentation are outside the scope of this site, but we are happy to point you toward services that provide it. Please do not send original high-resolution photos as attachments; describe the problem instead, because the tool is designed so that no image ever needs to leave your computer.</p>
+    <p>Please also review the <a href="/privacy.html">privacy policy</a> to see exactly what the site stores locally, and the <a href="/terms.html">terms of service</a> for the scope of this project. This site is not affiliated with the company behind remove.bg.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 12h18"/><path d="M9 3v18"/></svg></span><span>Background Remover Tool</span></a>
+        <p>Browser-local image tools with a clear demo disclaimer. Your pictures never leave your device.</p>
+      </div>
+      <div class="footer-col"><h4>Tools</h4><a href="/">Background Remover</a><a href="/background-remover.html">Dedicated Remover</a><a href="/photo-editor.html">Photo Editor</a><a href="/how-it-works.html">How it works</a></div>
+      <div class="footer-col"><h4>Company</h4><a href="/about.html">About</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a><a href="/pricing.html">Pricing</a></div>
+      <div class="footer-col"><h4>Legal</h4><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Background Remover Tool. All rights reserved.</span><span>Local demo mode - for production AI removal, upgrade.</span></div>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>

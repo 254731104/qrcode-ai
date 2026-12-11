@@ -1,0 +1,2 @@
+# No advertising network is authorized for this demonstration site.
+# Add an AdSense authorization line here only after a publisher account is approved.

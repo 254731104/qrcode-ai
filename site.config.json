@@ -1,0 +1,16 @@
+{
+  "brand": "Background Remover Tool",
+  "url": "https://removebg-tool.pages.dev",
+  "themeKey": "removebg-theme",
+  "storagePrefix": "removebg-",
+  "adsense": { "enabled": false, "slotHome": "", "slotHow": "", "slotFaq": "" },
+  "pricing": {
+    "freePerDay": 3,
+    "creditPrice": 0.2,
+    "subscriptionMonthly": 9,
+    "demoMode": true,
+    "note": "Demo mode — no real charge"
+  },
+  "demoNotice": "Local demo mode - for production AI removal, upgrade",
+  "affiliate": { "enabled": false, "label": "Recommended design tools", "url": "" }
+}
