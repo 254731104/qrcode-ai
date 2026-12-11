@@ -1,6 +1,6 @@
 # PDF Tools Studio — full toolkit summary
 
-PDF Tools Studio is a static, English-language PDF utility site hosted at https://smallpdf-tools.pages.dev. Every operation is performed in the visitor's browser with locally hosted copies of pdf-lib and pdf.js. No file is uploaded, no account is required, and only small text preferences are stored under the smallpdf- localStorage prefix.
+PDF Tools Studio is a static, English-language PDF utility site hosted at https://smallpdf-tools-1ko.pages.dev. Every operation is performed in the visitor's browser with locally hosted copies of pdf-lib and pdf.js. No file is uploaded, no account is required, and only small text preferences are stored under the smallpdf- localStorage prefix.
 
 ## Tool matrix
 1. Merge PDF (/merge-pdf.html): add two or more PDFs, reorder them by dragging or arrow buttons, then copy every page into one document with pdf-lib.
