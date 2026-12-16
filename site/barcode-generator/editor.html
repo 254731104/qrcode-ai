@@ -35,7 +35,7 @@
 <script defer src="../assets/i18n/ar.js"></script>
 <script defer src="../assets/i18n/hi.js"></script>
 <script src="../assets/js/brand-fill.js"></script>
-<script>(function(){var t=null;try{t=localStorage.getItem("qrcode-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
+<script>(function(){var t=null;try{t=localStorage.getItem("qrcode-theme")||localStorage.getItem("qra-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"QRCode AI","applicationCategory":"BusinessApplication","operatingSystem":"Any","description":"Free QR code generator online with logo, brand colors and scan analytics. Create codes for links, WiFi, PDFs and contact cards, then export PNG, SVG or EPS.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","ratingCount":"12480"}}</script>
 </head>

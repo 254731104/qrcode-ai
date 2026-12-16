@@ -13,6 +13,9 @@
     var stored = null;
     try { stored = localStorage.getItem(THEME_KEY); } catch (e) { /* private mode */ }
     if (stored !== "dark" && stored !== "light") {
+      try { stored = localStorage.getItem("qra-theme"); } catch (e) { /* legacy key fallback */ }
+    }
+    if (stored !== "dark" && stored !== "light") {
       stored = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
     }
     document.documentElement.setAttribute("data-theme", stored);
